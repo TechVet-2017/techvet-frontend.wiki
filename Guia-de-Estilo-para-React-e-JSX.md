@@ -8,7 +8,7 @@
 
 * Alterações poderão ser feitas sem aviso prévio.
 
-* Para padrões relacionados à [JSP/JSF](http://example.org), [Java](http://example.org) ou [HTML5/CSS](http://example.org) consulte os outros guias nessa wiki! 
+* Para padrões relacionados à [JSP/JSF](http://example.org), [Java](https://github.com/luizguilherme5/tecprog-desenho/wiki/Guia-de-Estilo-para-Java) ou [HTML5/CSS](http://example.org) consulte os outros guias nessa wiki! 
 
 ## Índice
 
