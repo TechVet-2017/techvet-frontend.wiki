@@ -15,20 +15,20 @@
   1. [Basic Rules](#regras-b%C3%A1sicas)
   1. [Comments](#coment%C3%A1rios)
   1. [Keys, Spacing and Line Break](#chaves-espa%C3%A7amento-e-quebra-de-linha)
-  1. [Nomenclatura](#nomenclatura)
-  1. [Anotações Java](#anota%C3%A7%C3%B5es-java)
-  1. [Instruções](#instru%C3%A7%C3%B5es)
-  1. [Indentação](#indenta%C3%A7%C3%A3o)
+  1. [Nomenclature](#nomenclatura)
+  1. [Java Notes](#anota%C3%A7%C3%B5es-java)
+  1. [Instructions](#instru%C3%A7%C3%B5es)
+  1. [Indentation](#indenta%C3%A7%C3%A3o)
 
 ## Basic Rules
   - Terminology Utilized
     - In this document 'class' is used even for 'ordinary' classes, Enum, Inferfaces or notes;
-    - O termo 'membro', é utilizado como referência para classes aninhadas, campos, métodos e construtores;
-    - O termo 'comentário' referem-se à comentários de implementação, para comentários de documementação, utilizaremos o termo 'Javadoc'. 
+    - The term 'member', is utilized as reference for nested classes, fields, methods e constructors;
+    - The term 'comment' refers to implementation comments, for documentation comments, we will utilize the term 'Javadoc'. 
   
-  - Práticas de Programação
-    - @Override sempre será utilizado todas as vezes que for cabível. Isso inclui um método de classes sobrescrevendo um método de uma superclasse; um método de classe implementando um método de uma interface e um método de interface reespecificando um método de uma superinterface.
-    - Exceções encontradas não serão ignoradas: Exceto como visto abaixo, é raramente correto não fazer nada em resposta à uma exceção encontrada. Quando é apropriado não fazer nada em resposta à uma exceção, a razão deve ser justificada e explicada no código.
+  - Programming  Practices
+    - @Override will be utilized all the times it's appropriate. This includes a method of classes overwriting the method of a superclass; a class method implementing a method of a interface and a interface method  specifying the method of a superinterface.
+    - Exceptions found will not be ignored: Except as it is shown below, it's rarely correct to do nothing in response to a found exception. When it's appropriate to do nothing in response to an exception, the reason must be justified and explained in code.
     
     ```java
     try {
