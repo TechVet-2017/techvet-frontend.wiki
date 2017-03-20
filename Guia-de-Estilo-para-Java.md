@@ -14,7 +14,7 @@
 
   1. [Basic Rules](#regras-b%C3%A1sicas)
   1. [Comments](#coment%C3%A1rios)
-  1. [Keys, Spacing abd Line Break](#chaves-espa%C3%A7amento-e-quebra-de-linha)
+  1. [Keys, Spacing and Line Break](#chaves-espa%C3%A7amento-e-quebra-de-linha)
   1. [Nomenclatura](#nomenclatura)
   1. [Anotações Java](#anota%C3%A7%C3%B5es-java)
   1. [Instruções](#instru%C3%A7%C3%B5es)
