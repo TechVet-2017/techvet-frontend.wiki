@@ -35,33 +35,33 @@
       int i = Integer.parseInt(response);
       return handleNumericResponse(i);
     } catch (NumberFormatException ok) {
-      // Não é numérico, continue, tá tranquilo!
+      // It's not numeric, go on, it's fine!
     }
     return handleTextResponse(response);
     ```
     
-  - Membros estáticos: Quando existir uma referência à um membro de uma classe, o mesmo deve ser classificado, e é classificado com o nome da classe, não com a referência ou expressão de um tipo de classe.
+  - Static Members: When a reference to a member of a class exists, the same must be classified, and it's classified with the name of the class, not with a reference or expression of a type of class.
     
     ```java
     Foo aFoo = ...;
     /*ideal*/
     Foo.aStaticMethod();
-    /*ruim*/
+    /*bad*/
     aFoo.aStaticMethod();
-    /*peloamordedeusNÃOUSE*/
+    /*fortheloveofgodDONT*/
     somethingThatYieldsAFoo().aStaticMethod();
     ```
     
-  - Finalizadores: Não utilizar. É extremamente raro sobrepor Object. Finalize. 
+  - Finalizers: Do not use. It is extremly rare to overlap an Object. Finalize. 
     
-## Comentários
+## Comments
     
-   - A utilização de cometários em Java é um assunto complicado de se tratar. RECOMENDA-SE, leia novamente, RECOMENDA-SE, a utilização de um comentário de implementação em cada quebra de linha e o mesmo deve ser precedido de um espaço em branco. Porém, como sabemos a dificuldade de tal implementação, não é uma utilização obrigatória. Apenas utilize os padrões abaixo, lembre lembrando da utilização do ponto final ao final do comentário.
+   - The utilization of comments in Java is a complex subject to deal with. IT IS RECOMMENDED, read again, IT IS RECOMMENDED, the utilization of a implementation comment in each line break and the same must be preceded of a blank space. However, as we know the difficulty of such implementation it's utilization is not obligatory. Just utilize the patterns below, remember to use a comma at the end of a comment.
   
    ```java
    /*
-    * Isso é           // Isso              /* Ou pode ser
-    * legal.           // também é.          * até assim. */
+    * This is            // this             /* Or it can be
+    * cool.           // also is.          * like this. */
     */
    ```
     
