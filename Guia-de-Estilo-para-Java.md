@@ -1,28 +1,28 @@
-* Guia adaptado baseado na padronização de código usada pelo aplicativo [Qual Curso?](https://github.com/tecprog16-2/QualCurso) para Java. A utilização do mesmo fora adaptada para utilização no projeto [aqui encontrado](https://github.com/luizguilherme5/tecprog-desenho). Este guia poderá utilizado publicamente, mesmo sendo esta versão, uma adaptação ao projeto citado acima. 
+* Adapted Guide based on the padronization of code used by the app [Qual Curso?](https://github.com/tecprog16-2/QualCurso) for Java. It's utilization was adapted for utilization in the project [found here](https://github.com/luizguilherme5/tecprog-desenho). This guide can be used openly, even if is this version, an adaptation of the project cited above. 
 
-* A leitura e consulta desse guia pode ser um pouco confusa para usuários que não têm familiaridade com [Java](http://example.org). Recomenda-se o estudo dos mesmos antes da utilização deste guia.
+* The reading and consult of this guide can be somewhat confusing for users that are not acquainted with [Java](http://example.org). It is recommended that you study them before utilizing this guide.
 
-* Recomenda-se também a utilização da Eclipse IDE durante a o processo de desenvolvimento, por ser algo mais intuitivo e documentado.
+* It's also recommended the utilization of the Eclipse IDE during the process of development, because it is more intuitive and well documented.
 
-* Caso tenha alguma dúvida em relação à um padrão de código, utilize a busca do seu navegador (CTRL+F no Google Chrome) antes de realmente codificar! 
+* If you have any doubts in relation of a code pattern, utilize the search function from your browser(CTRL+F on Google Chrome) before start coding! 
 
-* Alterações poderão ser feitas sem aviso prévio.
+* Alterations can be made without previous warning.
 
-* Para padrões relacionados à [JSP/JSF](http://example.org), [React/JSX](https://github.com/luizguilherme5/tecprog-desenho/wiki/Guia-de-Estilo-para-React-e-JSX) ou [HTML5/CSS](http://example.org) consulte os outros guias nessa wiki! 
+* For patternss related to [JSP/JSF](http://example.org), [React/JSX](https://github.com/luizguilherme5/tecprog-desenho/wiki/Guia-de-Estilo-para-React-e-JSX) or [HTML5/CSS](http://example.org) consult the other guides in this wiki! 
 
-## Índice
+## Index
 
-  1. [Regras Básicas](#regras-b%C3%A1sicas)
-  1. [Comentários](#coment%C3%A1rios)
-  1. [Chaves, Espaçamento e Quebra de Linha](#chaves-espa%C3%A7amento-e-quebra-de-linha)
+  1. [Basic Rules](#regras-b%C3%A1sicas)
+  1. [Comments](#coment%C3%A1rios)
+  1. [Keys, Spacing abd Line Break](#chaves-espa%C3%A7amento-e-quebra-de-linha)
   1. [Nomenclatura](#nomenclatura)
   1. [Anotações Java](#anota%C3%A7%C3%B5es-java)
   1. [Instruções](#instru%C3%A7%C3%B5es)
   1. [Indentação](#indenta%C3%A7%C3%A3o)
 
-## Regras Básicas
-  - Terminologia Utilizada
-    - Neste documento o termo 'classe' é utilizado inclusive para classes 'ordinárias', Enum, interfaces ou anotações;
+## Basic Rules
+  - Terminology Utilized
+    - In this document 'class' is used even for 'ordinary' classes, Enum, Inferfaces or notes;
     - O termo 'membro', é utilizado como referência para classes aninhadas, campos, métodos e construtores;
     - O termo 'comentário' referem-se à comentários de implementação, para comentários de documementação, utilizaremos o termo 'Javadoc'. 
   
