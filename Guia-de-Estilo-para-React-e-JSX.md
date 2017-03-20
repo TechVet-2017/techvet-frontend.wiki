@@ -1,5 +1,3 @@
-# Guia de Estilo para React/JSX
-
 * Guia adaptado baseado na padronização de códigos usada pela [AirBNB](http://airbnb.io/) para React e JSX, com a traducão feita com base [nesse repositório](https://github.com/ronal2do/airbnb-react-styleguide). A utilização do mesmo fora adaptada para utilização no projeto [aqui encontrado](https://github.com/luizguilherme5/tecprog-desenho). Este guia poderá utilizado publicamente, mesmo sendo esta versão, uma adaptação ao projeto citado acima. 
 
 * A leitura e consulta desse guia pode ser um pouco confusa para usuários que não têm familiaridade com [React](http://example.org) ou [JSX](http://example.org). Recomenda-se o estudo dos mesmos antes da utilização deste guia.
