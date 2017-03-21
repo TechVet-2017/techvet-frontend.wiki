@@ -65,22 +65,22 @@
     */
    ```
     
-## Chaves, Espaçamento e Quebra de Linha 
-   - Chaves são utilizadas em todos os casos onde a mesma é opcional.
-        - Chaves são utilizadas com 'if', 'else', 'for', 'do' e 'while', mesmo quando o corpo é vazio ou contém apenas um elemento.
+## Keys, Spacing and Line Break
+   - Key are utilized in all the cases where itself is optional.
+        - Keys are utilized with 'if', 'else', 'for', 'do' and 'while', even when the body is empty or it contains only one element.
 
-        - Chaves seguem o estilo de 'Kernighan e Ritchie' para blocos não-vazios e construtores 'tipo bloco':
-            * Sem quebra de linha antes da chave de abertura
-            * Quebra de linha depois da chave de abertura
-            * Quebra de linha antes da chave de fechamento
-            * Quebra de linha depois da chave de fechamento, `somente` quando chave termina uma declaração ou o corpo de um método, construtor ou `classe nomeada`. Por exemplo, não há quebra de linha depois de uma chave se a mesma é seguida por um `else` ou uma vírgula.
+        - Keys follow the style of 'Kernighan e Ritchie' for non-empty blocks and constructors 'type bloco':
+            * No line break before the opening key
+            * Line break after the opening key
+            * Line break before the closing key
+            * Line break after the closing key, `only` when the key ends in a declaration or the body of a method, constructor or `named class`. For example, there is no line break after a key if itself is followed by an 'else' or a comma. 
             
-## Nomenclatura
-### Pacotes e Classes
-   - Por convenção, toda classe deve começar com uma letra maiúscula e não pode conter caracteres fora da tabela ASCII. Por conseguinte, você não pode declarar uma classe com algum caractere especial (@, #, $, &, *, _, etc...) ou número. Além de seguir o padrão de nomenclatura seguinte:
-        * Se o nome de uma clase for composto de mais de uma palavra, a primeira letra de cada palavra deve ser maiúscula.
-        * O nome da classe deve ser exatamente o mesmo nome de seu arquivo fonte(.java)
-        * O nome da classe deve fazer referência completa a este objeto (atributos e métodos contidos dentro da classe).
+## Nomenclature
+### Packages and classes
+   - By convention, every class must start with and capital letter and cannot contain characters out of the ASCII table. Therefore, you cannot declare a class with an special character(@, #, $, &, *, _, etc...) or number. Besides following the following pattern nomenclature:
+        * If the name of a classe is composed of more than one word, the first letter of each work must be capital.
+        * The name of the class must be exactly the same of the java font archive(.java)
+        * The name of the class must make complete reference to this object (atributes and methods e métodos contained inside of the class).
   
         ```java
         /*ideal*/
@@ -103,7 +103,7 @@
         }
         ```
         
-### Métodos
+### Methods
    - Por conveção, todos os métodos devem começar com uma letra minúscula e não podem conter caracteres fora da tabela ASCII, e além disso devem seguir o padrão de nomenclatura seguinte:
 
         * O nome do método deve ser descrito como verbo.
