@@ -38,3 +38,4 @@ Leonardo Sagmeister|[@leomeister](https://github.com/leomeister)|leomeister22@gm
 Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)|lucas.advc@gmail.com
 Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)|do.guilherme@hotmail.com
 Gustavo Vieira|[@gustavo2795](https://github.com/gustavo2795)|gustavo.unb27@gmail.com
+Mateus Roriz|[@mateusvroriz](https://github.com/mateusvroriz)|mateusvroriz6b@gmail.com
