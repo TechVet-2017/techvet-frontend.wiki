@@ -11,7 +11,7 @@ TechVet is an web aplication to help veterinary clinics and your internal manage
 1. [How you gonna do this?]()
 
 ## Why you are making this project?
-The actual process to manage clients their animals are pretty old and not automated. We are looking to a new type of software, with a simple interface that even a not computed familiar user can do everything. Mostly softwares on the marketplace are like a Windows 98 application, with a squared user interface, and you need to do a bunch of clicks to confirm a simple medical exam. We just want simplify the software-human interation.
+The actual process to manage clients their animals are pretty old and not automated. We are looking to a new type of software, with a simple interface that even a not computer familiar user can do everything. Mostly softwares on the marketplace are like a Windows 98 application, with a squared user interface, and you need to do a bunch of clicks to confirm a simple medical exam. We just want simplify the software-human interation.
 
 ## Who is the public to TechVet?
 If you are a Veterinary Clinic or a Pet Shop owner, this software is for you!
