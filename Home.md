@@ -39,4 +39,5 @@ João Paulo Ferreira|[@iamferreirajp](https://github.com/iamferreirajp)|iamferre
 Leonardo Sagmeister|[@leomeister](https://github.com/leomeister)|leomeister22@gmail.com
 Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)|lucas.advc@gmail.com
 Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)|do.guilherme@hotmail.com
+Marcelo Martins|[@oliveiraMarcelo](https://github.com/oliveiraMarcelo)|martins.oliveira.mo@gmail.com
 Mateus Roriz|[@mateusvroriz](https://github.com/mateusvroriz)|mateusvroriz6b@gmail.com
