@@ -69,7 +69,7 @@
    - Key are utilized in all the cases where itself is optional.
         - Keys are utilized with 'if', 'else', 'for', 'do' and 'while', even when the body is empty or it contains only one element.
 
-        - Keys follow the style of 'Kernighan e Ritchie' for non-empty blocks and constructors 'type bloco':
+        - Keys follow the style of 'Kernighan and Ritchie' for non-empty blocks and constructors 'type bloco':
             * No line break before the opening key
             * Line break after the opening key
             * Line break before the closing key
@@ -114,45 +114,45 @@
    - The name of attributes and variables must follow the same naming pattern of the methods.
   
 ## Java Notes
-   - The Java language possess at least 60 different notes. Then in your code, every time you're using a note, position it above the method. If by some reason it cannot be done, make that clear utilizing a comment of why it was done this way. Exceto quando estiver fazendo declarações sobre novas anotações. Exemplo:
+   - The Java language possess at least 60 different notes. Then in your code, every time you're using a note, position it above the method. If by some reason it cannot be done, make that clear utilizing a comment of why it was done this way. Except when  it's making declarations about new notes. Exemple:
         ```java
-        /* Utiliza a anotação Edible */
+        /* Utilizing the notation Edible */
           @Edible(true)
           Item item = new Carrot();
         
-          /* Declara a anotação Edible é falso por padrão*/
+          /* Declares that the notation Edible is false by default */
           public @interface Edible {
             boolean value() default false;
           }
         ```
 
-## Instruções
-### Simples
-   - Cada linha deve conter apenas uma declaração.
+## Instructions
+### Simple
+   - Each line must contain just one declaration.
        ```java
        argv++;         /*ideal*/
        argc--;         /*ideal*/
-       argv++; argc--; /*ruim*/
+       argv++; argc--; /*bad*/
        ```
-### Composta       
-  - Instruções compostas são instruções que contêm uma lista de instruções dentro de chaves "{instruções}". Olhe as seções seguintes para exemplos.
+### Composed       
+  - Composed instructions are instructions that contain a list of instructions inside keys {instructions}". Look the following sections for examples.
     
-  - As declarações fechadas dever possuir um nivel de recuo a mais que a instrução composta. A chave de abertura deve estar no fim da linha onde se inicia a instrução composta. A chave de fechadura deve iniciar em uma linha e deve ser indentada ao inicio da instrução composta. As chaves são utilizadas em torno de todas as instruções, até mesmo instruções simples, quando elas são parte de uma estrutura de controle, como um if-else ou para instruções. Isto torna mais fácil adicionar instruções sem, acidentalmente, introduzir erros ao esquecer-se de adicionar as chaves.
+  - The Closed declarations must contain one more indentation level than the composed instruction. The opening key must be at the end of the line where the composed instruction starts. The closing key must start in a line and must be indented at the start of a composed instruction. The keys are utilized around of all the instructions, even the simple instructions, when they are a part of the control structure, as a if-else or for instructions. This make it easier to add more instructions without, accidentally, introducing error when you forget to add the keys. 
 
 ### Return
-   - Uma instrução com um valor de retorno não deve utilizar parênteses, a menso que eles, de alguma forma, o valor de retorno mais óbio. Exemplo:
+   - A instruction with a return value must not utilize parenthesis,unless they, somehow, have the most obvious return value. Example:
     
   ```java
    return;
    
    return myDisk.size();
    
-   /* Sobre operadores ternários veja a seção seguinte. */
+   /* About ternary operators see the following section. */
    return (size ? size : defaultSize);
    ```
    
 ### If, If-Else, If Else-If Else
-   - A classe de instrução if-else deve possuir a seguinte forma:
+   - The instructions class if-else must possess the following form:
    
    ```java
    if (condition) {
@@ -169,16 +169,16 @@
        statements;
    }
   ```
- - Nota: a declaração if sempre utiiza chaves, {}. Evite a forma a seguir:
+ - Note: the declaration if always utilize keys, {}. Avoid the following form:
  ```java
-  /* Você não deve fazer isso. É mais fácil de compreender se você utilizar as chaves */
+  /* You must not do this. It's easier to comprehend if you utilize the keys */
    if (condition)
        statement;
  ```
 
-- Também não utilize operadores ternários. Prefira utilizar um operador simples, por isso * if - else *.
+- Also do not utilize ternary operators. Prefer utilizing a simple operator, therefore  * if - else *.
   ```java
-  /*ruim*/
+  /*bad*/
   return (size ? size : defaultSize);
   
   /*ideal*/
@@ -191,64 +191,64 @@
   
 ### For
 
-   - Uma declaração "for" deve seguir esta forma:
+   - A "for" declaration must follow this form:
 
    ```java
-   for (inicialização; condição ; atualização) {
-        instruções;
+   for (initialization; condition ; update) {
+        instructions;
    }
    ```
     
-   - Uma instrução vazia (uma em que todo o trabalho é feito na iniciação, condição, e atualização das cláusulas) deve possuir a seguinte forma:
+   - An empty instruction (one that every work is made in the initialization, condition, and update of the clauses) must possess the following form:
    
   ```java
-  for (inicialização; condição; atualização);
+  for (initialization; condition; update);
   ```
    
-   - Ao utilizar a vírgula na cláusula de inicialização ou na atualização de uma intrução, evite a complexidade do uso de mais de tes variáveis. Caso seja necessário, use instruções separadas antes do loop (para a cláusula de iniciação) ou ao final do loop (para a cláusula de atualização).
+   - When utilizing a comma in the initialization clause or in the update of a instruction,avoid the complexity of the use of more than three variables. If necessary, use separated instructions before the loop (for the initialization clause) or at the end of the loop (for the update clause).
   
-   - Use a space when booting or making comparisons and etc. Use um espaço quando inicializar ou fazendo comparações e etc.
+   - Use a space when booting or making comparisons and etc. 
   
-   - Utilize um espaço quando for inicializar ou fazer comparações e etc. Exemplo:
+   - Utilize a space when you are going to initialize or make comparisons.  Example:
    
   ```java
   for (int i = 0; i < 10; i += 2) {
-    /*instruções*/
+    /*instructions*/
   }
   ```
   
 ### While
-   - Uma instrução "while" deve possuir a seguinte forma:
+   - A "while" instruction must possess the following form:
     ```java
-    while (condição) {
-        instruções;
+    while (condition) {
+        instructions;
     }  
     ```
 
-   - Um "while" vazio deve possuir a seguinte forma:
+   - An empty while must possess the following form:
     ```java
-    while (condição);
+    while (condition);
     ```
 
 
 ### Do-While
 
-   - Uma declaração "do-while" deve possuir a seguinte forma:
+   - A "do-while" must possess the following form:
     ```java
     do {
-        intruções;
-    } while (condição);        
+        instructions;
+    } while (condition);        
     ```
 
 ### Switch
 
-   - Uma declaração "switch" deve possuir a seguinte forma:
+   - A "switch" declaration must possess the following form: 
    
     ```
     switch (condition) {
         case ABC:
             statements;
-            /* Entra no caso */
+            /* Enters the case */
         
         case DEF:
             statements;
