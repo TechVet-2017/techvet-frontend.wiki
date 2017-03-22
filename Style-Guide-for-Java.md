@@ -114,7 +114,7 @@
    - The name of attributes and variables must follow the same naming pattern of the methods.
   
 ## Java Notes
-   - The Java language possess at least 60 different notes. Then in you code, every time you're using a note, position it above the method. If by some reason it cannot be done, make that clear utilizing a comment of why it was done this way. Exceto quando estiver fazendo declarações sobre novas anotações. Exemplo:
+   - The Java language possess at least 60 different notes. Then in your code, every time you're using a note, position it above the method. If by some reason it cannot be done, make that clear utilizing a comment of why it was done this way. Exceto quando estiver fazendo declarações sobre novas anotações. Exemplo:
         ```java
         /* Utiliza a anotação Edible */
           @Edible(true)
