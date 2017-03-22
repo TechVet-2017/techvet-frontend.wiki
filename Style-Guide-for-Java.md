@@ -13,16 +13,16 @@
 ## Index
 
   1. [Basic Rules](#basic-rules)
-  1. [Comments](#coment%C3%A1rios)
-  1. [Keys, Spacing and Line Break](#chaves-espa%C3%A7amento-e-quebra-de-linha)
-  1. [Nomenclature](#nomenclatura)
-  1. [Java Notes](#anota%C3%A7%C3%B5es-java)
-  1. [Instructions](#instru%C3%A7%C3%B5es)
-  1. [Indentation](#indenta%C3%A7%C3%A3o)
+  1. [Comments](#comments)
+  1. [Keys, Spacing and Line Break](#keys-lines-and-line-break)
+  1. [Nomenclature](#nomenclature)
+  1. [Java Notes](#java-notes)
+  1. [Instructions](#instructions)
+  1. [Indentation](#indentation)
 
 ## Basic Rules
   - Terminology Utilized
-    - In this document 'class' is used even for 'ordinary' classes, Enum, Inferfaces or notes;
+    - In this document 'class' is used even for 'ordinary' classes, Enum, Interfaces or notes;
     - The term 'member', is utilized as reference for nested classes, fields, methods e constructors;
     - The term 'comment' refers to implementation comments, for documentation comments, we will utilize the term 'Javadoc'. 
   
