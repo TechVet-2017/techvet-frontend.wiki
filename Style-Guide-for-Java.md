@@ -69,7 +69,7 @@
    - Key are utilized in all the cases where itself is optional.
         - Keys are utilized with 'if', 'else', 'for', 'do' and 'while', even when the body is empty or it contains only one element.
 
-        - Keys follow the style of 'Kernighan and Ritchie' for non-empty blocks and constructors 'type bloco':
+        - Keys follow the style of 'Kernighan and Ritchie' for non-empty blocks and constructors 'type block':
             * No line break before the opening key
             * Line break after the opening key
             * Line break before the closing key
