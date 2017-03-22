@@ -8,11 +8,11 @@
 
 * Alterations can be made without previous warning.
 
-* For patternss related to [JSP/JSF](http://example.org), [React/JSX](https://github.com/luizguilherme5/tecprog-desenho/wiki/Guia-de-Estilo-para-React-e-JSX) or [HTML5/CSS](http://example.org) consult the other guides in this wiki! 
+* For patterns related to [JSP/JSF](http://example.org), [React/JSX](https://github.com/luizguilherme5/tecprog-desenho/wiki/Guia-de-Estilo-para-React-e-JSX) or [HTML5/CSS](http://example.org) consult the other guides in this wiki! 
 
 ## Index
 
-  1. [Basic Rules](#regras-b%C3%A1sicas)
+  1. [Basic Rules](#basic-rules)
   1. [Comments](#coment%C3%A1rios)
   1. [Keys, Spacing and Line Break](#chaves-espa%C3%A7amento-e-quebra-de-linha)
   1. [Nomenclature](#nomenclatura)
@@ -264,22 +264,22 @@
     }
     ```
 
- - Cada vez que um caso fracassar (não inclui uma instrução do tipo break), adicionar um comentário onde a instrução break seguiria normalmente. Isto é evidente no exemplo de código anterior com o Falls through nos comentários
+ - Each time a case fails (do not include a break type instruction),add a comment where the break would follow normally. This is evident in the previous code example with the Falls through in the comments.
 
- - Cada instrução do tipo switch deve incluir um caso "default". A pausa no caso padrão é redundante, entretanto isso previne o erro de queda se após um outro caso é adicionado.
+ - Each instruction of the switch type must include a "default" case. The pause in the pattern case is redundant, however this prevents the Fall through error if another case is add after.
    
-## Indentação
-### Tabulação
- - A tabulação utilizada neste projeto será de 2 espaços.
- - Evite linhas com mais de 80 caracteres, desde que elas não sejam tratadas muito bem por vários terminais e ferramentas.
- - Quando uma expressão não couber em uma única linha, quebre ela de acordo com estes principios gerais;
-   * Quebrar após uma vírgula.
-   * Quebrar após um operador.
-   * Prefira quebras de nível mais alto às de quebras de nível inferior.
-   * Alinhe a nova linha com o inicio da expressão no mesmo nível da linha anterior.
+## Indentation
+### Tabulation
+ - The tabulation utilized in this project will be composed of 2 spaces. 
+ - Avoid lines with more than 80 characters, provided they are not treated well handled by a lot of terminals and tools.
+ - When the expression does not fit in a single line, break her accordingly to this general principles;
+   * Break after a comma.
+   * Break after an operator. 
+   * Prefer lines of higher level than the ones with lower level.
+   * Align the new line with the start of the expression in the same level as the previous line.
 
-### Uso de Métodos
-  - Se as regras acima levam a confundir o código ou de alguma forma o código encontra a margem direita, basta utilizar dois recuos. Aqui estão alguns exemplos de quebra de chamadas de métodos:
+### Use of Methods
+  - If the rules above lead to the confusion of code or if somehow the code encounters the direct margin, just utilize this two resources. Here are some examples of break of calling of methods:
 
    ```java
    someMethod(longExpression1, longExpression2, longExpression3,
@@ -287,7 +287,7 @@
    );    
    ```
 
-   - Métodos compostos são mais fáceis de se ler dessa forma: Exemplo:
+   - Composed methods must be easy to read in this form: Example:
 
    ```java
    String someVariable = someMethod1(
@@ -296,28 +296,28 @@
    );
    ```
 
-### Expressões aritméticas
-   - Segue-se um exemplo de quebra numa expressão aritmetica. Exemplo:
+### Arithmetic expressions 
+   - It's followed and example of break in a arithmetic expression. Example:
 
    ```java
    float longName1 = longName2 * (longName3 + longName4 - longName5) + 4 * longname6;
    ```
 
-### Declaração de métodos
-   - Quando acontecer um recuo longo de declarações de método, mude as linhas utilizando dois níveis de recuo. Exemplo:
+### Declaration of methods 
+   - When a long fall-back of methods happens, change the lines utilizing two levels of indentation. Example:
 
   ```java
-  /* Indente dois leveis para evitar recuos profundos. */
+  /* Indent two levels to avoid the deep fall-backs. */
   private static String synchronized horkingLongMethodName(int anArg,
     Object anotherArg, String yetAnotherArg,
     Object andStillAnother) {
-        /* O códiog continua */
+        /* The code goes on */
     }
   ```
 
-### Instruções if com longas comparações
+### Instructions if with long comparisons 
 
-A quebra de linha para instruções "if" devem seguir a regra de recuo de dois niveis. E uma quebra de linha após o fim da declaração if. Exemplo 1:
+The line break for "if" instructions must follow the fall-back rules of two levels. And a line break after the end of a if declaration. Example 1:
 
 ```java
     if ((condition1 && condition2)
@@ -327,4 +327,4 @@ A quebra de linha para instruções "if" devem seguir a regra de recuo de dois n
     }
 ```
 
-**[⬆ Voltar ao topo](#table-of-contents)**
+**[⬆ Back to the top](#table-of-contents)**
