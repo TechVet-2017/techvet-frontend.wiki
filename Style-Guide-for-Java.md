@@ -104,17 +104,17 @@
         ```
         
 ### Methods
-   - Por conveção, todos os métodos devem começar com uma letra minúscula e não podem conter caracteres fora da tabela ASCII, e além disso devem seguir o padrão de nomenclatura seguinte:
+   - By convection, all the  methods must start with a lower case letter and cannot contain characters out of the ASCII table, and must follow the following nomenclature pattern:
 
-        * O nome do método deve ser descrito como verbo.
-        * O nome deve seguir o padrão "Camel Case".
-        * Os nomes não devem ser abreviados (Escrever o código de uma forma de fácil entendimento).
+        * The name of the method must be written as a verb.
+        * The name must follow the "Camel Case" pattern.
+        * The names cannot be abbreviated (Write code in a way it's easy to understand).
     
-### Atributos e variáveis
-   - Os nomes de atributos e váriaveis devem seguir o mesmo padrão de nomenclatura dos métodos.
+### Attributes and Variables
+   - The name of attributes and variables must follow the same naming pattern of the methods.
   
-## Anotações Java
-   - A linguagem java possui ao menos 60 anotações diferentes. Então em seu código, sempre que você estiver utilizando uma anotação, posicione-o acima do método. Se por alguma rasão isso não puder ser feito, faça isso de claro utilizando um comentário do porque deste uso. Exceto quando estiver fazendo declarações sobre novas anotações. Exemplo:
+## Java Notes
+   - The Java language possess at least 60 different notes. Then in you code, every time you're using a note, position it above the method. If by some reason it cannot be done, make that clear utilizing a comment of why it was done this way. Exceto quando estiver fazendo declarações sobre novas anotações. Exemplo:
         ```java
         /* Utiliza a anotação Edible */
           @Edible(true)
