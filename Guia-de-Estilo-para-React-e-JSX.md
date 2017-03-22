@@ -1,33 +1,33 @@
-* Guia adaptado baseado na padronização de códigos usada pela [AirBNB](http://airbnb.io/) para React e JSX, com a traducão feita com base [nesse repositório](https://github.com/ronal2do/airbnb-react-styleguide). A utilização do mesmo fora adaptada para utilização no projeto [aqui encontrado](https://github.com/luizguilherme5/tecprog-desenho). Este guia poderá utilizado publicamente, mesmo sendo esta versão, uma adaptação ao projeto citado acima. 
+* Guide based on the standardization of codes used by [AirBNB](http://airbnb.io/) for React and JSX, withe the translation made on the basis of [this repository](https://github.com/ronal2do/airbnb-react-styleguide). The utilization of the same was adapted for utilization in the project [found here](https://github.com/luizguilherme5/tecprog-desenho). This guide can be used publicly, even this version, an adaptation of the project quoted above. 
 
-* A leitura e consulta desse guia pode ser um pouco confusa para usuários que não têm familiaridade com [React](http://example.org) ou [JSX](http://example.org). Recomenda-se o estudo dos mesmos antes da utilização deste guia.
+* The reading and consultation of this guide can be confusing for users that are not acquainted with [React](http://example.org) or [JSX](http://example.org). It is recommended the study of those before the utilization of this guide.
 
-* Caso tenha alguma dúvida em relação à um padrão de código, utilize a busca do seu navegador (CTRL+F no Google Chrome) antes de realmente codificar! 
+* If you have any doubts in relation to the standardization of code, utilize the search function in you browser (CTRL+F on Google Chrome) before you start coding! 
 
-* Alterações poderão ser feitas sem aviso prévio.
+* Changes can be made without previous warning.
 
-* Para padrões relacionados à [JSP/JSF](http://example.org), [Java](https://github.com/luizguilherme5/tecprog-desenho/wiki/Guia-de-Estilo-para-Java) ou [HTML5/CSS](http://example.org) consulte os outros guias nessa wiki! 
+* For patterns related to [JSP/JSF](http://example.org), [Java](https://github.com/luizguilherme5/tecprog-desenho/wiki/Guia-de-Estilo-para-Java) or [HTML5/CSS](http://example.org) consult the other guides in this wiki! 
 
-## Índice
+## Index
 
-  1. [Regras Básicas](#regras-básicas)
+  1. [Basic Rules](#basic-rules)
   1. [Class vs `React.createClass` vs stateless](#class-vs-reactcreateclass-vs-stateless)
-  1. [Nomenclatura](#nomenclatura)
+  1. [Nomenclature](#nomenclature)
   1. [Declaration](#declaration)
-  1. [Indentação](#indentacao)
-  1. [Aspas](#aspas)
-  1. [Espaçamento](#espacamento)
+  1. [Indentation](#indentation)
+  1. [Quotation Marks](#quotation-marks)
+  1. [Spacing](#spacing)
   1. [Props](#props)
   1. [Refs](#refs)
-  1. [Parenteses](#parenteses)
+  1. [Parenthesis](#parenthesis)
   1. [Tags](#tags)
-  1. [Métodos (Methods)](#métodos-methods)
-  1. [Prioridades](#prioridades)
+  1. [Methods](#methods)
+  1. [Priorities](#priorities)
   
-## Regras Básicas
+## Basic Rules
 
-  - Apenas **um** componente por arquivo.
-    - Contudo, múltiplos componentes são permitidos quando são dependentes um do outro e apenas 1 tem retorno [Statefull ou Stateless ](https://facebook.github.io/react/docs/reusable-components.html#stateless-functions)são permitidos por arquivo. eslint: [`react/no-multi-comp`](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/no-multi-comp.md#ignorestateless).
+  - Just **one** component per archive.
+    - However, multiple components are allowed when they are dependent of one another and just one have return [Statefull ou Stateless ](https://facebook.github.io/react/docs/reusable-components.html#stateless-functions)are allowed per archive. eslint: [`react/no-multi-comp`](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/no-multi-comp.md#ignorestateless).
     
     ```jsx
     function Hello(props) {
@@ -40,8 +40,8 @@
     }
     module.exports = HelloJohn;
     ```
-  - Sempre use a sintaxe JSX.
-  - Não use `React.createElement` a não ser que você estaja declarando a partir de um arquivo que não seja JSX.
+  - Always use the JSX syntax.
+  - Dont use `React.createElement` unless you are declaring starting from an archive that is not JSX.
 
 ## `Class` vs `React.createClass` vs `stateless`
 
