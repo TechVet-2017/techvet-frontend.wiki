@@ -116,11 +116,11 @@
 ## Java Notes
    - The Java language possess at least 60 different notes. Then in your code, every time you're using a note, position it above the method. If by some reason it cannot be done, make that clear utilizing a comment of why it was done this way. Except when  it's making declarations about new notes. Exemple:
         ```java
-        /* Utilizing the notation Edible */
+        /* Utilizing the Edible notation */
           @Edible(true)
           Item item = new Carrot();
         
-          /* Declares that the notation Edible is false by default */
+          /* Declares that the Edible notation  is false by default */
           public @interface Edible {
             boolean value() default false;
           }
