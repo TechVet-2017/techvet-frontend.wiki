@@ -4,6 +4,7 @@
 | **Version** | **Date**   | **Description**                                            | **Responsable** |
 | -----       | -----      | -----                                                      | -----           |
 | 0.1         | 22/03/2017 | Document creation and adaptation                           | Luiz Guilherme  |
+| 0.2         | 22/03/2017 | Adding React Topics                                        | Gustavo Braz    |
 
 * This is an adapted guide based on the coding standard used by [Airbnb](https://example.org/) and [Google Style Guide](https://example.org/). It's utilization was adapted for utilization in the project [found here](https://github.com/luizguilherme5/tecprog-desenho). This guide can be used openly, even if is this version, an adaptation of the project cited above. 
 
