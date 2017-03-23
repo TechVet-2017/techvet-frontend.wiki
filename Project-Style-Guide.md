@@ -275,7 +275,18 @@ SFC.defaultProps = {
 };
 ```
 ### References
+- Always use ref callbacks. eslint: react/no-string-refs
+```jsx
+// bad
+<Foo
+  ref="myRef"
+/>
 
+// good
+<Foo
+  ref={(ref) => { this.myRef = ref; }}
+/>
+```
 ## HTML and CSS Style Guide
 ### HTML Style Rules
 ### CSS Style Rules
