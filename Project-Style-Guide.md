@@ -63,7 +63,7 @@
 ### Instructions
 ### Declarations
 - Do not use displayName for naming components. Instead, name the component by reference.
-´´´
+```
 // bad
 export default React.createClass({
   displayName: 'ReservationCard',
@@ -73,7 +73,7 @@ export default React.createClass({
 // good
 export default class ReservationCard extends React.Component {
 }
-´´´
+```
 ### Getters and Setters
 ### Switch Statements
 
