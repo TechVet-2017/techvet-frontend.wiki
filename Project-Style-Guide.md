@@ -172,7 +172,7 @@ export default Link;
   phoneNumber={12345678}
 />
 ```
-- Omit the value of the prop when it is explicitly true. eslint: react/jsx-boolean-value
+- Omit the value of the prop when it is explicitly true. eslint: [react/jsx-boolean-value](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/sort-comp.md)
 ```jsx
 // bad
 <Foo
