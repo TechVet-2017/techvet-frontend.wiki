@@ -38,6 +38,18 @@
      1. [JSX](#jsx)
      1. [Instructions](#instructions)
      1. [Declarations](#declarations)
+- Do not use displayName for naming components. Instead, name the component by reference.
+´´´
+// bad
+export default React.createClass({
+  displayName: 'ReservationCard',
+  // stuff goes here
+});
+
+// good
+export default class ReservationCard extends React.Component {
+}
+´´´
      1. [Ordering](#ordering)
      1. [Props](#props)
      1. [References](#references)
