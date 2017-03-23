@@ -5,6 +5,7 @@
 | -----       | -----      | -----                                                      | -----           |
 | 0.1         | 22/03/2017 | Document creation and adaptation                           | Luiz Guilherme  |
 | 0.2         | 22/03/2017 | Adding React Topics                                        | Gustavo Braz    |
+| 0.3         | 23/03/2017 | Adding Some HTML/CSS topics                                | Luiz Guilherme  |
 
 * This is an adapted guide based on the coding standard used by [Airbnb](https://example.org/) and [Google Style Guide](https://example.org/). It's utilization was adapted for utilization in the project [found here](https://github.com/luizguilherme5/tecprog-desenho). This guide can be used openly, even if is this version, an adaptation of the project cited above. 
 
@@ -48,13 +49,10 @@
      1. [Document Structure](#document-structure)
 
 ## Basic Rules
-- Only include one React component per file.
-- However, multiple Stateless, or Pure, Components are allowed per file. eslint: react/no-multi-comp.
-- Always use JSX syntax.
-- Do not use React.createElement unless you're initializing the app from a file that is not JSX.
 ### Glossary
 ### Naming
 ### Formatting
+- Use soft-tabs with a two space indent. Spaces are the only way to guarantee code renders the same in any person’s environment.
 ### Comments
 ### Programming Practices
 
@@ -290,7 +288,27 @@ SFC.defaultProps = {
 ```
 ## HTML and CSS Style Guide
 ### HTML Style Rules
+- Paragraphs of text should always be placed in a `<p>` tag. Never use multiple `<br>` tags.
+- Items in list form should always be in `<ul>`, `<ol>`, or `<dl>`. Never use a set of `<div>` or `<p>`.
+- Every form input that has text attached should utilize a `<label>` tag. Especially radio or checkbox elements.
+- Even though quotes around attributes is optional, always put quotes around attributes for readability.
+- Avoid writing closing tag comments, like `<!-- /.element -->`. This just adds to page load time. Plus, most editors have indentation guides and open-close tag highlighting.
+- Avoid trailing slashes in self-closing elements. For example, `<br>`, `<hr>`, `<img>`, and `<input>`.
+- Don’t set tabindex manually on the browser to set the order.
+
+    ```html
+    <p class="line-note" data-attribute="106">
+    This is my paragraph of special text.
+    </p>
+    ```
 ### CSS Style Rules
+- Put spaces after : in property declarations.
+- Put spaces before { in rule declarations.
+- Put line breaks between rulesets.
+- When grouping selectors, keep individual selectors to a single line.
+- Place closing braces of declaration blocks on a new line.
+- Each declaration should appear on its own line for more accurate error reporting.
+
 ### Document Structure
 
 **[⬆ Back to the top](#table-of-contents)**
