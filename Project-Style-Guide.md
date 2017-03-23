@@ -134,7 +134,7 @@ Link.defaultProps = defaultProps;
 
 export default Link;
 ```
-- Ordering for React.createClass: eslint: react/sort-comp :
+- Ordering for React.createClass: eslint: [react/sort-comp](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/sort-comp.md) :
 
 1. displayName
 2. propTypes
