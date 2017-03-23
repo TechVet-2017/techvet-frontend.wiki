@@ -133,29 +133,29 @@ Link.defaultProps = defaultProps;
 
 export default Link;
 ```
-- Ordering for React.createClass: eslint: react/sort-comp
+- Ordering for React.createClass: eslint: react/sort-comp :
 
-displayName
-propTypes
-contextTypes
-childContextTypes
-mixins
-statics
-defaultProps
-getDefaultProps
-getInitialState
-getChildContext
-componentWillMount
-componentDidMount
-componentWillReceiveProps
-shouldComponentUpdate
-componentWillUpdate
-componentDidUpdate
-componentWillUnmount
-clickHandlers or eventHandlers like onClickSubmit() or onChangeDescription()
-getter methods for render like getSelectReason() or getFooterContent()
-optional render methods like renderNavigation() or renderProfilePicture()
-render
+1. displayName
+2. propTypes
+3. contextTypes
+4. childContextTypes
+5. mixins
+6. statics
+7. defaultProps
+8. getDefaultProps
+9. getInitialState
+10. getChildContext
+11. componentWillMount
+12. componentDidMount
+13. componentWillReceiveProps
+14. shouldComponentUpdate
+15. componentWillUpdate
+16. componentDidUpdate
+17. componentWillUnmount
+18. clickHandlers or eventHandlers like onClickSubmit() or onChangeDescription()
+19. getter methods for render like getSelectReason() or getFooterContent()
+20. optional render methods like renderNavigation() or renderProfilePicture()
+21. render
 ### Props
 ### References
 
