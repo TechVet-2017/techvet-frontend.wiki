@@ -26,8 +26,9 @@ As soon as possible, a test version will be available for free! An commercial ve
 Initially, nothing. But are plans to an commercial version. Versions licensed to University of Brasilia and our partners are free too.
 
 ## How you gonna do this?
+We are using to do this application, a ReactJS + JSF development module, with a MVC architecture and a SQL Database. All development process can be studied here or in our [backend repository](https://github.com/luizguilherme5/techvet-backend). 
 
-
+If you had any question, just ask us!
 ## Project Staff
 
 Developer|Github|Email
