@@ -76,7 +76,7 @@
 ### Instructions
 ### Declarations
 - Do not use displayName for naming components. Instead, name the component by reference.
-```
+```jsx
 // bad
 export default React.createClass({
   displayName: 'ReservationCard',
@@ -105,7 +105,7 @@ export default class ReservationCard extends React.Component {
 13. optional render methods like renderNavigation() or renderProfilePicture()
 14. render
 - How to define propTypes, defaultProps, contextTypes, etc...
-```
+```jsx
 import React, { PropTypes } from 'react';
 
 const propTypes = {
@@ -228,7 +228,8 @@ Why? Inconsistencies between keyboard shortcuts and keyboard commands used by pe
 // good
 <div />
 ```
-Avoid using an array index as key prop, prefer a unique ID. (why?)
+- Avoid using an array index as key prop, prefer a unique ID. (why?)
+```jsx
 // bad
 {todos.map((todo, index) =>
   <Todo
@@ -244,8 +245,11 @@ Avoid using an array index as key prop, prefer a unique ID. (why?)
     key={todo.id}
   />
 ))}
-Always define explicit defaultProps for all non-required props.
+```
+- Always define explicit defaultProps for all non-required props.
+
 Why? propTypes are a form of documentation, and providing defaultProps means the reader of your code doesn’t have to assume as much. In addition, it can mean that your code can omit certain type checks.
+```jsx
 // bad
 function SFC({ foo, bar, children }) {
   return <div>{foo}{bar}{children}</div>;
@@ -269,6 +273,7 @@ SFC.defaultProps = {
   bar: '',
   children: null,
 };
+```
 ### References
 
 ## HTML and CSS Style Guide
