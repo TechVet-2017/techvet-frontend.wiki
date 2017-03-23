@@ -157,6 +157,118 @@ export default Link;
 20. optional render methods like renderNavigation() or renderProfilePicture()
 21. render
 ### Props
+- Always use camelCase for prop names.
+```jsx
+// bad
+<Foo
+  UserName="hello"
+  phone_number={12345678}
+/>
+
+// good
+<Foo
+  userName="hello"
+  phoneNumber={12345678}
+/>
+```
+- Omit the value of the prop when it is explicitly true. eslint: react/jsx-boolean-value
+```jsx
+// bad
+<Foo
+  hidden={true}
+/>
+
+// good
+<Foo
+  hidden
+/>
+```
+- Always include an alt prop on <img> tags. If the image is presentational, alt can be an empty string or the <img> must have role="presentation". eslint: jsx-a11y/img-has-alt
+```jsx
+// bad
+<img src="hello.jpg" />
+
+// good
+<img src="hello.jpg" alt="Me waving hello" />
+
+// good
+<img src="hello.jpg" alt="" />
+
+// good
+<img src="hello.jpg" role="presentation" />
+```
+- Do not use words like "image", "photo", or "picture" in <img> alt props. eslint: jsx-a11y/img-redundant-alt
+
+Why? Screenreaders already announce img elements as images, so there is no need to include this information in the alt text.
+```jsx
+// bad
+<img src="hello.jpg" alt="Picture of me waving hello" />
+
+// good
+<img src="hello.jpg" alt="Me waving hello" />
+```
+- Use only valid, non-abstract ARIA roles. eslint: jsx-a11y/aria-role
+```jsx
+// bad - not an ARIA role
+<div role="datepicker" />
+
+// bad - abstract ARIA role
+<div role="range" />
+
+// good
+<div role="button" />
+```
+- Do not use accessKey on elements. eslint: jsx-a11y/no-access-key
+
+Why? Inconsistencies between keyboard shortcuts and keyboard commands used by people using screenreaders and keyboards complicate accessibility.
+```jsx
+// bad
+<div accessKey="h" />
+
+// good
+<div />
+```
+Avoid using an array index as key prop, prefer a unique ID. (why?)
+// bad
+{todos.map((todo, index) =>
+  <Todo
+    {...todo}
+    key={index}
+  />
+)}
+
+// good
+{todos.map(todo => (
+  <Todo
+    {...todo}
+    key={todo.id}
+  />
+))}
+Always define explicit defaultProps for all non-required props.
+Why? propTypes are a form of documentation, and providing defaultProps means the reader of your code doesn’t have to assume as much. In addition, it can mean that your code can omit certain type checks.
+// bad
+function SFC({ foo, bar, children }) {
+  return <div>{foo}{bar}{children}</div>;
+}
+SFC.propTypes = {
+  foo: PropTypes.number.isRequired,
+  bar: PropTypes.string,
+  children: PropTypes.node,
+};
+
+// good
+function SFC({ foo, bar }) {
+  return <div>{foo}{bar}</div>;
+}
+SFC.propTypes = {
+  foo: PropTypes.number.isRequired,
+  bar: PropTypes.string,
+  children: PropTypes.node,
+};
+SFC.defaultProps = {
+  bar: '',
+  children: null,
+};
 ### References
 
 ## HTML and CSS Style Guide
