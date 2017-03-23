@@ -6,11 +6,6 @@
 * [Contact]()
 * [Repository Policy]()
 
-## **Releases**
-
-* [Release 1]()
-* [Release 2]()
-
 ### Project Management
 * [Opening letter]()
 * [Management Plan]()
