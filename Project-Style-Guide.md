@@ -62,18 +62,6 @@
 ### Javadoc
 ### Instructions
 ### Declarations
-- Do not use displayName for naming components. Instead, name the component by reference.
-```
-// bad
-export default React.createClass({
-  displayName: 'ReservationCard',
-  // stuff goes here
-});
-
-// good
-export default class ReservationCard extends React.Component {
-}
-```
 ### Getters and Setters
 ### Switch Statements
 
@@ -87,6 +75,18 @@ export default class ReservationCard extends React.Component {
 ### JSX
 ### Instructions
 ### Declarations
+- Do not use displayName for naming components. Instead, name the component by reference.
+```
+// bad
+export default React.createClass({
+  displayName: 'ReservationCard',
+  // stuff goes here
+});
+
+// good
+export default class ReservationCard extends React.Component {
+}
+```
 ### Ordering
 ### Props
 ### References
