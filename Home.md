@@ -2,13 +2,13 @@
 ## What is this about?
 TechVet is an web aplication to help veterinary clinics and your internal management. TechVet Software Team is an development team looking for innovative veterinary, and petshop working flow. We offer user friendly applications with a high level of customization. Actually, we work with the latest technology, and the most precise needs of our clients. The first version, still in development, originally made to Programming Techniques and Software Design disciplines, at University of Brasília, Brazil for Software Engineering bachelor course.
 
-1. [What is this about?](https://github.com/luizguilherme5/techvet-frontend/wiki#why-you-are-making-this-project)
-1. [Why you are making this project?]()
-1. [Who is the public to TechVet?]()
-1. [Where i can adquire this software?]()
-1. [When this will be available?]()
-1. [How much will cost this to me?]()
-1. [How you gonna do this?]()
+1. [What is this about?](https://github.com/luizguilherme5/techvet-frontend/wiki#what-is-this-about)
+1. [Why you are making this project?](https://github.com/luizguilherme5/techvet-frontend/wiki#why-you-are-making-this-project)
+1. [Who is the public to TechVet?](https://github.com/luizguilherme5/techvet-frontend/wiki#who-is-the-public-to-techvet)
+1. [Where i can adquire this software?](https://github.com/luizguilherme5/techvet-frontend/wiki#where-i-can-adquire-this-software)
+1. [When this will be available?](https://github.com/luizguilherme5/techvet-frontend/wiki#when-this-will-be-available)
+1. [How much will cost this to me?](https://github.com/luizguilherme5/techvet-frontend/wiki#how-much-will-cost-this-to-me)
+1. [How you gonna do this?](https://github.com/luizguilherme5/techvet-frontend/wiki#how-you-gonna-do-this)
 
 ## Why you are making this project?
 The actual process to manage clients their animals are pretty old and not automated. We are looking to a new type of software, with a simple interface that even a not computer familiar user can do everything. Mostly softwares on the marketplace are like a Windows 98 application, with a squared user interface, and you need to do a bunch of clicks to confirm a simple medical exam. We just want simplify the software-human interation.
