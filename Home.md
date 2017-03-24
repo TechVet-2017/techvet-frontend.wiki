@@ -33,6 +33,7 @@ If you had any question, just ask us!
 
 Developer|Github|Email
 ----------------------- | ---------------------|----------
+Adailson Santos |[@adailson2](https://github.com/adailson2)|adailson2@gmail.com     
 Antonio Carvalho|[@antoniocoj](https://github.com/antoniocoj)|antoniojk7@gmail.com     
 Flávio da Costa|[@SkiNgK](https://github.com/SkiNgK)|flaviocosta12@gmail.com   
 Gustavo Vieira|[@gustavo2795](https://github.com/gustavo2795)|gustavo.unb27@gmail.com
