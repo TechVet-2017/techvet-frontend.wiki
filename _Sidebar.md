@@ -14,7 +14,7 @@
 * [Vision]()
 * [Architecture]()
 * [High Fidelity Prototype]()
-* [Project Glossary]
+* [Project Glossary]()
 
 ### Meetings
 * [First in person meeting]()
