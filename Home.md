@@ -2,7 +2,7 @@
 ## What is this about?
 TechVet is an web aplication to help veterinary clinics and your internal management. TechVet Software Team is an development team looking for innovative veterinary, and petshop working flow. We offer user friendly applications with a high level of customization. Actually, we work with the latest technology, and the most precise needs of our clients. The first version, still in development, originally made to Programming Techniques and Software Design disciplines, at University of Brasília, Brazil for Software Engineering bachelor course.
 
-1. [What is this about?]()
+1. [What is this about?](https://github.com/luizguilherme5/techvet-frontend/wiki#why-you-are-making-this-project)
 1. [Why you are making this project?]()
 1. [Who is the public to TechVet?]()
 1. [Where i can adquire this software?]()
