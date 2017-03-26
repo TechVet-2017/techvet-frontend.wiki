@@ -4,7 +4,7 @@
 * [Overview]()
 * [License]()
 * [Contact]()
-* [Repository Policy]()
+* [Repository Policy](https://github.com/luizguilherme5/techvet-frontend/wiki/Repository-Policy)
 
 ### Project Management
 * [Opening letter]()
