@@ -54,7 +54,7 @@ This table store the bath and cough data:
 
 | **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_bath_cough| Choose service Identity   | Integer | -   | - | Primary Key|
+| id_bath_cough| Bath cough identity   | Integer | -   | - | Primary Key|
 | service| Description of the service provided   | Varchar | -   | 200 | Fereing Key|
 
 
