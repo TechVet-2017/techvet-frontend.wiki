@@ -60,7 +60,7 @@ This table store the anamnesis data:
 ### CLINICAL_HISTORY
 **Table description**
 
-This table store the anamnesis data:
+This table store the clinical history data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
@@ -86,3 +86,28 @@ This table store the physical exam data:
 | mucous_membranes | Animal mucous membranes  | Inteiro | - | 1 | Pulse can only be 0(Norma stained), 1(Hypo stained) or 2(hyper stained)|
 | heart_frequency | Heart rate of animal in beats per minute  | Inteiro | - | 3 | - |
 | respiratory_frequency | Heart rate of animal in movements per minute  | Inteiro | - | 3 | - |
+
+### CLINICAL_SUSPICION
+**Table description**
+
+This table store the clinical suspicion data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_clinical_suspicion | Clinical suspicion identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| box | Box number     | Integer | -   | - | - |
+| input | Data and time of input     | Datetime | DD/MM/AAAA HH:MM   | - | - |
+| output_prevision | Expected date of output     | Date | DD/MM/AAAA   | 12 | - |
+| output | Data and time of output     | Datetime | -   | DD/MM/AAAA HH:MM | - |
+
+### COMPLEMENTARY_EXAM
+**Table description**
+
+This table store the anamnesis data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_clinical_history | Clinical history identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| clinical_signs | Animal clinical signs     | Varchar | -   | 200 | -|
