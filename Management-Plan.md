@@ -31,3 +31,11 @@
   
 <h2> 3.3. RUP
  
+  Another demand is the use of a few artifacts found in the Rational Unified Process (RUP). Not only are they required by one of the disciplines, they are also valuable managment tools that will be used by the team during the course of the project. The chosen artifacts are:  
+  - Project Vision;  
+  - Requirements Definition;  
+  - Costs Management Plan;  
+  - Human Resources Management Plan;  
+  - Architecture Document;  
+  - Data Dictionary;  
+  - Human Resources Management Plan.
