@@ -54,7 +54,7 @@ This table store the chosse type for aten:
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_choose_service| Choose service Identity   | Integer | -   | - | Primary Key|
-| id_patient| Patient identify number   | Integer | -   | - | Primary Key|
+| id_patient| Patient identify number   | Integer | -   | - | Fereing Key|
 | chosse| Chosse for service      | Integer | -   | - |Size can only be 0(vaccination), 1(common consultation), 2(hospitalization) or 3(surgery)|
 
 ### ANAMNESIS
