@@ -8,7 +8,8 @@
 
 ### Project Management
 * [Opening letter]()
-* [Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Management-Plan)
+* [Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Management-Plan)  
+* [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)  
 
 ### Software Development
 * [Vision]()
