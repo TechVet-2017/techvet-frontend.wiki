@@ -104,10 +104,50 @@ This table store the clinical suspicion data:
 ### COMPLEMENTARY_EXAM
 **Table description**
 
-This table store the anamnesis data:
+This table store the complementary exam data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_clinical_history | Clinical history identify number     | Integer | -   | - | -|
+| id_complementary_exam | Complementary exam identify number     | Integer | -   | - | -|
 | id_patient | Patient identify number     | Integer | -   | - | -|
-| clinical_signs | Animal clinical signs     | Varchar | -   | 200 | -|
+| exam | Types of Exam (Blood, stool, urine, scraped, x-ray, ultrasound, cerumen, biopsy)     | Integer | -   | 1 | Exam can only be 0 (Blood), 1(stool), 2(urine), 3(scraped), 4(x-ray), 5(ultrasound), 6(cerumen) or 7(biopsy)|
+| blood | Blood type     | Integer | -   | - | Exam can only be 0(A+), 1(A-), 2(B+), 3(B-), 4(AB+), 5(AB-), 6(O+), 7 (O-)|
+| upload_file | Upload file in PDF     | Blob | pdf   | - | -|
+| ultrasonography | Generate file in PDF     | Blob | pdf   | - | -|
+
+### PRELIMINARY_MEDICATION
+**Table description**
+
+This table store the preliminary medication data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_preliminary_medication | Preliminary medication identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| medicine_preliminary | Medicine for patient | Varchar | -   | 200 | -|
+| dosage_preliminary | Dosage of the drug | Varchar | -   | 45 | -|
+| frequency_preliminary | Frequency of the dosage | Varchar | -   | 45 | -|
+
+### DIAGNOSIS
+**Table description**
+
+This table store the diagnosis data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_diagnosis | Diagnosis identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| text_diagnosis | Diagnosis     | Varchar | -   | 200 | -|
+
+### PROGNOSIS
+**Table description**
+
+This table store the prognosis data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_prognosis | Prognosis identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| select_prognosis | Prognosis to be selected      | Integer | 0-favorable, 1-reserved, 2-unfavorable   | 1 | Exam can only be 0 (favorable), 1 (reserved) or 2(unfavorable)|
+| text_prognosis | Prognosis     | Varchar | -   | 200 | -|
+
