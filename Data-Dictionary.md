@@ -46,10 +46,21 @@ This table store the patient data:
 | coat | Animal skin shape | Varchar | -  | 10  | - |
 | weight | Animal weight | Float | -  | -  | Required |
 
+### BATH_COUGH
+**Table description**
+
+This table store the bath and cough data:
+
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_bath_cough| Choose service Identity   | Integer | -   | - | Primary Key|
+| service| Description of the service provided   | Varchar | -   | 200 | Fereing Key|
+
+
 ### CLINICAL_RECORD
 **Table description**
 
-This table store the chosse type for aten:
+This table store the clinical record data::
 
 | **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
@@ -58,7 +69,6 @@ This table store the chosse type for aten:
 | anamnesis| Animal diasease history      | Varchar | -   | - |-|
 | clinical_history| Animal clinical signs     | Varchar | -   | 200 |-|
 | diagnosis| Animal diagnosis    | Varchar | -   | 200 |-|
-
 
 ### PHYSICAL_EXAM
 **Table description**
@@ -157,7 +167,7 @@ This table store the close service data:
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_close_service | Close service identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| closure_reason | Patient identify number     | Integer | -   | - | Foreing Key|
+| closure_reason | Patient identify number     | Integer | -   | - | Unrequired|
 | item | Diagnosis     | Varchar | -   | 200 | -|
 | amount | Diagnosis     | Integer | -   | 200 | -|
 | value | Diagnosis     | Float | -   | 200 | -|
