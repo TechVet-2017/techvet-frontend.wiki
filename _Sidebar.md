@@ -14,7 +14,8 @@
 * [Architecture]()
 * [High Fidelity Prototype]()
 * [Project Glossary](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Glossary)
-* [Data Dictionary](https://github.com/luizguilherme5/techvet-frontend/wiki/Data-Dictionary) 
+* [Data Dictionary](https://github.com/luizguilherme5/techvet-frontend/wiki/Data-Dictionary)
+* [Project Style Guide](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Style-Guide) 
 
 ### Meetings
 * [First in person meeting]()
