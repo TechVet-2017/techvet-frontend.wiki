@@ -151,3 +151,18 @@ This table store the prognosis data:
 | select_prognosis | Prognosis to be selected      | Integer | 0-favorable, 1-reserved, 2-unfavorable   | 1 | Exam can only be 0 (favorable), 1 (reserved) or 2(unfavorable)|
 | text_prognosis | Prognosis     | Varchar | -   | 200 | -|
 
+### SPECIFIC_MEDICATION
+**Table description**
+
+This table store the specific medication data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_specific_medication | Specific medication identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
+| medicine_clinic | Medicine for patient at the clinic     | Varchar | -   | 200 | -|
+| dosage_clinic | Dosage of the drug at the clinic     | Varchar | -   | 45 | -|
+| frequency_clinic | Frequency of the dosage at the clinic     | Varchar | -   | 45 | -|
+| medicine_home | Medicine for patient at home    | Varchar | -   | 200 | -|
+| dosage_home | Dosage of the drug at home     | Varchar | -   | 45 | -|
+| frequency_home | Frequency of the dosage at home     | Varchar | -   | 45 | -|
