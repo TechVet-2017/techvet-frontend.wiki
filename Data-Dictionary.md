@@ -57,7 +57,7 @@ This table store the chosse type for aten:
 | id_patient| Patient identify number   | Integer | -   | - | Fereing Key|
 | anamnesis| Animal diasease history      | Varchar | -   | - |-|
 | clinical_history| Animal clinical signs     | Varchar | -   | 200 |-|
-
+| diagnosis| Animal diagnosis    | Varchar | -   | 200 |-|
 
 
 ### PHYSICAL_EXAM
@@ -119,17 +119,6 @@ This table store the preliminary medication data:
 | medicine_preliminary | Medicine for patient | Varchar | -   | 200 | -|
 | dosage_preliminary | Dosage of the drug | Varchar | -   | 45 | -|
 | frequency_preliminary | Frequency of the dosage | Varchar | -   | 45 | -|
-
-### DIAGNOSIS
-**Table description**
-
-This table store the diagnosis data:
-
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_diagnosis | Diagnosis identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| text_diagnosis | Diagnosis     | Varchar | -   | 200 | -|
 
 ### PROGNOSIS
 **Table description**
