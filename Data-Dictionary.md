@@ -66,7 +66,14 @@ This table store the clinical record data::
 | **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | c_protocol| Choose service Identity   | Integer | -   | - | Primary Key|
-| id_patient| Patient identify number   | Integer | -   | - | Fereing Key|
+| id_patient| Patient identify number   | Integer | -   | - | Foreing Key|
+| id_physical_exam | Physical exam identify number     | Integer | -   | - | Foreing Key|
+| id_clinical_suspicion | Clinical suspicion identify number     | Integer | -   | - | Foreing Key|
+| id_complementary_exam | Complementary exam identify number     | Integer | -   | - | Foreing Key|
+| id_preliminary_medication | Preliminary medication identify number     | Integer | -   | - | Foreing Key|
+| id_prognosis | Prognosis identify number     | Integer | -   | - | Foreing Key|
+| id_specific_medication | Specific medication identify number     | Integer | -   | - | Foreing Key|
+| id_close_service | Close service identify number     | Integer | -   | - | Foreing Key|
 | anamnesis| Animal diasease history      | Varchar | -   | - |-|
 | clinical_history| Animal clinical signs     | Varchar | -   | 200 |-|
 | diagnosis| Animal diagnosis    | Varchar | -   | 200 |-|
