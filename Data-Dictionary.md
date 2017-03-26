@@ -31,7 +31,7 @@ This table store the owner data:
 ### PATIENT
 **Table description**
 
-This table store the owner data:
+This table store the patient data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
@@ -43,5 +43,46 @@ This table store the owner data:
 | size | Animal's hand(G, M or P) | Char | (G-grande,M-médio, P-Pequeno) | 1  | Size can only be G (large), M (medium) or P (small).  |
 | sex | Sex of the animal | Varchar | (61)99999-9999  | 14  | Required |
 | birthday | birthday’s animal | Date | DD/MM/AAAA  | 12  | - |
+| coat | Animal skin shape | Varchar | -  | 10  | - |
+| weight | Animal weight | Float | -  | -  | Required |
 
+### ANAMNESIS
+**Table description**
 
+This table store the anamnesis data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_anamnesis | Anamnesis identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| disease_history | Animal disease history     | Varchar | -   | 200 | -|
+
+### CLINICAL_HISTORY
+**Table description**
+
+This table store the anamnesis data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_clinical_history | Clinical history identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| clinical_signs | Animal clinical signs     | Varchar | -   | 200 | -|
+
+### PHYSICAL_EXAM
+**Table description**
+
+This table store the physical exam data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_physical_exam | Physical exam identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | -|
+| hydratation_status | Status(0-Hydrated, 1-Slightly dehydrated, 2-Dehydrated)     | Integer | -   | 1 | Status can only be 0 (hydrated), 1 (slightly dehydrated) or 2 (dehydrated)|
+| body_temperature | Animal body temperature     | Float | -   | - | Greater than 0, required|
+| tcp | TPC (seg)     | Integer | From 1 to 5  | 200 | TPC can only be from 1 to 5|
+| pulse | Pulse of the animal | Integer | 0 or 1  | 1 | Pulse can only be 0 (strong and synchronous) or 1( weak and asynchronous)|
+| lymph_nodes | Lymph nodes of the animal | Varchar | - | 150 | Required|
+| pas | PAS | Inteiro | Varia de 0 a 300 mmHg | 3 | Required|
+| mucous_membranes | Animal mucous membranes  | Inteiro | - | 1 | Pulse can only be 0(Norma stained), 1(Hypo stained) or 2(hyper stained)|
+| heart_frequency | Heart rate of animal in beats per minute  | Inteiro | - | 3 | - |
+| respiratory_frequency | Heart rate of animal in movements per minute  | Inteiro | - | 3 | - |
