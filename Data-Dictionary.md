@@ -46,6 +46,17 @@ This table store the patient data:
 | coat | Animal skin shape | Varchar | -  | 10  | - |
 | weight | Animal weight | Float | -  | -  | Required |
 
+### CHOOSE_SERVICE
+**Table description**
+
+This table store the chosse type for aten:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_choose_service| Choose service Identity   | Integer | -   | - | Primary Key|
+| id_patient| Patient identify number   | Integer | -   | - | Primary Key|
+| chosse| Chosse for service      | Integer | -   | - |Size can only be 0(vaccination), 1(common consultation), 2(hospitalization) or 3(surgery)|
+
 ### ANAMNESIS
 **Table description**
 
