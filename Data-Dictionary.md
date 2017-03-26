@@ -22,7 +22,7 @@ This table store the owner data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_owner | Owner identify number     | Integer | -   | - | -|
+| id_owner | Owner identify number     | Integer | -   | - | Primary Key|
 | name_owner | First name of owner | Varchar | -  | 50  | Required  |
 | last_name_owner | Last name of owner | Varchar | -  | 50  | Required  |
 | phone_number | Phone number of the owner | Varchar | (61)99999-9999  | 14  | Required  |
@@ -35,8 +35,8 @@ This table store the patient data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_patient | Patient identify number     | Integer | -   | - | -|
-| id_owner | Owner identify number     | Integer | -   | - | -|
+| id_patient | Patient identify number     | Integer | -   | - | Primary Key|
+| id_owner | Owner identify number     | Integer | -   | - | Foreing Key|
 | name_patient | name of patient | Varchar | -  | 50  | Required  |
 | specie | Species of the animal (if the animal is canine or feline) | Integer | (0-canine, 1-feline)  | 1  | Specie can only be 0(canine) or 1(feline).  |
 | breed | Animal’s breed | Varchar | -  | 20  | Required  |
@@ -53,8 +53,8 @@ This table store the anamnesis data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_anamnesis | Anamnesis identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_anamnesis | Anamnesis identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | disease_history | Animal disease history     | Varchar | -   | 200 | -|
 
 ### CLINICAL_HISTORY
@@ -64,8 +64,8 @@ This table store the clinical history data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_clinical_history | Clinical history identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_clinical_history | Clinical history identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | clinical_signs | Animal clinical signs     | Varchar | -   | 200 | -|
 
 ### PHYSICAL_EXAM
@@ -75,8 +75,8 @@ This table store the physical exam data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_physical_exam | Physical exam identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_physical_exam | Physical exam identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | hydratation_status | Status(0-Hydrated, 1-Slightly dehydrated, 2-Dehydrated)     | Integer | -   | 1 | Status can only be 0 (hydrated), 1 (slightly dehydrated) or 2 (dehydrated)|
 | body_temperature | Animal body temperature     | Float | -   | - | Greater than 0, required|
 | tcp | TPC (seg)     | Integer | From 1 to 5  | 200 | TPC can only be from 1 to 5|
@@ -94,8 +94,8 @@ This table store the clinical suspicion data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_clinical_suspicion | Clinical suspicion identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_clinical_suspicion | Clinical suspicion identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | box | Box number     | Integer | -   | - | - |
 | input | Data and time of input     | Datetime | DD/MM/AAAA HH:MM   | - | - |
 | output_prevision | Expected date of output     | Date | DD/MM/AAAA   | 12 | - |
@@ -108,8 +108,8 @@ This table store the complementary exam data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_complementary_exam | Complementary exam identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_complementary_exam | Complementary exam identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | exam | Types of Exam (Blood, stool, urine, scraped, x-ray, ultrasound, cerumen, biopsy)     | Integer | -   | 1 | Exam can only be 0 (Blood), 1(stool), 2(urine), 3(scraped), 4(x-ray), 5(ultrasound), 6(cerumen) or 7(biopsy)|
 | blood | Blood type     | Integer | -   | - | Exam can only be 0(A+), 1(A-), 2(B+), 3(B-), 4(AB+), 5(AB-), 6(O+), 7 (O-)|
 | upload_file | Upload file in PDF     | Blob | pdf   | - | -|
@@ -122,8 +122,8 @@ This table store the preliminary medication data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_preliminary_medication | Preliminary medication identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_preliminary_medication | Preliminary medication identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | medicine_preliminary | Medicine for patient | Varchar | -   | 200 | -|
 | dosage_preliminary | Dosage of the drug | Varchar | -   | 45 | -|
 | frequency_preliminary | Frequency of the dosage | Varchar | -   | 45 | -|
@@ -135,8 +135,8 @@ This table store the diagnosis data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_diagnosis | Diagnosis identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_diagnosis | Diagnosis identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | text_diagnosis | Diagnosis     | Varchar | -   | 200 | -|
 
 ### PROGNOSIS
@@ -146,8 +146,8 @@ This table store the prognosis data:
 
 | **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_prognosis | Prognosis identify number     | Integer | -   | - | -|
-| id_patient | Patient identify number     | Integer | -   | - | -|
+| id_prognosis | Prognosis identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | select_prognosis | Prognosis to be selected      | Integer | 0-favorable, 1-reserved, 2-unfavorable   | 1 | Exam can only be 0 (favorable), 1 (reserved) or 2(unfavorable)|
 | text_prognosis | Prognosis     | Varchar | -   | 200 | -|
 
