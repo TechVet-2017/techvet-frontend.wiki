@@ -2,8 +2,6 @@
 
 ## **About**
 * [Overview]()
-* [License]()
-* [Contact]()
 * [Repository Policy](https://github.com/luizguilherme5/techvet-frontend/wiki/Repository-Policy)
 
 ### Project Management
@@ -22,20 +20,15 @@
 * [First in person meeting]()
 
 ### Boards
-* [Product Backlog]()
-* [Kanban]()
+* [Zenhub](https://github.com/luizguilherme5/techvet-frontend#boards?repos=85718659,84966110)
 * [Programming Pairs]()
-* [Features and User Stories]()
+* [Use Cases]()
 * [Interation Plan]()
-* [EVM Graph]()
-* [Burn Down Graph]()
 
 ## **Development Tools**
 * [Java]()
 * [ReactJS]()
-* [Redux]()
-* [JavaServer Faces]()
 * [Maven]()
 * [Apache Tomcat]()
-* [Karma]()
-* [JSX]()
+* [MySQL]()
+* [JQuery]()
