@@ -83,7 +83,7 @@ This table store the physical exam data:
 | pulse | Pulse of the animal | Integer | 0 or 1  | 1 | Pulse can only be 0 (strong and synchronous) or 1( weak and asynchronous)|
 | lymph_nodes | Lymph nodes of the animal | Varchar | - | 150 | Required|
 | pas | PAS | Inteiro | Varia de 0 a 300 mmHg | 3 | Required|
-| mucous_membranes | Animal mucous membranes  | Inteiro | - | 1 | Pulse can only be 0(Norma stained), 1(Hypo stained) or 2(hyper stained)|
+| mucous_membranes | Animal mucous membranes  | Inteiro | - | 1 | Mucous membranes can only be 0(Norma stained), 1(Hypo stained) or 2(hyper stained)|
 | heart_frequency | Heart rate of animal in beats per minute  | Inteiro | - | 3 | - |
 | respiratory_frequency | Heart rate of animal in movements per minute  | Inteiro | - | 3 | - |
 
@@ -111,7 +111,7 @@ This table store the complementary exam data:
 | id_complementary_exam | Complementary exam identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
 | exam | Types of Exam (Blood, stool, urine, scraped, x-ray, ultrasound, cerumen, biopsy)     | Integer | -   | 1 | Exam can only be 0 (Blood), 1(stool), 2(urine), 3(scraped), 4(x-ray), 5(ultrasound), 6(cerumen) or 7(biopsy)|
-| blood | Blood type     | Integer | -   | - | Exam can only be 0(A+), 1(A-), 2(B+), 3(B-), 4(AB+), 5(AB-), 6(O+), 7 (O-)|
+| blood | Blood type     | Integer | -   | - | Blood can only be 0(A+), 1(A-), 2(B+), 3(B-), 4(AB+), 5(AB-), 6(O+), 7 (O-)|
 | upload_file | Upload file in PDF     | Blob | pdf   | - | -|
 | ultrasonography | Generate file in PDF     | Blob | pdf   | - | -|
 
@@ -148,7 +148,7 @@ This table store the prognosis data:
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_prognosis | Prognosis identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| select_prognosis | Prognosis to be selected      | Integer | 0-favorable, 1-reserved, 2-unfavorable   | 1 | Exam can only be 0 (favorable), 1 (reserved) or 2(unfavorable)|
+| select_prognosis | Prognosis to be selected      | Integer | 0-favorable, 1-reserved, 2-unfavorable   | 1 | This attribute can only be 0 (favorable), 1 (reserved) or 2(unfavorable)|
 | text_prognosis | Prognosis     | Varchar | -   | 200 | -|
 
 ### SPECIFIC_MEDICATION
@@ -166,3 +166,21 @@ This table store the specific medication data:
 | medicine_home | Medicine for patient at home    | Varchar | -   | 200 | -|
 | dosage_home | Dosage of the drug at home     | Varchar | -   | 45 | -|
 | frequency_home | Frequency of the dosage at home     | Varchar | -   | 45 | -|
+
+### CLOSE_SERVICE
+**Table description**
+
+This table store the close service data:
+
+| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| ----- | ----------    | ------ | ------ | ----- | ----------- |
+| id_close_service | Close service identify number     | Integer | -   | - | Primary Key|
+| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
+| closure_reason | Patient identify number     | Integer | -   | - | Foreing Key|
+| item | Diagnosis     | Varchar | -   | 200 | -|
+| amount | Diagnosis     | Integer | -   | 200 | -|
+| value | Diagnosis     | Float | -   | 200 | -|
+| subtotal | Diagnosis     | Float | -   | 200 | -|
+| total | Diagnosis     | Float | -   | 200 | -|
+| payment_status |  Payment status for service   | int | -   | 1 | Payment status can only be 0 (payment), 1 (partial payment), 2(late payment) or 3 (unpaid)|
+
