@@ -20,7 +20,7 @@ As it is contained in the tables below:
 
 This table store the owner data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_owner | Owner identify number     | Integer | -   | - | Primary Key|
 | name_owner | First name of owner | Varchar | -  | 50  | Required  |
@@ -33,7 +33,7 @@ This table store the owner data:
 
 This table store the patient data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_patient | Patient identify number     | Integer | -   | - | Primary Key|
 | id_owner | Owner identify number     | Integer | -   | - | Foreing Key|
@@ -46,45 +46,26 @@ This table store the patient data:
 | coat | Animal skin shape | Varchar | -  | 10  | - |
 | weight | Animal weight | Float | -  | -  | Required |
 
-### CHOOSE_SERVICE
+### CLINICAL_RECORD
 **Table description**
 
 This table store the chosse type for aten:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_choose_service| Choose service Identity   | Integer | -   | - | Primary Key|
+| c_protocol| Choose service Identity   | Integer | -   | - | Primary Key|
 | id_patient| Patient identify number   | Integer | -   | - | Fereing Key|
-| chosse| Chosse for service      | Integer | -   | - |Size can only be 0(vaccination), 1(common consultation), 2(hospitalization) or 3(surgery)|
+| anamnesis| Animal diasease history      | Varchar | -   | - |-|
+| clinical_history| Animal clinical signs     | Varchar | -   | 200 |-|
 
-### ANAMNESIS
-**Table description**
 
-This table store the anamnesis data:
-
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_anamnesis | Anamnesis identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| disease_history | Animal disease history     | Varchar | -   | 200 | -|
-
-### CLINICAL_HISTORY
-**Table description**
-
-This table store the clinical history data:
-
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_clinical_history | Clinical history identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| clinical_signs | Animal clinical signs     | Varchar | -   | 200 | -|
 
 ### PHYSICAL_EXAM
 **Table description**
 
 This table store the physical exam data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_physical_exam | Physical exam identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
@@ -103,7 +84,7 @@ This table store the physical exam data:
 
 This table store the clinical suspicion data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_clinical_suspicion | Clinical suspicion identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
@@ -117,7 +98,7 @@ This table store the clinical suspicion data:
 
 This table store the complementary exam data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_complementary_exam | Complementary exam identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
@@ -131,7 +112,7 @@ This table store the complementary exam data:
 
 This table store the preliminary medication data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_preliminary_medication | Preliminary medication identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
@@ -144,7 +125,7 @@ This table store the preliminary medication data:
 
 This table store the diagnosis data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_diagnosis | Diagnosis identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
@@ -155,7 +136,7 @@ This table store the diagnosis data:
 
 This table store the prognosis data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_prognosis | Prognosis identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
@@ -167,7 +148,7 @@ This table store the prognosis data:
 
 This table store the specific medication data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_specific_medication | Specific medication identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
@@ -183,7 +164,7 @@ This table store the specific medication data:
 
 This table store the close service data:
 
-| **Fild** | **Description**    | **Tipe** | Format | Size | Restrictions |
+| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_close_service | Close service identify number     | Integer | -   | - | Primary Key|
 | id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
