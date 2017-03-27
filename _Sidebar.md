@@ -22,7 +22,7 @@
 
 ### Boards
 * [Zenhub](https://github.com/luizguilherme5/techvet-frontend#boards?repos=85718659,84966110)
-* {Programming Pairs}
+* [Programming Pairs]
 * [Use Cases]()
 * [Interation Plan]()
 
