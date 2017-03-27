@@ -73,6 +73,7 @@ This table store the clinical record data::
 | id_prognosis | Prognosis identify number     | Integer | -   | - | Foreing Key|
 | id_specific_medication | Specific medication identify number     | Integer | -   | - | Foreing Key|
 | id_close_service | Close service identify number     | Integer | -   | - | Foreing Key|
+| date_clinical_record| Date the clinical record was created  | Varchar | -   | - |-|
 | anamnesis| Animal diasease history      | Varchar | -   | - |-|
 | veterinarian| Nome of veterinarian      | Varchar | -   | - |-|
 | clinical_history| Animal clinical signs     | Varchar | -   | 200 |-|
