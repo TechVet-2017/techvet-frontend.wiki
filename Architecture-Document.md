@@ -30,7 +30,7 @@ TODO (if needed)
 
 Following is the Use Case Diagram of the TechVet application.
 
-![TechVet Use Case Diagram](/images/TechVetUseCases.png)
+![TechVet Use Case Diagram](http://i.imgur.com/AdgxeJd.png)
 
 The Atendant actor is an authorized employee, who interacts with a pet owner, inserting relevant information into the system.
 
@@ -50,8 +50,9 @@ UC11 | Load Exam File | This use case allows the user to perform an upload to th
 
 ##Logical View
 
-![Logical View Overall](/images/LogicalView.png)
+![Logical View Packages](http://i.imgur.com/etifmR5.png)
 
-![Logical View Packages](/images/LogicalView2.png)
+![Logical View Overall](http://i.imgur.com/bZH3Y7K.png)
+
 
 
