@@ -74,6 +74,7 @@ This table store the clinical record data::
 | id_specific_medication | Specific medication identify number     | Integer | -   | - | Foreing Key|
 | id_close_service | Close service identify number     | Integer | -   | - | Foreing Key|
 | anamnesis| Animal diasease history      | Varchar | -   | - |-|
+| veterinarian| Nome of veterinarian      | Varchar | -   | - |-|
 | clinical_history| Animal clinical signs     | Varchar | -   | 200 |-|
 | diagnosis| Animal diagnosis    | Varchar | -   | 200 |-|
 
