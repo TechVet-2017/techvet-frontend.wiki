@@ -45,7 +45,6 @@ This table store the patient data:
 | sex | Sex of the animal | Varchar | (61)99999-9999  | 14  | Required |
 | birthday | birthday’s animal | Date | DD/MM/AAAA  | 12  | - |
 | coat | Animal skin shape | Varchar | -  | 10  | - |
-| weight | Animal weight | Float | -  | -  | Required |
 
 ### BATH_COUGH
 **Table description**
@@ -96,6 +95,8 @@ This table store the physical exam data:
 | mucous_membranes | Animal mucous membranes  | Inteiro | - | 1 | Mucous membranes can only be 0(Norma stained), 1(Hypo stained) or 2(hyper stained)|
 | heart_frequency | Heart rate of animal in beats per minute  | Inteiro | - | 3 | - |
 | respiratory_frequency | Heart rate of animal in movements per minute  | Inteiro | - | 3 | - |
+| weight | Animal weight | Float | -  | -  | Required |
+
 
 ### CLINICAL_SUSPICION
 **Table description**
