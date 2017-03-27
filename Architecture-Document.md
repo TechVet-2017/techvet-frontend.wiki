@@ -1,4 +1,4 @@
-#Software Architecture Document
+# Software Architecture Document
 
 ## Version History
 
@@ -8,25 +8,25 @@ v0.1 | Lucas Amoêdo | Create Document | 26/03
 v0.2 | Lucas Amoêdo, Flávio, Antônio | Elaborate Use Case Diagram | 26/03
 v0.3 | Lucas Amoêdo | Elaborate logical view diagram | 26/03
 
-##1. Introduction
+## 1. Introduction
 
-###1.1 Purpose
+### 1.1 Purpose
 
 This document describes the overall architecture of the TechVet application. It is intendend to guide the developers during the software's implementation, as well as to situate any other stakeholder to the system's architecture.
 
-###1.2 Scope
+### 1.2 Scope
 
 This document describes the entirety of the TechVet system, in an architectural point of view. It denotes the application's Use Cases and Class Diagrams, as well as its Logical View.
 
-###1.3 Definitions, Acronyms and Abbreviations
+### 1.3 Definitions, Acronyms and Abbreviations
 
 See the Glossary for term's definitions.
 
-###1.4 References
+### 1.4 References
 
 TODO (if needed)
 
-##Use Case View
+## Use Case View
 
 Following is the Use Case Diagram of the TechVet application.
 
@@ -48,7 +48,7 @@ UC09 | Generate Referral | In this use case the system generates an exam referra
 UC10 | Generate Complete Report | In this use case the system generates a report, in text file format, containig all the information of the attendance, once it is done.
 UC11 | Load Exam File | This use case allows the user to perform an upload to the application of a text file containing the results of an exam.
 
-##Logical View
+## Logical View
 
 ![Logical View Packages](http://i.imgur.com/etifmR5.png)
 
