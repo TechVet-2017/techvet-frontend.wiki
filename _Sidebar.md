@@ -12,7 +12,7 @@
 * [[Lexic and Cenaries]]
 
 ### Software Development
-* [[Vision]]
+* [Vision](https://github.com/luizguilherme5/techvet-frontend/wiki/Vision-Document)
 * [[Architecture]]
 * [[High Fidelity Prototype]]
 * [Project Glossary](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Glossary)
