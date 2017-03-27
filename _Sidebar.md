@@ -10,8 +10,6 @@
 * [[Use Cases Description]]
 * [[Costs Management]]
 * [[Lexic and Cenaries]]
-* [[Knowledge Board]]
-* [[Pairing Board]]  
 
 ### Software Development
 * [[Vision]]
@@ -23,6 +21,8 @@
 
 ### Boards
 * [Zenhub](https://github.com/luizguilherme5/techvet-frontend#boards?repos=85718659,84966110)
+* [[Knowledge Board]]
+* [[Pairing Board]]  
 
 ### Sprints Monitoring
 * [[Sprint 1]]
