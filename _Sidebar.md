@@ -1,13 +1,17 @@
 ![TechVet Logo](http://i.imgur.com/8uAE997.png)
 
 ## **About**
-* [[Overview]]
 * [Repository Policy](https://github.com/luizguilherme5/techvet-frontend/wiki/Repository-Policy)
 
 ### Project Management
-* [[Opening letter]]
 * [Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Management-Plan)  
-* [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)  
+* [[Risk Management Plan]]
+* [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)
+* [[Use Cases Description]]
+* [[Costs Management]]
+* [[Lexic and Cenaries]]
+* [[Knowledge Board]]
+* [[Pairing Board]]  
 
 ### Software Development
 * [[Vision]]
@@ -16,9 +20,6 @@
 * [Project Glossary](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Glossary)
 * [Data Dictionary](https://github.com/luizguilherme5/techvet-frontend/wiki/Data-Dictionary)
 * [Project Style Guide](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Style-Guide) 
-
-### Meetings
-* [[First in person meeting]]
 
 ### Boards
 * [Zenhub](https://github.com/luizguilherme5/techvet-frontend#boards?repos=85718659,84966110)
