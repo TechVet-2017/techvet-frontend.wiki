@@ -1,6 +1,6 @@
 # TechVet: Animal Health Management System
 ## What is this about?
-TechVet is an web aplication to help veterinary clinics and your internal management. TechVet Software Team is an development team looking for innovative veterinary, and petshop working flow. We offer user friendly applications with a high level of customization. Actually, we work with the latest technology, and the most precise needs of our clients. The first version, still in development, originally made to Programming Techniques and Software Design disciplines, at University of Brasília, Brazil for Software Engineering bachelor course.
+TechVet is an web aplication to help veterinary clinics and your internal management. TechVet Software Team is an development team looking for innovative veterinary working flow. We offer user friendly applications with a high level of customization. Actually, we work with the latest technology, and the most precise needs of our clients. The first version, still in development, originally made to Programming Techniques and Software Design disciplines, at University of Brasília, Brazil for Software Engineering bachelor course.
 
 1. [What is this about?](https://github.com/luizguilherme5/techvet-frontend/wiki#what-is-this-about)
 1. [Why you are making this project?](https://github.com/luizguilherme5/techvet-frontend/wiki#why-you-are-making-this-project)
@@ -14,7 +14,7 @@ TechVet is an web aplication to help veterinary clinics and your internal manage
 The actual process to manage clients their animals are pretty old and not automated. We are looking to a new type of software, with a simple interface that even a not computer familiar user can do everything. Mostly softwares on the marketplace are like a Windows 98 application, with a squared user interface, and you need to do a bunch of clicks to confirm a simple medical exam. We just want simplify the software-human interation.
 
 ## Who is the public to TechVet?
-If you are a Veterinary Clinic or a Pet Shop owner, this software is for you!
+If you are a Veterinary Clinic owner, this software is for you!
 
 ## Where i can adquire this software?
 Today, at nowhere, but a version will be available at this GitHub Repository to interested developers and in our website at the official worldwide launch. 
