@@ -44,7 +44,7 @@ Patient Registry – The system must allow the user the registry of the animal w
 
 Clinical File Registry – The system must allow the user the registry of the patient’s clinical file that will subject to medical appointment.
 
-Bath and Hair Cut Registry – They system must allow the user the registry of the bath and cough to the animal that will be subject to the procedure.
+Bath and Clip Registry – They system must allow the user the registry of the bath and cough to the animal that will be subject to the procedure.
 
 Financial Record – The system must allow the user the registry of the costs related to the attendance of an animal.
 
