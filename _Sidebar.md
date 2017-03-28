@@ -13,7 +13,7 @@
 
 ### Software Development
 * [Vision](https://github.com/luizguilherme5/techvet-frontend/wiki/Vision-Document)
-* [[Architecture]]
+* [[Architecture]](https://github.com/luizguilherme5/techvet-frontend/wiki/Architecture-Document)
 * [[High Fidelity Prototype]]
 * [Project Glossary](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Glossary)
 * [Data Dictionary](https://github.com/luizguilherme5/techvet-frontend/wiki/Data-Dictionary)
