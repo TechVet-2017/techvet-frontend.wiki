@@ -10,11 +10,11 @@ Below is shown the prototype of all screens of the TECH vet system.
 ![](http://i.imgur.com/FEOUUpv.png)
 ### Vaccine Card Page
 ![](http://i.imgur.com/GxrW5Hz.png)
-### Customer Service Search Page
+### Service Search Page
 ![](http://i.imgur.com/BFIsyiI.png)
-### Vaccine Calendar Page
+### Immunization Schedule Page
 ![](http://i.imgur.com/LveMfoi.png)
-### Internment Search Page
+### Hospitalization Search Page
 ![](http://i.imgur.com/puH621E.png)
 ### Financial Report Page
 ![](http://i.imgur.com/ZwI4dan.png)
@@ -22,3 +22,5 @@ Below is shown the prototype of all screens of the TECH vet system.
 ![](http://i.imgur.com/XLHhmei.png)
 ### Patient Search Page
 ![](http://i.imgur.com/vbxblvD.png)
+### Clinical Record Page
+### Bath and Grooming Record Page
