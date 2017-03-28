@@ -7,7 +7,7 @@
 * [Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Management-Plan)  
 * [[Risk Management Plan]]
 * [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)
-* [[Use Cases Description]]
+* [[Use Cases Specification]]
 * [[Costs Management]]
 * [[Lexic and Cenaries]]
 
