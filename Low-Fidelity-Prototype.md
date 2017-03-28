@@ -1,9 +1,9 @@
-Below you can see the prototype of all screens of the TECH vet system.
+Below is shown the prototype of all screens of the TECH vet system.
 
 ### Login Page
 
 ### Home Page
-
+![](http://imgur.com/1QmkBnj)
 ### Owner Registration Page
 
 ### Patient Registration Page
