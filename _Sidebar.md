@@ -5,6 +5,7 @@
 
 ### Project Management
 * [Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Management-Plan)  
+* [Requirements Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Requirements-Management-Plan)
 * [[Risk Plan]]
 * [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)
 * [[Use Cases Specification]]
