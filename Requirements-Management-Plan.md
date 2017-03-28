@@ -53,11 +53,15 @@ Github Wiki to the version based documentation. This will allow all stakeholders
 | P1 | Uneffective Management of Veterinary Clinic | The clinic employees and clients | Lack of agility on attendances and loss of data | A tool that allow manage multiple veterinary clinics  |
 
 #### 3.1.2 Necessity identification
+| ID | Necessity | Priority | Concerns | Current Solution | Suggested Solution | 
+| -- | --        | --       | --       | --               | --                 | 
 
 #### 3.1.3 Characteristic definition
-
+| ID | Characteristic |
+| -- | --             |
 #### 3.1.4 Use Cases Definition
-
+| ID | Use Case |
+| -- | --       |
 ### 3.2 Requirements traceability
 
 #### 3.2.1 Traceability tree 
@@ -70,7 +74,20 @@ Github Wiki to the version based documentation. This will allow all stakeholders
 
 #### 3.3.1 Functional Requirements Attributes (Use Cases)
 
- Os atributos dos requisitos são as propriedades inerentes a estes. Capturam informações importantes que são utilizadas para uma melhor gerência de requisitos e de projeto. Os atributos definidos para o projeto Jardim Botânico Web são:
+Requirementes attributes are the properties bind to them. The properties capture crucial information and we can use to a better management practice. The defined attributes to this project are:
+
+| Attribute | Description |
+| --        | --          |
+| Status    | Gives the idea of how complete is the requirement |
+| Priority  | Declares the relative importance of the requirement to the stakeholders |
+| Complexity | Indicate the effort level needed to the requirement implementation |
+
+##### 3.3.1.1 Requirement Attributes values
+
+For each of the requirement attributes defined there are some values they can assume. As the tables show:
+
+##### Status
+####
 
 #### 3.3.2 Requirement Attributes matrix
 
