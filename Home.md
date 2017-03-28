@@ -43,3 +43,4 @@ Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)|lucas.advc@gmail.co
 Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)|do.guilherme@hotmail.com
 Marcelo Martins|[@oliveiraMarcelo](https://github.com/oliveiraMarcelo)|martins.oliveira.mo@gmail.com
 Mateus Roriz|[@mateusvroriz](https://github.com/mateusvroriz)|mateusvroriz6b@gmail.com
+Varley Silva|[@varleysilva](https://github.com/varleysilva)|varleysilva@me.com
