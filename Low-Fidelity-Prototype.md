@@ -1,9 +1,9 @@
 Below is shown the prototype of all screens of the TECH vet system.
 
 ### 1. Login Page
-![](http://i.imgur.com/m6DCNpf.png)
+![](http://i.imgur.com/rWTxlvY.png)
 ### 2. Home Page
-![](http://i.imgur.com/T795A1G.png)
+![](http://i.imgur.com/PzKHLbn.png)
 ### 3. Owner Registration Page
 ![](http://i.imgur.com/JIRaJGG.png)
 ### 4. Patient Registration Page
