@@ -14,7 +14,7 @@
 ### Software Development
 * [Vision](https://github.com/luizguilherme5/techvet-frontend/wiki/Vision-Document)
 * [Architecture](https://github.com/luizguilherme5/techvet-frontend/wiki/Architecture-Document)
-* [High Fidelity Prototyp](https://github.com/luizguilherme5/techvet-frontend/wiki/Low-Fidelity-Prototype)
+* [Low Fidelity Prototyp](https://github.com/luizguilherme5/techvet-frontend/wiki/Low-Fidelity-Prototype)
 * [Project Glossary](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Glossary)
 * [Data Dictionary](https://github.com/luizguilherme5/techvet-frontend/wiki/Data-Dictionary)
 * [Project Style Guide](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Style-Guide) 
