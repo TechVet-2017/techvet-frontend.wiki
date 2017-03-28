@@ -1,26 +1,26 @@
 Below is shown the prototype of all screens of the TECH vet system.
 
-### Login Page
+### 1. Login Page
 ![](http://i.imgur.com/m6DCNpf.png)
-### Home Page
+### 2. Home Page
 ![](http://i.imgur.com/T795A1G.png)
-### Owner Registration Page
+### 3. Owner Registration Page
 ![](http://i.imgur.com/JIRaJGG.png)
-### Patient Registration Page
+### 4. Patient Registration Page
 ![](http://i.imgur.com/FEOUUpv.png)
-### Vaccine Card Page
+### 5. Vaccine Card Page
 ![](http://i.imgur.com/GxrW5Hz.png)
-### Service Search Page
+### 6. Service Search Page
 ![](http://i.imgur.com/BFIsyiI.png)
-### Immunization Schedule Page
+### 7. Immunization Schedule Page
 ![](http://i.imgur.com/LveMfoi.png)
-### Hospitalization Search Page
+### 8. Hospitalization Search Page
 ![](http://i.imgur.com/puH621E.png)
-### Financial Report Page
+### 9. Financial Report Page
 ![](http://i.imgur.com/ZwI4dan.png)
-### Owner Search Page
+### 10. Owner Search Page
 ![](http://i.imgur.com/XLHhmei.png)
-### Patient Search Page
+### 11. Patient Search Page
 ![](http://i.imgur.com/vbxblvD.png)
-### Clinical Record Page
-### Bath and Grooming Record Page
+### 12. Clinical Record Page
+### 13. Bath and Grooming Record Page
