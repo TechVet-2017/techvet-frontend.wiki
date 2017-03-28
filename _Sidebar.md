@@ -1,4 +1,4 @@
-![TechVet Logo](http://i.imgur.com/8uAE997.png)
+![TechVet Logo](http://i.imgur.com/uUISZ4X.png)
 
 ## **About**
 * [Repository Policy](https://github.com/luizguilherme5/techvet-frontend/wiki/Repository-Policy)
