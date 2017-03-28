@@ -1,0 +1,79 @@
+# Requirements Management Plan
+  
+---
+**Version 0.1**  
+---
+  
+## Version History  
+  
+| Version | Author   | Modification                                                | Date  |  
+| ---     | ---      | ---                                                         | ---   |
+| 0.1     | João Paulo | Document created             | 25/03 |  
+  
+## 1. Introduction
+
+### 1.1. Goal
+
+This document goal is to describe the requirements management of the TechVet project, stablishing the attributes, requirements traceability and elicitation methods to act and prevent impact on requirements changes.
+
+## 2. Requirements Management
+
+### 2.1 Responsabilities and Organization 
+
+The responsabilities upon requirement artifacts are described above:
+
+Management/Development Team: Responsable of elicitation and keep track or update the requirements if there is a change.
+
+Client: Responsable for participation on elicitation meetings and to provide information to the team.
+
+## 2.2 Tools 
+
+### 2.2.1 Elicitation tools
+
+Interview: Simple and straight forward technique that uses no-context question to reach understanding of the project goal. As a result, the primary requirements are achieved.
+
+Brainstorm: This technique generate ideas and generates creative solutions as a result of multiple combinations of ideas that appears not related. 
+
+### 2.2.2 Management tools
+
+The following tools will be used to effectively manage the requirements:
+
+Google drive to the initial documentation of the elicitated requirements.
+
+Github Wiki to the version based documentation. This will allow all stakeholders to see the requirements and changes.
+
+## 3. Requirements Management Program
+
+### 3.1 Requirements Identification 
+
+#### 3.1.1 Problem Description
+
+| ID | The problem of | Affects | Which impact is | A good solution would be |
+| -- | --             | --      | --              | --                       |
+| P1 | Uneffective Management of Veterinary Clinic | The clinic employees and clients | Lack of agility on attendances and loss of data | A tool that allow manage multiple veterinary clinics  |
+
+#### 3.1.2 Necessity identification
+
+#### 3.1.3 Characteristic definition
+
+#### 3.1.4 Use Cases Definition
+
+### 3.2 Requirements traceability
+
+#### 3.2.1 Traceability tree 
+
+#### 3.2.2 Requirement dependency matrix 
+
+#### 3.2.3 Requirement traceability matrix 
+
+### 3.3 Attributes 
+
+#### 3.3.1 Functional Requirements Attributes (Use Cases)
+
+ Os atributos dos requisitos são as propriedades inerentes a estes. Capturam informações importantes que são utilizadas para uma melhor gerência de requisitos e de projeto. Os atributos definidos para o projeto Jardim Botânico Web são:
+
+#### 3.3.2 Requirement Attributes matrix
+
+### 3.4 Requirement change management and workflow
+
+## 4. Mark
