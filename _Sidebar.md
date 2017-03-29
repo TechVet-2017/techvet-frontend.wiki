@@ -15,6 +15,7 @@
 
 ## **Use Case Specification**
 * [C1UC1 - Maintain Owner](https://github.com/luizguilherme5/techvet-frontend/wiki/C1UC1-Maintain-Owner)
+* [C1UC2 - Maintain Patient](https://github.com/luizguilherme5/techvet-frontend/wiki/C1-UC2-Maintain-Patient)
 
 ### Software Development
 * [Vision](https://github.com/luizguilherme5/techvet-frontend/wiki/Vision-Document)
