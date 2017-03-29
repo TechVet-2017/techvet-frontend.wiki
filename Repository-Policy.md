@@ -14,7 +14,7 @@
 * The Master Branch is protected, therefore it can`t receive direct commits. It contains the stable version of the project.
 * The development branch will be protected as well and is where the work of the entire team will be unified. If the branch is stable and generates a functional build a pull request for the master branch must be performed in every sprint.
 * The other branches should be created for the development of an issue x and must have the same name of the issue in question following the pattern:
-`C1UC1_name_of_feature` Upon completion (stable and properly tested code) of the functionality the pull request to development should be done.
+`C1UC1_name_of_use_case_backend` or `C1UC1_name_of_use_case_frontend` Upon completion (stable and properly tested code) of the functionality the pull request to development should be done.
 * At the beginning of each day, before developing any functionality the developer must update the branch in which he will work with the branch development, to ensure that his branch is with all the work done with the previous day and avoid greater problems using the `pull --rebase`.
 * At the end of the sprint, the developers must submit a pull request from his branch, with tests, to branch development.
 * Issues should be closed as soon as the code is accepted and integrated.
