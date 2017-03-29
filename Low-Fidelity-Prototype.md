@@ -12,17 +12,17 @@ Below is shown the prototype of all screens of the TECH vet system.
 ![](http://i.imgur.com/jXnsAbo.png)
 ### 6. Service Search Page
 ![](http://i.imgur.com/MJHTPSK.png)
-### 7. Immunization Schedule Page
+### 7. Vaccination Schedule Page
 ![](http://i.imgur.com/RV49KXX.png)
 ### 8. Hospitalization Search Page
 ![](http://i.imgur.com/RHvyCwE.png)
-### 9. Financial Report Page
+### 9. Financial Reporting Page
 ![](http://i.imgur.com/eOplnw6.png)
 ### 10. Owner Search Page
 ![](http://i.imgur.com/XLHhmei.png)
 ### 11. Patient Search Page
 ![](http://i.imgur.com/X4GLNTW.png)
-### 12. Clinical Record (Vaccine) Page
+### 12. Clinical Record (Vaccination) Page
 ### 13. Clinical Record (Appointment) Page
 ### 14. Bath and Grooming Record Page
 ![](http://i.imgur.com/TWJ5krk.png)
