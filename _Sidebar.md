@@ -12,7 +12,7 @@
 * [[Lexic and Cenaries]]
 
 ## **Use Case Specification**
-* [C1UC1 - Maintain Owner]()
+* [C1UC1 - Maintain Owner](https://github.com/luizguilherme5/techvet-frontend/wiki/C1UC1-Maintain-Owner)
 
 ### Software Development
 * [Vision](https://github.com/luizguilherme5/techvet-frontend/wiki/Vision-Document)
