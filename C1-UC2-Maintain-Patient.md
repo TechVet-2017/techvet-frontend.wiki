@@ -51,3 +51,23 @@ If in the step 2 of the basic flow, the worker wishes to delete one of the exist
 3. The worker confirms the operation.  
 4. The system jumps to step 10 of the Basic Flow.  
   
+### 5.3. Worker does not inform all the patient's informations.  
+
+If in the step 6 of the Basic Flow:  
+  
+1. The system displays an Error message.  
+2. The worker returns to step 6 of the Basic Flow.  
+  
+## 6. Post-conditions  
+  
+### 6.1. Successful Completion  
+  
+The patient has been successfully registered and the system logs have been updated.  
+  
+### 6.2. Failure Condition  
+  
+The logs have been updated accordingly.  
+  
+## 7. Special Requirements  
+  
+[SR:C1UC1-1] - The System shall keep a log with the Worker that performed the registration, the owner that was registered, the date and time of the registration. SR: Special Requirement.
