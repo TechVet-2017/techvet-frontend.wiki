@@ -8,9 +8,11 @@
 * [Requirements Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Requirements-Management-Plan)
 * [[Risk Plan]]
 * [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)
-* [Use Case Specification](https://github.com/luizguilherme5/techvet-frontend/wiki/Use-Case-Specification)
 * [[Costs]]
 * [[Lexic and Cenaries]]
+
+## **Use Case Specification**
+* [C1UC1 - Maintain Owner]()
 
 ### Software Development
 * [Vision](https://github.com/luizguilherme5/techvet-frontend/wiki/Vision-Document)
@@ -38,3 +40,5 @@
 * [[Apache Tomcat]]
 * [[MySQL]]
 * [[JQuery]]
+
+
