@@ -1,7 +1,7 @@
 # Requirements Management Plan
   
 ---
-**Version 0.1**  
+**Version 0.2**  
 ---
   
 ## Version History  
@@ -9,7 +9,7 @@
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | João Paulo | Document created             | 25/03 |  
-  
+| 0.2     | João Paulo | Added requirements traceability             | 29/03 |  
 ## 1. Introduction
 
 ### 1.1. Goal
@@ -55,13 +55,38 @@ Github Wiki to the version based documentation. This will allow all stakeholders
 #### 3.1.2 Necessity identification
 | ID | Necessity | Priority | Concerns | Current Solution | Suggested Solution | 
 | -- | --        | --       | --       | --               | --                 | 
+| P1N1 | Effectively and efficiently manage the records on the clinic | High | Inefficience on keeping track of records | Legacy System with many unused features | An optimized system that keeps track of all records and gives easy acess to edit/view and create them. | 
+| P1N2 | To provide management tools that helps on daily work on the clinic  | Medium | Inefficience on daily work and documentation of the work on the clinic | Paperwork and features on the legacy system | A well tailored system that fulfills the needs on work processes on the clinic | 
 
 #### 3.1.3 Characteristic definition
 | ID | Characteristic |
 | -- | --             |
+| N1C1 | Manage Clinic's clients |
+| N2C2 | Manage Clinic's work procedures |
+| N2C3 | Manage outer procedures |
+| N1C4 | View patient's vaccination information |
+| N2C5 | Manage Financial related topics |
+
 #### 3.1.4 Use Cases Definition
 | ID | Use Case |
 | -- | --       |
+| C1UC1 | Maintain Owner |
+| C1UC2 | Maintain Patient |
+| C2UC3 | Maintain Clinical Record |
+| C2UC4 | Maintain Bath and Grooming Record |
+| C2UC5 | Maintain Appointment Record |
+| C2UC6 | Login |
+| C2UC7 | View Hospitalization |
+| C3UC8 | Generate Medical Prescription |
+| C3UC10 | Generate Complete Report |
+| C3UC9 | Generate Exam Routing |
+| C3UC11 | Load Exam File |
+| C4UC12 | View Vaccine Card |
+| C4UC13 | View Vaccination Schedule |
+| C5UC14 | Generate Financial Report |
+| C5UC15 | Register Costs |
+| C5UC16 | Evaluate Owner |
+
 ### 3.2 Requirements traceability
 
 #### 3.2.1 Traceability tree 
