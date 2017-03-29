@@ -70,4 +70,4 @@ The logs have been updated accordingly.
   
 ## 7. Special Requirements  
   
-[SR:C1UC1-1] - The System shall keep a log with the Worker that performed the registration, the owner that was registered, the date and time of the registration. SR: Special Requirement.
+[SR:C1UC2-1] - The System shall keep a log with the Worker that performed the registration, the patient that was registered, the date and time of the registration. SR: Special Requirement.
