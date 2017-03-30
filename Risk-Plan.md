@@ -1,5 +1,3 @@
-# Risks List  
-  
 ## Version 0.1  
   
 ## Version History  
