@@ -1,7 +1,4 @@
 
-**Version 1.0**  
----
-  
 ## Version History  
   
 | Version | Author   | Modification                                                | Date  |  
