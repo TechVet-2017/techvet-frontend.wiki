@@ -1,6 +1,4 @@
-# Management Plan  
-  
----
+
 **Version 1.0**  
 ---
   
