@@ -24,5 +24,7 @@ Below is shown the prototype of all screens of the TECH vet system.
 ![](http://i.imgur.com/X4GLNTW.png)
 ### 12. Clinical Record (Vaccination) Page
 ### 13. Clinical Record (Appointment) Page
-### 14. Bath and Grooming Record Page
-![](http://i.imgur.com/TWJ5krk.png)
+### 14. Bath and Grooming Record Page 1
+![](http://i.imgur.com/1BEAfhf.png)
+### 15. Bath and Grooming Record Page 2
+![](http://i.imgur.com/SChDnMK.png)
