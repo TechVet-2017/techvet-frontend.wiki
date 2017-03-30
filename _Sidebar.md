@@ -11,7 +11,7 @@
 * [[Risk Plan]]
 * [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)
 * [[Costs]]
-* [[Lexic and Cenaries]]
+* [[Scenarios and Lexicons]]
 
 ## **Use Case Specifications**
 * [C1UC1 - Maintain Owner](https://github.com/luizguilherme5/techvet-frontend/wiki/C1UC1-Maintain-Owner)
