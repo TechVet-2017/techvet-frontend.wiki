@@ -4,9 +4,10 @@
 | **Version** | **Date**   | **Description**                                            | **Responsable** |
 | -----       | -----      | -----                                                      | -----           |
 | 0.1         | 22/03/2017 | Document creation and adaptation                           | Luiz Guilherme  |
-| 0.2         | 22/03/2017 | Adding React Topics                                        | Gustavo Braz    |
-| 0.3         | 23/03/2017 | Adding Some HTML/CSS topics                                | Luiz Guilherme  |
+| 0.2         | 22/03/2017 | Add React Topics                                           | Gustavo Braz    |
+| 0.3         | 23/03/2017 | Add Some HTML/CSS topics                                   | Luiz Guilherme  |
 | 1.0         | 23/03/2017 | First stable version of document                           | Luiz Guilherme  |
+| 1.1         | 31/03/2017 | Remove 'always use .jsx' rule for React Components         | Luiz Guilherme  |
 
 * This is an adapted guide based on the coding standard used by [Airbnb](https://github.com/airbnb/) and [Google Style Guide](https://google.github.io/styleguide/). It's utilization was adapted for utilization in the project [found here](https://github.com/luizguilherme5/techvet-frontend) and [here](https://github.com/luizguilherme5/techvet-backend). This guide can be used openly, even if is this version, an adaptation of the project cited above. 
 
@@ -49,7 +50,7 @@
 - However, multiple Stateless, or Pure, Components are allowed per file.
 - Always use JSX syntax.
 - Do not use React.createElement unless you're initializing the app from a file that is not JSX.    
-- **Extensions**: Use .jsx extension for React components.
+- **Extensions**: Use preferentially .jsx extension for React components, but .js will be accepted too.
 - **Filename**: Use PascalCase for filenames. E.g., ReservationCard.jsx.
 - **Reference Naming**: Use PascalCase for React components and camelCase for their instances. eslint: react/jsx-pascal-case
     ```javascript
