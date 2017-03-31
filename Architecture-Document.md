@@ -30,7 +30,7 @@ TODO (if needed)
 
 Following is the Use Case Diagram of the TechVet application.
 
-![TechVet Use Case Diagram](http://i.imgur.com/Pk51LRa.png)
+![TechVet Use Case Diagram](http://i.imgur.com/YfCvfLG.png)
 
 The Atendant actor is an authorized employee, who interacts with a pet owner and the veterinarian, inserting relevant information into the system.
 
