@@ -897,5 +897,3 @@ Why? Screenreaders already announce img elements as images, so there is no need 
 - When grouping selectors, keep individual selectors to a single line.
 - Place closing braces of declaration blocks on a new line.
 - Each declaration should appear on its own line for more accurate error reporting.
-
-**[⬆ Back to the top](#table-of-contents)**
