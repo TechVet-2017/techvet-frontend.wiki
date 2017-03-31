@@ -6,6 +6,7 @@ v0.1 | Lucas Amoêdo | Create Document | 26/03
 v0.2 | Lucas Amoêdo, Flávio, Antônio | Elaborate Use Case Diagram | 26/03
 v0.3 | Lucas Amoêdo | Elaborate logical view diagram | 26/03
 v0.4 | Antonio Carvalho | Updating user case diagram, user case brief discription | 31/03
+v0.5 | Antonio Carvalho | Updating user case diagram and adding a new use case | 31/03
 
 ## 1. Introduction
 
@@ -29,7 +30,7 @@ TODO (if needed)
 
 Following is the Use Case Diagram of the TechVet application.
 
-![TechVet Use Case Diagram](http://i.imgur.com/bbiquET.png)
+![TechVet Use Case Diagram](http://i.imgur.com/Pk51LRa.png)
 
 The Atendant actor is an authorized employee, who interacts with a pet owner and the veterinarian, inserting relevant information into the system.
 
@@ -53,7 +54,7 @@ UC14| Generate Financial Report | This use case allows to generate the financial
 UC15| Register Costs  | This use case allows you to add cost information for services rendered.
 UC16| Evaluate Owner | This use case allows an evaluation of the financial aspect of the owner.
 UC17 | Maintain Vaccination | This use case allows to manage the vaccination and worming of the animal.
-
+UC18 | Maintain User | This use case allows to manage all the users in the system. 
 ## Logical View
 
 ![Logical View Packages](http://i.imgur.com/etifmR5.png)
