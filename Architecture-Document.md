@@ -1,5 +1,3 @@
-# Software Architecture Document
-
 ## Version History
 
 Version | Author | Modification | Modification Date
