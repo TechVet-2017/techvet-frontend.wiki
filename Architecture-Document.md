@@ -54,7 +54,7 @@ UC13| View Vaccination Schedule | This use case allows the user to visualize the
 UC14| Generate Financial Report | This use case allows to generate the financial report of the company, encompassing all the services provided.
 UC15| Register Costs  | This use case allows you to add cost information for services rendered.
 UC16| Evaluate Owner | This use case allows an evaluation of the financial aspect of the owner
-UC17 | Maintain Vaccination |
+UC17 | Maintain Vaccination | Esse caso de uso permite gerenciar a vacinação e vermifugação do animal
 
 ## Logical View
 
