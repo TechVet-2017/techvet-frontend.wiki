@@ -62,7 +62,7 @@ The orange is for hospitalization, the blue for surgery and the gray for empty b
 ![](http://i.imgur.com/0MUWogm.png)
 ### 13.2 Part 2 with exam to upload
 ![](http://i.imgur.com/nVoSeOA.png)
-### 13.3 Part 2 Part 2 with exam alignment
+### 13.3 Part 2 with exam alignment
 ![](http://i.imgur.com/7oEw9st.png)
 ### 13.4 Part 3 for cases without hospitalization and/or surgery
 ![](http://i.imgur.com/pHTig9E.png)
