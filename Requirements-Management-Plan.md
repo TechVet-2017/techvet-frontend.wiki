@@ -64,7 +64,7 @@ Github Wiki to the version based documentation. This will allow all stakeholders
 | N1C1 | Manage Clinic's clients |
 | N2C2 | Manage Clinic's work procedures |
 | N2C3 | Manage outer procedures |
-| N1C4 | View patient's vaccination information |
+| N1C4 | Manage patient's vaccination information |
 | N2C5 | Manage Financial related topics |
 
 #### 3.1.4 Use Cases Definition
@@ -86,6 +86,8 @@ Github Wiki to the version based documentation. This will allow all stakeholders
 | C5UC14 | Generate Financial Report |
 | C5UC15 | Register Costs |
 | C5UC16 | Evaluate Owner |
+| C4UC17 | Maintain Vaccination Record |
+| C2UC18 | Maintain User |
 
 ### 3.2 Requirements traceability
 
