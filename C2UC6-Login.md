@@ -6,7 +6,7 @@
   
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
-| 0.1     | Luiz Guilherme / Antonio | Document created and C2UC18 added             | 01/04 |
+| 0.1     | Luiz Guilherme / Antonio | Document created and C2UC6 added             | 01/04 |
  
 
 ## C2UC6 - Login
@@ -38,12 +38,12 @@ If in the step 7 of the Basic Flow the user doesn’t full fill the username and
 
 ### 6. Post-conditions
 #### 6.1. Successful Completion
-The clinic worker or administrator was successfully registered and the system logs were successfully updated.
+The user was successfully logged in the system and the system logs were successfully updated.
 
 #### 6.2. Failure Condition
 The logs have been updated accordingly.
 
 ### 7 Special Requirements
-[SR:C2UC18-1] -  The System shall keep a log with the Administrator that performed the registration, the clinic worker or administrator that was registered, the date and time of the registration.
+[SR:C2UC6-1] -  The System shall keep a log with the user that performed the sign in and the date and time of the sign in.
 SR: Special Requirement.
 
