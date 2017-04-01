@@ -22,11 +22,7 @@ This document describes the entirety of the TechVet system, in an architectural 
 
 See the Glossary for term's definitions.
 
-### 1.4 References
-
-TODO (if needed)
-
-## Use Case View
+## 2. Use Case View
 
 Following is the Use Case Diagram of the TechVet application.
 
