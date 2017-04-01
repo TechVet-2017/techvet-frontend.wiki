@@ -37,12 +37,12 @@ This table store the patient data:
 | **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_patient | Patient identify number     | Integer | -   | - | Primary Key|
-| cpf | Owner identify number     | Integer | -   | - | Foreing Key|
+| cpf | Owner identify number     | Integer | -   | - | Foreign Key|
 | name_patient | name of patient | Varchar | -  | 50  | Required  |
 | specie | Species of the animal (if the animal is canine or feline) | Integer | (0-canine, 1-feline)  | 1  | Specie can only be 0(canine) or 1(feline).  |
 | breed | Animal’s breed | Varchar | -  | 20  | Required  |
 | size | Animal's hand(G, M or P) | Char | (G-grande,M-médio, P-Pequeno) | 1  | Size can only be G (large), M (medium) or P (small).  |
-| sex | Sex of the animal | Varchar | (61)99999-9999  | 14  | Required |
+| gender | Animal's gender(M, F) | Varchar | - | 1  | Required |
 | birthday | birthday’s animal | Date | DD/MM/AAAA  | 12  | - |
 | coat | Animal skin shape | Varchar | -  | 10  | - |
 
