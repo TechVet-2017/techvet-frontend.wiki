@@ -7,7 +7,7 @@
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | Luiz Guilherme / Antonio | Document created and C2UC18 added             | 01/04 |
-| 0.1     | Luiz Guilherme / Antonio | Added search, update and delete alternative flows | 01/04 | 
+| 0.2     | Luiz Guilherme / Antonio | Added search, update and delete alternative flows | 01/04 | 
 
 ## C2UC18 - Maintain User
 ### 1. Brief Description
