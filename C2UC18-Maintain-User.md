@@ -64,94 +64,94 @@ The administrator must be logged in the system
 1. The use case ends successfully.
 
 
-### 5. Invalid Alternative Flows
+### 9. Invalid Alternative Flows
 
-#### 5.1. Invalid User Complete Name
+#### 9.1. Invalid User Complete Name
 If in the step 4 of the Register Alternative Flow or in the Update Alternative Flow, the Administrator entered an invalid user complete name:
 
 1. An error will appear on the screen, telling that the name is invalid.
 2. Then the Administrator returns to the Step 4 of Register Alternative Flow or in the Update Alternative Flow.
 
-#### 5.2. Invalid username
+#### 9.2. Invalid username
 If in the step 5 of the Register Alternative Flow or in the Update Alternative Flow, the Administrator entered an invalid username:
 
 1. An error will appear on the screen, telling that the username is invalid.
 2. Then the Administrator returns to the Step 5 of Register Alternative Flow or in the Update Alternative Flow.
 
-#### 5.3. Duplicated username
+#### 9.3. Duplicated username
 If in the step 5 of the Register Alternative Flow or in the Update Alternative Flow, the Administrator entered an duplicated username:
 
 1. An error will appear on the screen, telling that the username is already registered.
 2. Then the Administrator returns to the Step 5 of Register Alternative Flow or in the Update Alternative Flow.
 
 
-#### 5.4. Invalid password
+#### 9.4. Invalid password
 If in the step 6 of the Register Alternative Flow or in the Update Alternative Flow, the Administrator entered an invalid password:
 
 1. An error will appear on the screen, telling that the password is invalid.
 2. Then the Administrator returns to the Step 6 of Register Alternative Flow or in the Update Alternative Flow.
 
 
-#### 5.5. Password not equal to confirmation password
+#### 9.5. Password not equal to confirmation password
 If in the step 7 of the Register Alternative Flow or in the Update Alternative Flow, the Administrator entered a password that don't match:
 
 1. An error will appear on the screen, telling that the password is not equal to confirmation password.
 2. Then the Administrator returns to the Step 6 of Register Alternative Flow or in the Update Alternative Flow.
 
-#### 5.6. Incomplete form information 
-##### 5.6.1. Missing User Complete Name Information
+#### 9.6. Incomplete form information 
+##### 9.6.1. Missing User Complete Name Information
 If in the step 4 of the Register Alternative Flow or in the Update Alternative Flow the Worker didn’t enter with complete name information and the step 12 of Register Alternative Flow or in the Update Alternative Flow is executed:	
 
 1. The Administrator returns to the Step 4 of the Register Alternative Flow or in the Update Alternative Flow with an error of missing complete name.
 
-##### 5.6.2. Missing Username information
+##### 9.6.2. Missing Username information
 If in the step 5 of the Register Alternative Flow or in the Update Alternative Flow the Worker didn’t enter with username information and the step 12 of Register Alternative Flow or in the Update Alternative Flow is executed:
 
 1. The Worker returns to the step 5 of the Register Alternative Flow or in the Update Alternative Flow with any error of missing username.
 
-##### 5.6.3. Missing Password information
+##### 9.6.3. Missing Password information
 If in the step 6 the Worker of the Register Alternative Flow or in the Update Alternative Flow didn’t enter with password information and the step 12 of Register Alternative Flow or in the Update Alternative Flow is executed:
 
 1. The Worker returns to the step 6 of the Register Alternative Flow or in the Update Alternative Flow with any error of missing password.
 
-##### 5.3.4. Missing Password Confirmation information
+##### 9.3.4. Missing Password Confirmation information
 If in the step 7 the Worker of the Register Alternative Flow or in the Update Alternative Flow didn’t enter with password confirmation information and the step 12 of Register Alternative Flow or in the Update Alternative Flow is executed:
 
 1. The Worker returns to the step 7 of the Register Alternative Flow or in the Update Alternative Flow with any error of missing password confirmation.
 
-#### 5.4. The Administrator canceled the registration
+#### 9.4. The Administrator canceled the registration
 If in the step 11 of the Register Alternative Flow or in the Update Alternative Flow the Worker hits Cancel the registration:
 
 1. The use case returns to the step 2 of the Register Alternative Flow or in the Update Alternative Flow and ends.
 
-#### 5.5. The Administrator was not sure of the registration
+#### 9.5. The Administrator was not sure of the registration
 If in the step 11 of the Register Alternative Flow or in the Update Alternative Flow the Worker decides to not end the registration:
 
 1. The Administrator see all the information previously entered on the screen.
 
-#### 5.6. The Adminitrator searchs for a non-existant user
+#### 9.6. The Adminitrator searchs for a non-existant user
 If in the step 2 of the Search Alternative Flow, the administrator searchs for a non-existant user:
 
 1. The table that list all the users returns a 'empty table error'.
 
-#### 5.7. The Adminitrator was not sure of the deactivation
+#### 9.7. The Adminitrator was not sure of the deactivation
 If in the step 3 of the Disable Alternative Flow, the administrator decides to not end the deactivation:
 
 1. The Administrator see all the information previously entered on the screen.
 
-#### 5.8. There's only a administrator in the system
+#### 9.8. There's only a administrator in the system
 If in the step 3 of the Disable Alternative Flow, there is only one administrator in the system:
 
 1. The Deactivation is not possible and a error message is displayed.
 
-### 6. Post-conditions
-#### 6.1. Successful Completion
+### 10. Post-conditions
+#### 10.1. Successful Completion
 The clinic worker or administrator was successfully registered and the system logs were successfully updated.
 
-#### 6.2. Failure Condition
+#### 10.2. Failure Condition
 The logs have been updated accordingly.
 
-### 7 Special Requirements
+### 11. Special Requirements
 [SR:C2UC18-1] -  The System shall keep a log with the Administrator that performed the registration, the clinic worker or administrator that was registered, the date and time of the registration.
 SR: Special Requirement.
 
