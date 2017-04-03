@@ -4,11 +4,12 @@
 | **Version** | **Date**   | **Description**                                            | **Responsable** |
 | -----       | -----      | -----                                                      | -----           |
 | 0.1         | 17/03/2017 | Document creation and adaptation                           | Adailson Santos  |
-| 0.2         | 20/03/2017 | Adding necessary tables | Adailson Santos  |
-| 0.4         | 22/03/2017 | Adding necessary tables | Adailson Santos  |
-| 0.5         | 24/03/2017 | Adding necessary modifications | Adailson Santos  |
-| 0.6         | 25/03/2017 | Doing relationships | Adailson Santos  |
-| 0.7         | 26/03/2017 | Simplifying tables | Adailson Santos  |
+| 0.2         | 20/03/2017 | Added necessary tables | Adailson Santos  |
+| 0.4         | 22/03/2017 | Added necessary tables | Adailson Santos  |
+| 0.5         | 24/03/2017 | Added necessary modifications | Adailson Santos  |
+| 0.6         | 25/03/2017 | Done relationships | Adailson Santos  |
+| 0.7         | 26/03/2017 | Simplified tables | Adailson Santos  |
+| 0.8         | 26/03/2017 | Correted some colums and added colums in owner's table | Adailson Santos  |
 
 To compose the necessary understanding of the people involved in the development with the members involved in the business context, the team sought to make a detailed glossary, playing the role of a data dictionary, a document that records data about the data - that is, metadata.
 
@@ -31,7 +32,7 @@ This table store the owner data:
 | zip_code | Zip code of the owner's place | Integer | -  | 8  | Unrequired  |
 | district | District of the owner's place | Varchar | -  | 20  | Required  |
 | public_place | Public place of the owner | Varchar | -  | 10  | Required  |
-| address_number | Number of the owner's address | Varchar | -  | 10  | Required  |
+| address_number | Number of the owner's address | Integer | -  | 10  | Required  |
 
 ### PATIENT
 **Table description**
