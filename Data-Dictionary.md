@@ -25,8 +25,8 @@ This table store the owner data:
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
 | id_owner | Owner identify number     | Integer | -   | - | Primary Key|
 | cpf | Individual Registry in Brazil     | Integer | -   | - | Primary Key|
-| name_owner | First name of owner | Varchar | -  | 50  | Required  |
-| last_name_owner | Last name of owner | Varchar | -  | 50  | Required  |
+| owner_name | First name of owner | Varchar | -  | 50  | Required  |
+| owner_last_name | Last name of owner | Varchar | -  | 50  | Required  |
 | phone_number | Phone number of the owner | Varchar | (61)99999-9999  | 14  | Required  |
 | zip_code | Zip code of the owner's place | Integer | -  | 8  | Unrequired  |
 | district | District of the owner's place | Varchar | -  | 20  | Required  |
