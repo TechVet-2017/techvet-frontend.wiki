@@ -23,11 +23,13 @@ This table store the owner data:
 
 | **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| cpf | Owner identify number     | Integer | -   | - | Primary Key|
+| id_owner | Owner identify number     | Integer | -   | - | Primary Key|
+| cpf | Individual Registry in Brazil     | Integer | -   | - | Primary Key|
 | name_owner | First name of owner | Varchar | -  | 50  | Required  |
 | last_name_owner | Last name of owner | Varchar | -  | 50  | Required  |
 | phone_number | Phone number of the owner | Varchar | (61)99999-9999  | 14  | Required  |
-| adress | Phone number of the owner | Varchar | (61)99999-9999  | 14  | Required  |
+| district | Zip code of the owner's place | Integer | -  | 8  | Unrequired  |
+| zip_code | Zip code of the owner's place | Integer | -  | 8  | Unrequired  |
 
 ### PATIENT
 **Table description**
@@ -46,14 +48,14 @@ This table store the patient data:
 | birthday | birthday’s animal | Date | DD/MM/AAAA  | 12  | - |
 | coat | Animal skin shape | Varchar | -  | 10  | - |
 
-### BATH_COUGH
+### BATH_GROOMING
 **Table description**
 
-This table store the bath and cough data:
+This table store the bath and grooming data:
 
 | **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_bath_cough| Bath cough identity   | Integer | -   | - | Primary Key|
+| id_bath_gromming| Bath and grooming identity   | Integer | -   | - | Primary Key|
 | service| Description of the service provided   | Varchar | -   | 200 | Fereing Key|
 
 
