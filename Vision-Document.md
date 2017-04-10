@@ -50,7 +50,7 @@ Financial Record – The system must allow the user the registry of the costs re
 
 Status Profile of Payment Owner - The system must allow the user the registry of information regarding the payment of the services provided, with the objective of obtaining the evaluation of the client. 
 
-## 4.4 Restrições
+## 4.4 Restrictions
 	 	 	
 * The system must be available 24 hours, 7 days a week.  
 * The system must be web.	 	 
