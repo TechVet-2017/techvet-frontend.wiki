@@ -21,7 +21,7 @@ The actual system does not allow the web access, and given that the company have
 ## 2. Profile of the current systems
 InfoPet – Clinics and pet shops management system, it’s a ample and robust system, possessing financial, cadastral and stock control. This system is an installable application, where all the data about the clients is stored in a local environment.
 
-## 3. Descrição das partes interessadas
+## 3. Description of the stakeholders 
 |Name|Description|
 |----|-----------|
 |Bov & Dog – Veterinary Clinics|Company interested in the system to be implemented.|
