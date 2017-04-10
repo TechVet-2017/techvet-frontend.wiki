@@ -18,6 +18,8 @@
 * [C1UC2 - Maintain Patient](https://github.com/luizguilherme5/techvet-frontend/wiki/C1-UC2-Maintain-Patient)
 * [C2UC6 - Login](https://github.com/luizguilherme5/techvet-frontend/wiki/C2UC6-Login) 
 * [C1UC3 - Maintain Clinical Record](https://github.com/luizguilherme5/techvet-frontend/wiki/C1UC3-Maintain-Clinical-Record)
+* [C2UC4 - Maintain Bath And Grooming](https://github.com/luizguilherme5/techvet-frontend/wiki/C2UC4---Maintain-Bath-and-Grooming)
+
 * [C2UC18 - Maintain User](https://github.com/luizguilherme5/techvet-frontend/wiki/C2UC18-Maintain-User)
 ### Software Development
 * [Vision](https://github.com/luizguilherme5/techvet-frontend/wiki/Vision-Document)
@@ -45,5 +47,4 @@
 * [[Apache Tomcat]]
 * [[MySQL]]
 * [[JQuery]]
-
 
