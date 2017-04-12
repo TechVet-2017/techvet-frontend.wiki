@@ -18,6 +18,8 @@ This use case allows the user to manage Clinical Records. This includes register
 
 1. Administrator
 1. Attendant
+1. asd
+1. 213
 
 ### 3. Preconditions
 
