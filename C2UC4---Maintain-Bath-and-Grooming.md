@@ -7,6 +7,7 @@
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | Varley Silva | Document created and C2UC4 added             | 01/04 |
+| 0.2     | Gustavo Braz | Document revision                            | 01/04 |
 
 
 ## C2UC4 - Maintain Bath And Grooming
