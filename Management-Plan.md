@@ -3,10 +3,10 @@
   
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
-| 0.1     | Leonardo | Document created; main topics written                       | 23/03 |  
+| 0.1     | Leonardo and Flávio | Document created; main topics written                       | 23/03 |  
 | 0.2     | Leonardo | Minor changes to development methodology made               | 24/03 |  
 | 1.0     | Leonardo | Document translated to english and uploaded to project wiki | 26/03 |  
-| 1.1     | João Paulo e Leonardo | Modified production life-cycle                 | 27/03 |  
+| 1.1     | João Paulo and Leonardo | Modified production life-cycle                 | 27/03 |  
   
 ## 1. Introduction  
   
