@@ -22,6 +22,8 @@ These issues were identified on the Sprint and we dispend time and effort to clo
 
 ![S1](http://i.imgur.com/92zR65b.png)
 ### 2.2 Pairing board
+
+![S1P](http://i.imgur.com/8NLqM33.png)
 ### 2.3 Pairing analysis board
 ### 2.4 Retrospective
 
