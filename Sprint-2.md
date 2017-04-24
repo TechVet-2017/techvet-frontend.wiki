@@ -19,6 +19,8 @@ Git reviewers:
 These issues were identified on the Sprint and we dispend time and effort to close them.
 ## 2. Boards
 ### 2.1 Knowledge board
+
+![S2](http://i.imgur.com/WHR4seZ.png)
 ### 2.2 Pairing board
 ### 2.3 Pairing analysis board
 
