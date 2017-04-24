@@ -22,8 +22,11 @@ These issues were identified on the Sprint and we dispend time and effort to clo
 
 ![S2](http://i.imgur.com/WHR4seZ.png)
 ### 2.2 Pairing board
+
+![S2P](http://i.imgur.com/DPckQ2Z.png)
 ### 2.3 Pairing analysis board
 
+![S2PA](http://i.imgur.com/2ObLjA5.png)
 ## 3. Result analysis
 In this Sprint None of the Use Cases were completed, this showed that our planning is wrong. These are the pairing groups reports of this spring development:
 
