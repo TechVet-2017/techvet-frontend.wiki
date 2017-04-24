@@ -3,7 +3,7 @@
 ## 1. Sprint Planning
 ### 1.1 Sprint Backlog
 
-The team defined that these would be the UC`s for this sprint. Some points were watched on picking up theses UC`s, like:
+The team defined that these would be the UC's for this sprint. Some points were watched on picking up theses UC`s, like:
 Complexity of features;
 Knowledge of the pairs;
 Sprint Timebox;
