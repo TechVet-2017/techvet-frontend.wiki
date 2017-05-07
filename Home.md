@@ -33,14 +33,14 @@ If you had any question, just ask us!
 
 | Developer           | Subject | Github                                                 | Email                         |
 |---------------------|---------|--------------------------------------------------------|-------------------------------|
-| Adailson Santos     | DSW/TC  | [@adailson2](https://github.com/adailson2)             | adailson2@gmail.com           |
-| Antonio Carvalho    | DSW/TC  | [@antoniocoj](https://github.com/antoniocoj)           | antoniojk7@gmail.com          |
-| Flávio da Costa     | DSW/TC  | [@SkiNgK](https://github.com/SkiNgK)                   | flaviocosta12@gmail.com       |
-| Gustavo Vieira      | TC      | [@gustavo2795](https://github.com/gustavo2795)         | gustavo.unb27@gmail.com       |
-| João Paulo Ferreira | DSW/TC  | [@iamferreirajp](https://github.com/iamferreirajp)     | iamferreirajp@gmail.com       |
-| Leonardo Sagmeister | DSW/TC  | [@leomeister](https://github.com/leomeister)           | leomeister22@gmail.com        |
+| Adailson Santos     | DSW/TecProg  | [@adailson2](https://github.com/adailson2)             | adailson2@gmail.com           |
+| Antonio Carvalho    | DSW/TecProg  | [@antoniocoj](https://github.com/antoniocoj)           | antoniojk7@gmail.com          |
+| Flávio da Costa     | DSW/TecProg  | [@SkiNgK](https://github.com/SkiNgK)                   | flaviocosta12@gmail.com       |
+| Gustavo Vieira      | TecProg     | [@gustavo2795](https://github.com/gustavo2795)         | gustavo.unb27@gmail.com       |
+| João Paulo Ferreira | DSW/TecProg  | [@iamferreirajp](https://github.com/iamferreirajp)     | iamferreirajp@gmail.com       |
+| Leonardo Sagmeister | DSW/TecProg | [@leomeister](https://github.com/leomeister)           | leomeister22@gmail.com        |
 | Lucas Amoêdo        | DSW     | [@LucasAmoedo](https://github.com/LucasAmoedo)         | lucas.advc@gmail.com          |
-| Luiz Guilherme      | TC      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
+| Luiz Guilherme      | TecProg      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
 | Marcelo Martins     | DSW     | [@oliveiraMarcelo](https://github.com/oliveiraMarcelo) | martins.oliveira.mo@gmail.com |
-| Mateus Roriz        | TC      | [@mateusvroriz](https://github.com/mateusvroriz)       | mateusvroriz6b@gmail.com      |
-| Varley Silva        | TC      | [@varleysilva](https://github.com/varleysilva)         | varleysilva@me.com            |
+| Mateus Roriz        | TecProg      | [@mateusvroriz](https://github.com/mateusvroriz)       | mateusvroriz6b@gmail.com      |
+| Varley Silva        | TecProg      | [@varleysilva](https://github.com/varleysilva)         | varleysilva@me.com            |
