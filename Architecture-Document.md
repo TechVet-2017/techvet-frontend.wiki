@@ -57,5 +57,9 @@ UC18 | Maintain User | This use case allows to manage all the users in the syste
 
 ![Logical View Overall](http://i.imgur.com/bZH3Y7K.png)
 
+## 3. Class Diagram
+
+![Class Diagram](http://i.imgur.com/AwqdyrM.png)
+
 
 
