@@ -1,47 +1,47 @@
-## Custo com recursos humanos
-Como o projeto é executado dentro do meio acadêmico, a base para o cálculo da integrante/hora foi baseada no [Relatório de Gestão 2016](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675), o qual detalha o custo anual por aluno de R$ 26.040,00. Para realização do cálculo ainda foi considerado que o tempo de curso são 5 anos, com um total de 240 créditos e que cada crédito equivale a 15 horas.
+## Cost with human resources
+As the project is executed within the academic environment, the basis for calculating the integral / hour was based on the [2016 Management Report] (http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download = 558: report-2016 & id = 1: report-de-gestao & Itemid = 675), which details the annual cost per student of R $ 26,040.00. To carry out the calculation it was still considered that the course time is 5 years, with a total of 240 credits and that each credit is equivalent to 15 hours.
 
-	Custo médio do integrante/hora = 
-	(custo anual x tempo de curso) ÷ (créditos do curso x horas/crédito) = 
-	(R$ 26.040,00 x 5 anos) ÷ (240 créditos x 15 horas/crédito) = R$ 36,16 /h
+Average cost of the member / hour =
+(Annual cost x course time) ÷ (course credits x hours / credit) =
+(R $ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16 / h
 
-Para obtenção do valor total por integrante de de Desenho e Técnicas de Programação (11 pessoas) considerou-se que cada trabalhe em média 5 horas/semana e que o projeto tem uma duração de 15 semanas.
+In order to obtain the total value per member of the Design and Techniques of Programming (11 people) it was considered that each work on average 5 hours / week and that the project has a duration of 15 weeks.
 
-	Custo médio por integrante = 
-	custo médio do integrante/hora x horas trabalhadas/semana x total de semanas = 
-	R$ 15,30 * 5 horas/semana * 15 semanas = R$ 2712,50.
+Average cost per member =
+Average cost of the member / hour x hours worked / week x total of weeks =
+R $ 15,30 * 5 hours / week * 15 weeks = R $ 2712,50.
 
-Abaixo pode se visualizar uma tabela com os dados referidos:
+Below you can see a table with the data mentioned:
 
-| Custo Recurso Humano |         | 
-|----------------------|----------------|
-| Custo Aluno Anual    | R$   26.040,00 |
-| Tempo de curso       | 5              |
-| Créditos do curso    | 240            | 
-| Horas/crédito        | 15             | 
-| Horas/ semana        | 5            | 
-| Semanas de trabalho  | 15             | 
-| Total por membro     | R$ 2.712,50     | 
-| Total da Equipe      | R$ 22.958,33 |
+| Human Resource Cost | |
+| ---------------------- | ---------------- |
+| Annual Student Cost | R $ 26,040.00 |
+| Course Time | 5 |
+| Course Credits | 240 |
+| Hours / Credit | 15 |
+| Hours / week | 5 |
+| Weeks of work | 15 |
+| Total per member | R $ 2,712.50 |
+| Total Team | R $ 22,958,33 |
 
-## Custo de aquisições: serviços e equipamentos.
-Cada integrante da equipe possui seu próprio notebook para uso exclusivo do mesmo. Como cada membro já possui um notebook de sua escolha e personalizado, realizou-se uma pesquisa de mercado em busca de um notebook com configurações medianas, para ser considerado como base para o cálculo do projeto, o modelo escolhido um Dell Inspiron 14 5000 no valor de R$ 1.749,00. 
+## Cost of acquisitions: services and equipment.
+Each team member has their own notebook for the exclusive use of it. As each member already owns a notebook of their choice and customized, a market research was conducted in search of a notebook with medium configurations, to be considered as basis for calculating the design, the model chosen a Dell Inspiron 14 5000 in value Of R $ 1,749.00.
 
-Os custos relacionado a serviços foi considerado a Internet Fixa da operadora Vivo com velocidade de 25 mb/s no valor de R$ 115,00.
+The costs related to services were considered the fixed Internet of the Vivo operator with a speed of 25 mb / s in the amount of R $ 115.00.
 
-| Descrição               | Unidade de Medida | Quantidade | Custo Unitário (R$) | Subtotal     |
-|-------------------------|-------------------|------------|---------------------|--------------|
-| *Equipamentos*            |                   |            |                     |              |
-| Computadores/Notebook   | Unidade           | 11         | R$ 1.749,00         | R$ 19.239,00 |
-| *Serviços*                |                   |            |                     |              |
-| Internet 25 Mbps (Vivo) | Mês               | 5          | R$115,00            | R$ 575,00    |
+| Description | Unit of measurement | About Us | Unit Cost (R $) | Subtotal |
+| ------------------------- | ------------------- | --- --------- | --------------------- | -------------- |
+| * Equipment * | | | | |
+| Computers / Notebook | Unit | 11 | R $ 1,749.00 | R $ 19,239.00 |
+| * Services * | | | | |
+| Internet 25 Mbps (Live) | Contact Us | 5 | R $ 115,00 | R $ 575,00 |
 
-## Custo total
-O custo final do projeto foi definido de acordo com o somatório do custo dos recursos humanos, equipamento e serviços. Totalizando 49,651.50.
+## Total cost
+The final cost of the project was defined according to the sum of the cost of human resources, equipment and services. Totaling 49,651.50.
 
-| Descrição               | Unidade de Medida | Quantidade | Custo Unitário (R$) | Subtotal      |
-|-------------------------|-------------------|------------|---------------------|---------------|
-| Computadores/Notebook   | Unidade           | 11         | R$  1,749.00        | R$  19,239.00 |
-| Internet 25 Mbps (Vivo) | Mês               | 5          | R$ 115.00           | R$  575.00    |
-| Membros da Equipe       | Pessoas           | 11         | R$ 2,712.50         | R$  29,837.50 |
-|                         |                   |            | **Total de Aquisições** | R$  49,651.50 |
+| Description | Unit of measurement | About us | Unit Cost (R $) | Subtotal |
+| ------------------------- | ------------------- | --- --------- | --------------------- | --------------- |
+| Computers / Notebook | Unit | 11 | $ 1,749.00 | R $ 19,239.00 |
+| Internet 25 Mbps (Live) | Contact Us | 5 | R $ 115.00 | R $ 575.00 |
+| Team Members | People | 11 | R $ 2,712.50 | R $ 29,837.50 |
+| | | | ** Total Purchases ** | R $ 49,651.50 |
