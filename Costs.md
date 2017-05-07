@@ -1,11 +1,11 @@
 ## Cost with human resources
-As the project is executed within the academic environment, the basis for calculating the integral / hour was based on the [2016 Management Report](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675), which details the annual cost per student of R $ 26,040.00. To carry out the calculation it was still considered that the course time is 5 years, with a total of 240 credits and that each credit is equivalent to 15 hours.
+As the project is executed within the academic environment, the basis for calculating the menber / hour was based on the [2016 Management Report](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675), which details the annual cost per student of R$ 26,040.00. To carry out the calculation it was still considered that the course time is 5 years, with a total of 240 credits and that each credit is equivalent to 15 hours.
 
 Average cost of the member / hour =
 (Annual cost x course time) ÷ (course credits x hours / credit) =
 (R $ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16 / h
 
-In order to obtain the total value per member of the Design and Techniques of Programming (11 people) it was considered that each work on average 5 hours / week and that the project has a duration of 15 weeks.
+In order to obtain the total value per member of the Design and Techniques of Programming (11 people) it was considered that each work on average 5 hours/week and that the project has a duration of 15 weeks.
 
 Average cost per member =
 Average cost of the member / hour x hours worked / week x total of weeks =
@@ -25,9 +25,9 @@ Below you can see a table with the data mentioned:
 | Total Team | R $ 22,958,33 |
 
 ## Cost of acquisitions: services and equipment.
-Each team member has their own notebook for the exclusive use of it. As each member already owns a notebook of their choice and customized, a market research was conducted in search of a notebook with medium configurations, to be considered as basis for calculating the design, the model chosen a Dell Inspiron 14 5000 in value Of R $ 1,749.00.
+Each team member has their own notebook for the exclusive use of it. As each member already owns a notebook of their choice and customized, a market research was conducted in search of a notebook with medium configurations, to be considered as basis for calculating, the model chosen was a Dell Inspiron 14 5000 in value of R$ 1,749.00.
 
-The costs related to services were considered the fixed Internet of the Vivo operator with a speed of 25 mb / s in the amount of R $ 115.00.
+The costs related to services were considered the fixed Internet of the Vivo operator with a speed of 25 mb/s in the amount of R$ 115.00.
 
 | Description             | Unit of measurement | About Us | Unit Cost (R $) | Subtotal      |
 |-------------------------|---------------------|----------|-----------------|---------------|
