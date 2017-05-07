@@ -3,7 +3,7 @@ As the project is executed within the academic environment, the basis for calcul
 
 	Average cost of the member / hour =
 	(Annual cost x course time) ÷ (course credits x hours / credit) =
-	(R $ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16/h
+	(R$ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16/h
 
 In order to obtain the total value per member of the Design and Techniques of Programming (11 people) it was considered that each work on average 5 hours/week and that the project has a duration of 15 weeks.
 
