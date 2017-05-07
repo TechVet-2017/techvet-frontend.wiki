@@ -38,6 +38,7 @@ Os custos relacionado a serviços foi considerado a Internet Fixa da operadora V
 
 ## Custo total
 O custo final do projeto foi definido de acordo com o somatório do custo dos recursos humanos, equipamento e serviços. Totalizando 49,651.50.
+
 | Descrição               | Unidade de Medida | Quantidade | Custo Unitário (R$) | Subtotal      |
 |-------------------------|-------------------|------------|---------------------|---------------|
 | Computadores/Notebook   | Unidade           | 11         | R$  1,749.00        | R$  19,239.00 |
