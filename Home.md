@@ -31,16 +31,16 @@ We are using to do this application, a ReactJS + JSF development module, with a 
 If you had any question, just ask us!
 ## Project Staff
 
-Developer|Github|Email
------------------------ | ---------------------|----------
-Adailson Santos |[@adailson2](https://github.com/adailson2)|adailson2@gmail.com     
-Antonio Carvalho|[@antoniocoj](https://github.com/antoniocoj)|antoniojk7@gmail.com     
-Flávio da Costa|[@SkiNgK](https://github.com/SkiNgK)|flaviocosta12@gmail.com   
-Gustavo Vieira|[@gustavo2795](https://github.com/gustavo2795)|gustavo.unb27@gmail.com
-João Paulo Ferreira|[@iamferreirajp](https://github.com/iamferreirajp)|iamferreirajp@gmail.com
-Leonardo Sagmeister|[@leomeister](https://github.com/leomeister)|leomeister22@gmail.com
-Lucas Amoêdo|[@LucasAmoedo](https://github.com/LucasAmoedo)|lucas.advc@gmail.com
-Luiz Guilherme|[@luizguilherme5](https://github.com/luizguilherme5)|do.guilherme@hotmail.com
-Marcelo Martins|[@oliveiraMarcelo](https://github.com/oliveiraMarcelo)|martins.oliveira.mo@gmail.com
-Mateus Roriz|[@mateusvroriz](https://github.com/mateusvroriz)|mateusvroriz6b@gmail.com
-Varley Silva|[@varleysilva](https://github.com/varleysilva)|varleysilva@me.com
+| Developer           | Subject | Github                                                 | Email                         |
+|---------------------|---------|--------------------------------------------------------|-------------------------------|
+| Adailson Santos     | DSW/TC  | [@adailson2](https://github.com/adailson2)             | adailson2@gmail.com           |
+| Antonio Carvalho    | DSW/TC  | [@antoniocoj](https://github.com/antoniocoj)           | antoniojk7@gmail.com          |
+| Flávio da Costa     | DSW/TC  | [@SkiNgK](https://github.com/SkiNgK)                   | flaviocosta12@gmail.com       |
+| Gustavo Vieira      | TC      | [@gustavo2795](https://github.com/gustavo2795)         | gustavo.unb27@gmail.com       |
+| João Paulo Ferreira | DSW/TC  | [@iamferreirajp](https://github.com/iamferreirajp)     | iamferreirajp@gmail.com       |
+| Leonardo Sagmeister | DSW/TC  | [@leomeister](https://github.com/leomeister)           | leomeister22@gmail.com        |
+| Lucas Amoêdo        | DSW     | [@LucasAmoedo](https://github.com/LucasAmoedo)         | lucas.advc@gmail.com          |
+| Luiz Guilherme      | TC      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
+| Marcelo Martins     | DSW     | [@oliveiraMarcelo](https://github.com/oliveiraMarcelo) | martins.oliveira.mo@gmail.com |
+| Mateus Roriz        | TC      | [@mateusvroriz](https://github.com/mateusvroriz)       | mateusvroriz6b@gmail.com      |
+| Varley Silva        | TC      | [@varleysilva](https://github.com/varleysilva)         | varleysilva@me.com            |
