@@ -29,19 +29,19 @@ Each team member has their own notebook for the exclusive use of it. As each mem
 
 The costs related to services were considered the fixed Internet of the Vivo operator with a speed of 25 mb / s in the amount of R $ 115.00.
 
-| Description | Unit of measurement | About Us | Unit Cost (R $) | Subtotal |
-| ------------------------- | ------------------- | --- --------- | --------------------- | -------------- |
-| * Equipment * | | | | |
-| Computers / Notebook | Unit | 11 | R $ 1,749.00 | R $ 19,239.00 |
-| * Services * | | | | |
-| Internet 25 Mbps (Live) | Contact Us | 5 | R $ 115,00 | R $ 575,00 |
+| Description             | Unit of measurement | About Us | Unit Cost (R $) | Subtotal      |
+|-------------------------|---------------------|----------|-----------------|---------------|
+| * Equipment *           |                     |          |                 |               |
+| Computers / Notebook    | Unit                | 11       | R$ 1,749.00    | R$ 19,239.00 |
+| * Services *            |                     |          |                 |               |
+| Internet 25 Mbps (Live) | Contact Us          | 5        | R$ 115,00      | R$ 575,00    |
 
 ## Total cost
 The final cost of the project was defined according to the sum of the cost of human resources, equipment and services. Totaling 49,651.50.
 
-| Description | Unit of measurement | Quantity | Unit Cost (R $) | Subtotal |
-| ------------------------- | ------------------- | --- --------- | --------------------- | --------------- |
-| Computers / Notebook | Unit | 11 | $ 1,749.00 | R $ 19,239.00 |
-| Internet 25 Mbps (Live) | Contact Us | 5 | R $ 115.00 | R $ 575.00 |
-| Team Members | People | 11 | R $ 2,712.50 | R $ 29,837.50 |
-| | | | ** Total Purchases ** | R $ 49,651.50 |
+| Description             | Unit of measurement | Quantity | Unit Cost (R$)       | Subtotal      |
+|-------------------------|---------------------|----------|-----------------------|---------------|
+| Computers / Notebook    | Unit                | 11       | R$ 1,749.00            | R$ 19,239.00 |
+| Internet 25 Mbps (Live) | Contact Us          | 5        | R$ 115.00            | R$ 575.00    |
+| Team Members            | People              | 11       | R$ 2,712.50          | R$ 29,837.50 |
+|                         |                     |          | ** Total Purchases ** | R$ 49,651.50 |
