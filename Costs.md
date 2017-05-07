@@ -3,13 +3,13 @@ As the project is executed within the academic environment, the basis for calcul
 
 	Average cost of the member / hour =
 	(Annual cost x course time) ÷ (course credits x hours / credit) =
-	(R $ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16 / h
+	(R $ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16/h
 
 In order to obtain the total value per member of the Design and Techniques of Programming (11 people) it was considered that each work on average 5 hours/week and that the project has a duration of 15 weeks.
 
 	Average cost per member =
 	Average cost of the member/hour x hours worked/week x total of weeks =
-	R$ 15,30 * 5 hours/week * 15 weeks = R $ 2712,50.
+	R$ 15,30 * 5 hours/week * 15 weeks = R$ 2712,50.
 
 Below you can see a table with the data mentioned:
 
@@ -21,8 +21,8 @@ Below you can see a table with the data mentioned:
 | Hours/Credit | 15 |
 | Hours/week | 5 |
 | Weeks of work | 15 |
-| Total per member | R $ 2,712.50 |
-| Total Team | R $ 22,958,33 |
+| Total per member | R$ 2,712.50 |
+| Total Team | R$ 22,958,33 |
 
 ## Cost of acquisitions: services and equipment.
 Each team member has their own notebook for the exclusive use of it. As each member already owns a notebook of their choice and customized, a market research was conducted in search of a notebook with medium configurations, to be considered as basis for calculating, the model chosen was a Dell Inspiron 14 5000 in value of R$ 1,749.00.
