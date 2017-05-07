@@ -1,5 +1,5 @@
 ## Cost with human resources
-As the project is executed within the academic environment, the basis for calculating the integral / hour was based on the [2016 Management Report] (http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download = 558: report-2016 & id = 1: report-de-gestao & Itemid = 675), which details the annual cost per student of R $ 26,040.00. To carry out the calculation it was still considered that the course time is 5 years, with a total of 240 credits and that each credit is equivalent to 15 hours.
+As the project is executed within the academic environment, the basis for calculating the integral / hour was based on the [2016 Management Report](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675), which details the annual cost per student of R $ 26,040.00. To carry out the calculation it was still considered that the course time is 5 years, with a total of 240 credits and that each credit is equivalent to 15 hours.
 
 Average cost of the member / hour =
 (Annual cost x course time) ÷ (course credits x hours / credit) =
@@ -39,7 +39,7 @@ The costs related to services were considered the fixed Internet of the Vivo ope
 ## Total cost
 The final cost of the project was defined according to the sum of the cost of human resources, equipment and services. Totaling 49,651.50.
 
-| Description | Unit of measurement | About us | Unit Cost (R $) | Subtotal |
+| Description | Unit of measurement | Quantity | Unit Cost (R $) | Subtotal |
 | ------------------------- | ------------------- | --- --------- | --------------------- | --------------- |
 | Computers / Notebook | Unit | 11 | $ 1,749.00 | R $ 19,239.00 |
 | Internet 25 Mbps (Live) | Contact Us | 5 | R $ 115.00 | R $ 575.00 |
