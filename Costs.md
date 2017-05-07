@@ -1,15 +1,15 @@
 ## Cost with human resources
 As the project is executed within the academic environment, the basis for calculating the menber / hour was based on the [2016 Management Report](http://www.dpo.unb.br/index.php?option=com_phocadownload&view=category&download=558:relatorio-2016&id=1:relatorio-de-gestao&Itemid=675), which details the annual cost per student of R$ 26,040.00. To carry out the calculation it was still considered that the course time is 5 years, with a total of 240 credits and that each credit is equivalent to 15 hours.
 
-Average cost of the member / hour =
-(Annual cost x course time) ÷ (course credits x hours / credit) =
-(R $ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16 / h
+	Average cost of the member / hour =
+	(Annual cost x course time) ÷ (course credits x hours / credit) =
+	(R $ 26,040.00 x 5 years) ÷ (240 credits x 15 hours / credit) = R $ 36.16 / h
 
 In order to obtain the total value per member of the Design and Techniques of Programming (11 people) it was considered that each work on average 5 hours/week and that the project has a duration of 15 weeks.
 
-Average cost per member =
-Average cost of the member / hour x hours worked / week x total of weeks =
-R $ 15,30 * 5 hours / week * 15 weeks = R $ 2712,50.
+	Average cost per member =
+	Average cost of the member/hour x hours worked/week x total of weeks =
+	R$ 15,30 * 5 hours/week * 15 weeks = R $ 2712,50.
 
 Below you can see a table with the data mentioned:
 
@@ -18,8 +18,8 @@ Below you can see a table with the data mentioned:
 | Annual Student Cost | R $ 26,040.00 |
 | Course Time | 5 |
 | Course Credits | 240 |
-| Hours / Credit | 15 |
-| Hours / week | 5 |
+| Hours/Credit | 15 |
+| Hours/week | 5 |
 | Weeks of work | 15 |
 | Total per member | R $ 2,712.50 |
 | Total Team | R $ 22,958,33 |
