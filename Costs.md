@@ -44,4 +44,4 @@ The final cost of the project was defined according to the sum of the cost of hu
 | Computers / Notebook    | Unit                | 11       | R$ 1,749.00            | R$ 19,239.00 |
 | Internet 25 Mbps (Live) | Contact Us          | 5        | R$ 115.00            | R$ 575.00    |
 | Team Members            | People              | 11       | R$ 2,712.50          | R$ 29,837.50 |
-|                         |                     |          | ** Total Purchases ** | R$ 49,651.50 |
+|                         |                     |          | **Total Purchases** | R$ 49,651.50 |
