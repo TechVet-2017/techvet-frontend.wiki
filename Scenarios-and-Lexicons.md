@@ -1,4 +1,9 @@
 # Scenarios and Lexicons
+|Version|Author|Modification|Modification Date|
+|-------|------|------------|-----------------|
+|v.0.1|Flávio|Introduction Scenarios| 18/04|   
+|v.0.2|Flávio, Leonardo| Scenarios | 30/04|    
+|v.1.0| Flávio, Leonardo | Scenarios, lexicons| 07/05 |
 
 ## Lexicons
 Lexicals can be found in our [project glossary](https://github.com/TechVet-2017/techvet-frontend/wiki/Project-Glossary).
