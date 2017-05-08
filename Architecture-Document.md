@@ -62,5 +62,8 @@ UC17 | Maintain Vaccination | This use case allows to manage the vaccination and
 
 ![Class Diagram](http://i.imgur.com/AwqdyrM.png)
 
+## 4. Implementation Vision
+
+![Implementation Vision](http://i.imgur.com/Ab9dsJ1.png)
 
 
