@@ -13,9 +13,13 @@
 ### 2.1 Entity 
 
 OWNER = (**id**, cpf, ownerName, ownerLastName, phoneNumber, zipCode, publicPlace, addressNumber, neighborhood, complement, city, district)
+
 PACIENT = (**id**, patientName, species, breed, size, gender, birthday, coat)
+
 USER = (**id**, userFullName, userName, userPassword)
+
 BATHGROOMING = (**id**, service)
+
 CLINICALRECORD = (**id**, anamnesis, veterinarian, clinicalHistory, diagnosis, patientTemperature, capillaryFill, patientPulse, mucosasApparent, patientRespiratoryRate, patientHeartRate, patientWeight)
 
 ### 2.2 Relationship
