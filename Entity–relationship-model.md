@@ -26,10 +26,11 @@ CLINICALRECORD = (**id**, anamnesis, veterinarian, clinicalHistory, diagnosis, p
   
 OWNER – possui – PACIENT
 Um proprietário pode possuir vários pacientes, enquanto um paciente só pode ser de um proprietário.
-Cardinalidade 1:n
+Cardinalidade **1:n**
+
 PACIENT – possui – CLINICALRECORD
 Um paciente pode possuir um único registro clínico, enquanto um registro clínico pode ser de vários veículos.
-Cardinalidade n:1
+Cardinalidade **n:1**
 
   
 ## 3. Entity–relationship diagram
