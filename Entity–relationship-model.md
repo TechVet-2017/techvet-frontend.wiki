@@ -10,7 +10,7 @@
     
 ## 2. Entity–relationship model
 
-### 2.1 Entity 
+### 2.1 Entities 
 
 OWNER = (**id**, cpf, ownerName, ownerLastName, phoneNumber, zipCode, publicPlace, addressNumber, neighborhood, complement, city, district)
 
