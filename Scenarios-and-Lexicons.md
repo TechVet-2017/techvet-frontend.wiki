@@ -134,19 +134,6 @@ Lexicals can be found in our [project glossary](https://github.com/TechVet-2017/
 
 |  Scenario | C10 |
 |---|---|
-| Title  |  Search for a specific user |
-| Objective | Describe the search for a specific user in the system  |
-| Context  | The attendant uses the search filter to search for a specific user in the system  |
-| Resources  | Terminal, internet access |
-| Ator  | Attendant   |
-| Episodes  | The attendant boots the system  |
-| | Logs in |
-| | Selects the OWNERS tab |
-| | Selects the search filter |
-| | Inserts the user’s name |
-
-|  Scenario | C11 |
-|---|---|
 | Title  |  Create clinical record |
 | Objective | Describe the maintenance of a patient’s clinical record  |
 | Context  | The attendant fills a patient’s clinical record information with relevant data  |
