@@ -63,51 +63,50 @@ This table store the bath and grooming data:
 | idPatient | Patient identify number    | Integer | -   | - | Foreign Key|
 | serviceBathGromming| Description of the service provided   | Varchar | -   | 200 | Required|
 
-
-### ClinicalRecord
+### ClinicalRecordAppointment
 **Table description**
 
-This table store the clinical record data::
+This table store the clinical record appointment data:
 
-| **Field**              | **Description**                              | **Type** | **Format**                                      | **Size** | **Restrictions** |
-|------------------------|----------------------------------------------|----------|-------------------------------------------------|----------|------------------|
-| id                     |                                              | Integer  | -                                               | -        | Primary Key      |
-| idPatient              | Patient identify number                      | Integer  | -                                               | -        | Foreing Key      |
-| veterinarian           | Nome of veterinarian                         | Varchar  | -                                               | 100      | Required         |
-| anamnesis              | Animal diasease history                      | Varchar  | -                                               | 200      | Required         |
-| clinicalHistory        | Animal clinical signs                        | Varchar  | -                                               | 200      | Required         |
-| diagnosis              | Animal diagnosis                             | Varchar  | -                                               | 200      | Required         |
-| patientTemperature     | Animal body temperature                      | Float    | 11.11                                           | -        | Unrequired       |
-| capillaryFill          | Capillary fill time                          | Integer  | 11                                              | -        | Unrequired       |
-| patientPulse           | Pulse of the animal                          | Varchar  | strong and synchronous or weak and asynchronous | 20       | Unrequired       |
-| mucosasApparent        | Animal mucous apparent                       | Varchar  | Norma stained, Hypo stained or hyper stained    | 20       | Unrequired       |
-| hydrationState         | Status                                       | Varchar  | Hydrated , Slightly dehydrated or Dehydrated    | 20       | Required         |
-| lymphnodes             | Lymph nodes of the animal                    | Varchar  | -                                               | 200      | Unrequired       |
-| patientRespiratoryRate | Heart rate of animal in movements per minute | Integer  | 111                                             | -        | Unrequired       |
-| patientHeartRate       | Heart rate of animal in beats per minute     | Integer  | 111                                             | -        | Unrequired       |
-| patientWeight          | Animal weight                                | Float    | 111.11                                          | -        | Unrequired       |
-| bloodPressure          | Animal blood pressure                        | Integer  | 111/111                                         | -        | Unrequired       |
-
-### PHYSICAL_EXAM
-**Table description**
-
-This table store the physical exam data:
-
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_physical_exam | Physical exam identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| hydratation_status | Status(0-Hydrated, 1-Slightly dehydrated, 2-Dehydrated)     | Integer | -   | 1 | Status can only be 0 (hydrated), 1 (slightly dehydrated) or 2 (dehydrated)|
-| body_temperature | Animal body temperature     | Float | -   | - | Greater than 0, required|
-| tcp | TPC (seg)     | Integer | From 1 to 5  | 200 | TPC can only be from 1 to 5|
-| pulse | Pulse of the animal | Integer | 0 or 1  | 1 | Pulse can only be 0 (strong and synchronous) or 1( weak and asynchronous)|
-| lymph_nodes | Lymph nodes of the animal | Varchar | - | 150 | Required|
-| pas | PAS | Inteiro | Varia de 0 a 300 mmHg | 3 | Required|
-| mucous_membranes | Animal mucous membranes  | Inteiro | - | 1 | Mucous membranes can only be 0(Norma stained), 1(Hypo stained) or 2(hyper stained)|
-| heart_frequency | Heart rate of animal in beats per minute  | Inteiro | - | 3 | - |
-| respiratory_frequency | Heart rate of animal in movements per minute  | Inteiro | - | 3 | - |
-| weight | Animal weight | Float | -  | -  | Required |
-
+| **Field**                 | **Description**                              | **Type** | **Format**                                                       | **Size** | **Restrictions** |
+|---------------------------|----------------------------------------------|----------|------------------------------------------------------------------|----------|------------------|
+| id                        | Clinical record identify number              | Integer  | -                                                                | -        | Primary Key      |
+| idPatient                 | Patient identify number                      | Integer  | -                                                                | -        | Foreing Key      |
+| veterinarian              | Nome of veterinarian                         | Varchar  | -                                                                | 100      | Required         |
+| anamnesis                 | Animal diasease history                      | Varchar  | -                                                                | 200      | Required         |
+| clinicalHistory           | Animal clinical signs                        | Varchar  | -                                                                | 200      | Required         |
+| diagnosis                 | Animal diagnosis                             | Varchar  | -                                                                | 200      | Required         |
+| patientTemperature        | Animal body temperature                      | Float    | 11.11                                                            | -        | Unrequired       |
+| capillaryFill             | Capillary fill time                          | Integer  | 11                                                               | -        | Unrequired       |
+| patientPulse              | Pulse of the animal                          | Varchar  | Strong and synchronous or weak and asynchronous                  | 20       | Unrequired       |
+| mucosasApparent           | Animal mucous apparent                       | Varchar  | Norma stained, Hypo stained or hyper stained                     | 20       | Unrequired       |
+| hydrationState            | Status                                       | Varchar  | Hydrated , Slightly dehydrated or Dehydrated                     | 20       | Required         |
+| lymphnodes                | Lymph nodes of the animal                    | Varchar  | -                                                                | 200      | Unrequired       |
+| patientRespiratoryRate    | Heart rate of animal in movements per minute | Integer  | 111                                                              | -        | Unrequired       |
+| patientHeartRate          | Heart rate of animal in beats per minute     | Integer  | 111                                                              | -        | Unrequired       |
+| patientWeight             | Animal weight                                | Float    | 111.11                                                           | -        | Unrequired       |
+| bloodPressure             | Animal blood pressure                        | Integer  | 111/111                                                          | -        | Unrequired       |
+| clinicalProcedure         | Clinical suspicion                           | Varchar  | Hospitalization, surgery and common consultation                 | 50       | Required         |
+| surgeryType               | Name of the surgery type                     | Varchar  | -                                                                | 100      | Unrequired       |
+| boxNumber                 | Box number                                   | Integer  | -                                                                | -        | Unrequired       |
+| dateEntrance              | Date of entrance                             | Date     | dd/mm/yyyy                                                       | -        | Unrequired       |
+| datePrevisionExit         | Date of prevision exit                       | Date     | dd/mm/yyyy                                                       | -        | Unrequired       |
+| dateExit                  | Date of exit                                 | Date     | dd/mm/yyyy                                                       | -        | Unrequired       |
+| observation               | Observation description                      | Varchar  |                                                                  | 200      | Unrequired       |
+| exam                      | Types of Exam                                | Varchar  | Blood, stool, urine, scraped, x-ray, ultrasound, cerumen, biopsy | 50       | Unrequired       |
+| informations              | Exam information                             | Varchar  | -                                                                | 200      | Unrequired       |
+| preliminaryMedication     | Medicine for patient                         | Varchar  | -                                                                | 100      | Unrequired       |
+| medicationDosage          | Dosage of the drug                           | Varchar  | -                                                                | 10       | Unrequired       |
+| medicationFrequence       | Frequency of the dosage                      | Varchar  | -                                                                | 20       | Unrequired       |
+| diagnostic                | diagnostic details                           | Varchar  | -                                                                | 200      | Unrequired       |
+| prognostic                | prognostic type                              | Varchar  | Favorable, reserved or unfavorable                               | 50       | Unrequired       |
+| prognosticDetails         | prognostic details                           | Varchar  | -                                                                | 200      | Unrequired       |
+| homeMedicationName        | Medicine for patient                         | Varchar  | -                                                                | 100      | Unrequired       |
+| homeMedicationDosage      | Dosage of the drug                           | Varchar  | -                                                                | 10       | Unrequired       |
+| homeMedicationFrequency   | Frequency of the dosage                      | Varchar  | -                                                                | 20       | Unrequired       |
+| clinicMedicationName      | Medicine for patient                         | Varchar  | -                                                                | 100      | Unrequired       |
+| clinicMedicationDosage    | Dosage of the drug                           | Varchar  | -                                                                | 10       | Unrequired       |
+| clinicMedicationFrequency | Frequency of the dosage                      | Varchar  | -                                                                | 20       | Unrequired       |
 
 ### CLINICAL_SUSPICION
 **Table description**
