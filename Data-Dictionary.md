@@ -18,7 +18,7 @@ For this document we have the field, description, type, format, size and constra
 
 As it is contained in the tables below:
 
-### OWNER
+### Owner
 **Table description**
 
 This table store the owner data:
@@ -35,7 +35,7 @@ This table store the owner data:
 | publicPlace   | Public place of the owner     | Varchar   | -              | 10       | Required         |
 | addressNumber | Number of the owner's address | Bigint    | -              | 10       | Required         |
 
-### PATIENT
+### Patient
 **Table description**
 
 This table store the patient data:
@@ -52,7 +52,7 @@ This table store the patient data:
 | birthday    | birthday’s animal                                         | Date     | DD/MM/AAAA           | 12       | Unreqired        |
 | coat        | Animal skin shape                                         | Varchar  | -                    | 10       | Required         |
 
-### BATH_GROOMING
+### BatnGrooming
 **Table description**
 
 This table store the bath and grooming data:
@@ -64,27 +64,29 @@ This table store the bath and grooming data:
 | serviceBathGromming| Description of the service provided   | Varchar | -   | 200 | Required|
 
 
-### CLINICAL_RECORD
+### ClinicalRecord
 **Table description**
 
 This table store the clinical record data::
 
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| c_protocol| Choose service Identity   | Integer | -   | - | Primary Key|
-| id_patient| Patient identify number   | Integer | -   | - | Foreing Key|
-| id_physical_exam | Physical exam identify number     | Integer | -   | - | Foreing Key|
-| id_clinical_suspicion | Clinical suspicion identify number     | Integer | -   | - | Foreing Key|
-| id_complementary_exam | Complementary exam identify number     | Integer | -   | - | Foreing Key|
-| id_preliminary_medication | Preliminary medication identify number     | Integer | -   | - | Foreing Key|
-| id_prognosis | Prognosis identify number     | Integer | -   | - | Foreing Key|
-| id_specific_medication | Specific medication identify number     | Integer | -   | - | Foreing Key|
-| id_close_service | Close service identify number     | Integer | -   | - | Foreing Key|
-| date_clinical_record| Date the clinical record was created  | Varchar | -   | - |-|
-| anamnesis| Animal diasease history      | Varchar | -   | - |-|
-| veterinarian| Nome of veterinarian      | Varchar | -   | - |-|
-| clinical_history| Animal clinical signs     | Varchar | -   | 200 |-|
-| diagnosis| Animal diagnosis    | Varchar | -   | 200 |-|
+| **Field**              | **Description**                              | **Type** | **Format**                                      | **Size** | **Restrictions** |
+|------------------------|----------------------------------------------|----------|-------------------------------------------------|----------|------------------|
+| id                     |                                              | Integer  | -                                               | -        | Primary Key      |
+| idPatient              | Patient identify number                      | Integer  | -                                               | -        | Foreing Key      |
+| veterinarian           | Nome of veterinarian                         | Varchar  | -                                               | 100      | Required         |
+| anamnesis              | Animal diasease history                      | Varchar  | -                                               | 200      | Required         |
+| clinicalHistory        | Animal clinical signs                        | Varchar  | -                                               | 200      | Required         |
+| diagnosis              | Animal diagnosis                             | Varchar  | -                                               | 200      | Required         |
+| patientTemperature     | Animal body temperature                      | Float    | 11.11                                           | -        | Unrequired       |
+| capillaryFill          | Capillary fill time                          | Integer  | 11                                              | -        | Unrequired       |
+| patientPulse           | Pulse of the animal                          | Varchar  | strong and synchronous or weak and asynchronous | 20       | Unrequired       |
+| mucosasApparent        | Animal mucous apparent                       | Varchar  | Norma stained, Hypo stained or hyper stained    | 20       | Unrequired       |
+| hydrationState         | Status                                       | Varchar  | Hydrated , Slightly dehydrated or Dehydrated    | 20       | Required         |
+| lymphnodes             | Lymph nodes of the animal                    | Varchar  | -                                               | 200      | Unrequired       |
+| patientRespiratoryRate | Heart rate of animal in movements per minute | Integer  | 111                                             | -        | Unrequired       |
+| patientHeartRate       | Heart rate of animal in beats per minute     | Integer  | 111                                             | -        | Unrequired       |
+| patientWeight          | Animal weight                                | Float    | 111.11                                          | -        | Unrequired       |
+| bloodPressure          | Animal blood pressure                        | Integer  | 111/111                                         | -        | Unrequired       |
 
 ### PHYSICAL_EXAM
 **Table description**
