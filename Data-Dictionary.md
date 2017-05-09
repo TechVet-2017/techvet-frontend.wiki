@@ -32,7 +32,7 @@ This table store the owner data:
 | phoneNumber   | Phone number of the owner     | Varchar   | (61)99999-9999 | 14       | Required         |
 | zipCode       | Zip code of the owner's place | Varchar   | -              | 8        | Unrequired       |
 | district      | District of the owner's place | Varchar   | -              | 20       | Required         |
-| publicPlace   | Public place of the owner     | Varchar   | -              | 10       | Required         |
+| publicPlace   | Public place of the owner     | Varchar   | -              | 50       | Required         |
 | addressNumber | Number of the owner's address | Bigint    | -              | 10       | Required         |
 
 ### Patient
@@ -52,7 +52,7 @@ This table store the patient data:
 | birthday    | birthday’s animal                                         | Date     | DD/MM/AAAA           | 12       | Unreqired        |
 | coat        | Animal skin shape                                         | Varchar  | -                    | 10       | Required         |
 
-### BatnGrooming
+### BathGrooming
 **Table description**
 
 This table store the bath and grooming data:
@@ -150,7 +150,7 @@ This table store the close service data:
 |------------------|-------------------------------|----------|--------------------------------------------------|----------|------------------|
 | id               | Close service identify number | Integer  | -                                                | -        | Primary Key      |
 | idClinicalRecord | Patient identify number       | Integer  | -                                                | -        | Foreing Key      |
-| closure_reason   | Reason to close attendance    | Integer  | -                                                | -        | Required         |
+| Closure_reason   | Reason to close attendance    | Integer  | -                                                | -        | Required         |
 | item             | -                             | Varchar  | -                                                | 100      | -                |
 | quantity         | -                             | Integer  | -                                                | -        | -                |
 | value            | -                             | Float    | -                                                | -        | -                |
