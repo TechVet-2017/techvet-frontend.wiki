@@ -4,10 +4,12 @@
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | Adailson | Document created; main topics written                       | 08/05 |  
+| 0.2     | Adailson | Introduction developed                       | 09/05 | 
 
 ## 1. Introduction  
-  [...]
-    
+
+  This document have intention in the to show the Entity-relationship model and the diagrams supported of Project Techvet. Primarily, it's reported as abstracted entities make up the ER of business context, secondly it's found the relationships of entities of business context and finally it's described the diagrams draw for a SQL implementation in to MySQL database.
+
 ## 2. Entity–relationship model
 
 ### 2.1 Entities 
