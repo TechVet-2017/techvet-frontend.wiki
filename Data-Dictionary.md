@@ -108,88 +108,64 @@ This table store the clinical record appointment data:
 | clinicMedicationDosage    | Dosage of the drug                           | Varchar  | -                                                                | 10       | Unrequired       |
 | clinicMedicationFrequency | Frequency of the dosage                      | Varchar  | -                                                                | 20       | Unrequired       |
 
-### CLINICAL_SUSPICION
+### ClinicalRecordVaccination
 **Table description**
 
-This table store the clinical suspicion data:
+This table store the clinical record vaccination data:
 
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_clinical_suspicion | Clinical suspicion identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| box | Box number     | Integer | -   | - | - |
-| input | Data and time of input     | Datetime | DD/MM/AAAA HH:MM   | - | - |
-| output_prevision | Expected date of output     | Date | DD/MM/AAAA   | 12 | - |
-| output | Data and time of output     | Datetime | -   | DD/MM/AAAA HH:MM | - |
 
-### COMPLEMENTARY_EXAM
-**Table description**
+| **Field**                    | **Description**                              | **Type** | **Format**                                      | **Size** | **Restrictions** |
+|------------------------------|----------------------------------------------|----------|-------------------------------------------------|----------|------------------|
+| id                           | Clinical record identify number              | Integer  | -                                               | -        | Primary Key      |
+| idPatient                    | Patient identify number                      | Integer  | -                                               | -        | Foreing Key      |
+| veterinarian                 | Nome of veterinarian                         | Varchar  | -                                               | 100      | Required         |
+| anamnesis                    | Animal diasease history                      | Varchar  | -                                               | 200      | Required         |
+| clinicalHistory              | Animal clinical signs                        | Varchar  | -                                               | 200      | Required         |
+| diagnosis                    | Animal diagnosis                             | Varchar  | -                                               | 200      | Required         |
+| patientTemperature           | Animal body temperature                      | Float    | 11.11                                           | -        | Unrequired       |
+| capillaryFill                | Capillary fill time                          | Integer  | 11                                              | -        | Unrequired       |
+| patientPulse                 | Pulse of the animal                          | Varchar  | Strong and synchronous or weak and asynchronous | 20       | Unrequired       |
+| mucosasApparent              | Animal mucous apparent                       | Varchar  | Norma stained, Hypo stained or hyper stained    | 20       | Unrequired       |
+| hydrationState               | Status                                       | Varchar  | Hydrated , Slightly dehydrated or Dehydrated    | 20       | Required         |
+| lymphnodes                   | Lymph nodes of the animal                    | Varchar  | -                                               | 200      | Unrequired       |
+| patientRespiratoryRate       | Heart rate of animal in movements per minute | Integer  | 111                                             | -        | Unrequired       |
+| patientHeartRate             | Heart rate of animal in beats per minute     | Integer  | 111                                             | -        | Unrequired       |
+| patientWeight                | Animal weight                                | Float    | 111.11                                          | -        | Unrequired       |
+| bloodPressure                | Animal blood pressure                        | Integer  | 111/111                                         | -        | Unrequired       |
+| vaccinationApplicationDate   | Date of vaccine application                  | Date     | dd/mm/yyyy                                      |          | Unrequired       |
+| vaccinationName              | Vaccine name                                 | Varchar  | -                                               | 100      | Unrequired       |
+| vaccinationReturnDate        | Date of vaccine return                       | Date     | dd/mm/yyyy                                      | -        | Unrequired       |
+| vaccinationLaboratory        | Vaccine Laboratory                           | Varchar  | -                                               | 50       | Unrequired       |
+| vermifugationApplicationDate | Date of vermifuge application                | Date     | dd/mm/yyyy                                      | -        | Unrequired       |
+| vermifugeName                | Vermifuge name                               | Varchar  | -                                               | 100      | Unrequired       |
+| vermifugeDosage              | Vermifuge dosage                             | Varchar  | -                                               | 20       | Unrequired       |
+| vermifugationReturnData      | Date of vermifuge return                     | Date     | dd/mm/yyyy                                      | -        | Unrequired       |
 
-This table store the complementary exam data:
-
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_complementary_exam | Complementary exam identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| exam | Types of Exam (Blood, stool, urine, scraped, x-ray, ultrasound, cerumen, biopsy)     | Integer | -   | 1 | Exam can only be 0 (Blood), 1(stool), 2(urine), 3(scraped), 4(x-ray), 5(ultrasound), 6(cerumen) or 7(biopsy)|
-| blood | Blood type     | Integer | -   | - | Blood can only be 0(A+), 1(A-), 2(B+), 3(B-), 4(AB+), 5(AB-), 6(O+), 7 (O-)|
-| upload_file | Upload file in PDF     | Blob | pdf   | - | -|
-| ultrasonography | Generate file in PDF     | Blob | pdf   | - | -|
-
-### PRELIMINARY_MEDICATION
-**Table description**
-
-This table store the preliminary medication data:
-
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_preliminary_medication | Preliminary medication identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| medicine_preliminary | Medicine for patient | Varchar | -   | 200 | -|
-| dosage_preliminary | Dosage of the drug | Varchar | -   | 45 | -|
-| frequency_preliminary | Frequency of the dosage | Varchar | -   | 45 | -|
-
-### PROGNOSIS
-**Table description**
-
-This table store the prognosis data:
-
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_prognosis | Prognosis identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| select_prognosis | Prognosis to be selected      | Integer | 0-favorable, 1-reserved, 2-unfavorable   | 1 | This attribute can only be 0 (favorable), 1 (reserved) or 2(unfavorable)|
-| text_prognosis | Prognosis     | Varchar | -   | 200 | -|
-
-### SPECIFIC_MEDICATION
-**Table description**
-
-This table store the specific medication data:
-
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_specific_medication | Specific medication identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| medicine_clinic | Medicine for patient at the clinic     | Varchar | -   | 200 | -|
-| dosage_clinic | Dosage of the drug at the clinic     | Varchar | -   | 45 | -|
-| frequency_clinic | Frequency of the dosage at the clinic     | Varchar | -   | 45 | -|
-| medicine_home | Medicine for patient at home    | Varchar | -   | 200 | -|
-| dosage_home | Dosage of the drug at home     | Varchar | -   | 45 | -|
-| frequency_home | Frequency of the dosage at home     | Varchar | -   | 45 | -|
-
-### CLOSE_SERVICE
+### CloseService
 **Table description**
 
 This table store the close service data:
 
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_close_service | Close service identify number     | Integer | -   | - | Primary Key|
-| id_patient | Patient identify number     | Integer | -   | - | Foreing Key|
-| closure_reason | Patient identify number     | Integer | -   | - | Unrequired|
-| item | Diagnosis     | Varchar | -   | 200 | -|
-| amount | Diagnosis     | Integer | -   | 200 | -|
-| value | Diagnosis     | Float | -   | 200 | -|
-| subtotal | Diagnosis     | Float | -   | 200 | -|
-| total | Diagnosis     | Float | -   | 200 | -|
-| payment_status |  Payment status for service   | int | -   | 1 | Payment status can only be 0 (payment), 1 (partial payment), 2(late payment) or 3 (unpaid)|
+| **Field**        | **Description**               | **Tipe** | **Format**                                       | **Size** | **Restrictions** |
+|------------------|-------------------------------|----------|--------------------------------------------------|----------|------------------|
+| id               | Close service identify number | Integer  | -                                                | -        | Primary Key      |
+| idClinicalRecord | Patient identify number       | Integer  | -                                                | -        | Foreing Key      |
+| closure_reason   | Reason to close attendance    | Integer  | -                                                | -        | Required         |
+| item             | -                             | Varchar  | -                                                | 100      | -                |
+| quantity         | -                             | Integer  | -                                                | -        | -                |
+| value            | -                             | Float    | -                                                | -        | -                |
+| subtotal         | -                             | Float    | -                                                | -        | -                |
+| total            | -                             | Float    | -                                                | -        | -                |
+| payment_status   | Payment status for service    | int      | Payment, partial payment, late payment or unpaid | 50       | Payment          |
+
+### User
+**Table description**
+
+This table store the user data:
+
+| **Field**    | **Description**      | **Tipe** | **Format** | **Size** | **Restrictions** |
+|--------------|----------------------|----------|------------|----------|------------------|
+| id           | User identify number | Integer  | -          | -        | Primary Key      |
+| userFullName | User full name       | Integer  | -          | 200      | Required         |
+| userName     | User name            | Integer  | -          | 20       | Required         |
+| userPassword | User password        | Varchar  | -          | 8        | Required         |
