@@ -8,18 +8,12 @@
 ### GRASP Patterns:
 ### Implementation:
 
-## Strategy
-
-### Problem:
-### Solution Found:
-### Modeling:
-### GRASP Patterns:
-### Implementation:
-
 ## Singleton
 
-### Problem:
+### Problem: 
+The problem consists of the fact that current integration of the Data Access Object class causes multiple instances of connection to the database.
 ### Solution Found:
+Apply the singleton pattern in Data Access Object class.
 ### Modeling:
 ### GRASP Patterns:
 ### Implementation:
