@@ -5,7 +5,7 @@
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | Adailson | Document created; main topics written                       | 08/05 |  
 | 0.2     | Adailson | Introduction developed                       | 09/05 | 
-| 0.2     | Adailson | Relationships created                       | 09/05 | 
+| 0.3     | Adailson | Relationships created                       | 09/05 | 
 
 ## 1. Introduction  
 
