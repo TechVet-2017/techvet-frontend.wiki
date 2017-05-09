@@ -5,6 +5,7 @@
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | Adailson | Document created; main topics written                       | 08/05 |  
 | 0.2     | Adailson | Introduction developed                       | 09/05 | 
+| 0.2     | Adailson | Relationships created                       | 09/05 | 
 
 ## 1. Introduction  
 
@@ -14,25 +15,22 @@
 
 ### 2.1 Entities 
 
-OWNER = (**id**, cpf, ownerName, ownerLastName, phoneNumber, zipCode, publicPlace, addressNumber, neighborhood, complement, city, district)
 
-PACIENT = (**id**, patientName, species, breed, size, gender, birthday, coat)
-
-USER = (**id**, userFullName, userName, userPassword)
-
-BATHGROOMING = (**id**, service)
-
-CLINICALRECORD = (**id**, anamnesis, veterinarian, clinicalHistory, diagnosis, patientTemperature, capillaryFill, patientPulse, mucosasApparent, patientRespiratoryRate, patientHeartRate, patientWeight)
+| Entities| Attributes   | 
+| ---     | ---      |                                                        
+| OWNER      | **id**, cpf, ownerName, ownerLastName, phoneNumber, zipCode, publicPlace, addressNumber, neighborhood, complement, city, district| 
+| PACIENT      | **id**, patientName, species, breed, size, gender, birthday, coat| 
+| USER | **id**, userFullName, userName, userPassword| 
+| BATHGROOMING | **id**, service| 
+| CLINICALRECORD | **id**, anamnesis, veterinarian, clinicalHistory, diagnosis, patientTemperature, capillaryFill, patientPulse, mucosasApparent, patientRespiratoryRate, patientHeartRate, patientWeight| 
 
 ### 2.2 Relationship
   
-OWNER – possui – PACIENT
-Um proprietário pode possuir vários pacientes, enquanto um paciente só pode ser de um proprietário.
-Cardinalidade **1:n**
-
-PACIENT – possui – CLINICALRECORD
-Um paciente pode possuir um único registro clínico, enquanto um registro clínico pode ser de vários veículos.
-Cardinalidade **n:1**
+| Relationship| Description   | Cardinality|
+| ---     | ---      |      ---      |                                                    
+| OWNER **has** PACIENT | An owner can have several patients, while a patient may be an owner| **1:N**| 
+| PACIENT **has** CLINICALRECORD | A patient may have multiple clinical records, while a clinical record may be only one patient.| **N:1**| 
+| PACIENT **has** BATHGROOMING | A patient may have multiple services of bath and grooming, while a service of bath and grooming may be only one patient.| **N:1**| 
 
   
 ## 3. Entity–relationship diagram
