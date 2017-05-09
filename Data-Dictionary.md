@@ -156,7 +156,7 @@ This table store the close service data:
 | value            | -                             | Float    | -                                                | -        | -                |
 | subtotal         | -                             | Float    | -                                                | -        | -                |
 | total            | -                             | Float    | -                                                | -        | -                |
-| payment_status   | Payment status for service    | int      | Payment, partial payment, late payment or unpaid | 50       | Payment          |
+| payment_status   | Payment status for service    | int      | Payment, partial payment, late payment or unpaid | 50       | Required          |
 
 ### User
 **Table description**
