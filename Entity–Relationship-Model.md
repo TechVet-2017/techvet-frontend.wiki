@@ -31,6 +31,7 @@
 | OWNER **has** PACIENT | An owner can have several patients, while a patient may be an owner| **1:N**| 
 | PACIENT **has** CLINICALRECORD | A patient may have multiple clinical records, while a clinical record may be only one patient.| **N:1**| 
 | PACIENT **has** BATHGROOMING | A patient may have multiple services of bath and grooming, while a service of bath and grooming may be only one patient.| **N:1**| 
+| USER **register** USER | A user may have multiple users, while a user may be only one user.| **1:N**| 
 
   
 ## 3. Entity–relationship diagram
