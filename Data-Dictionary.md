@@ -10,6 +10,7 @@
 | 0.6         | 25/03/2017 | Done relationships | Adailson Santos  |
 | 0.7         | 26/03/2017 | Simplified tables | Adailson Santos  |
 | 0.8         | 26/03/2017 | Correted some colums and added colums in owner's table | Adailson Santos  |
+| 0.9         | 09/05/2017 | Updating tables | Antonio Carvalho  |
 
 To compose the necessary understanding of the people involved in the development with the members involved in the business context, the team sought to make a detailed glossary, playing the role of a data dictionary, a document that records data about the data - that is, metadata.
 
@@ -22,34 +23,34 @@ As it is contained in the tables below:
 
 This table store the owner data:
 
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_owner | Owner identify number     | Integer | -   | - | Primary Key|
-| cpf | Individual Registry in Brazil     | Integer | -   | - | Primary Key|
-| owner_name | First name of owner | Varchar | -  | 50  | Required  |
-| owner_last_name | Last name of owner | Varchar | -  | 50  | Required  |
-| phone_number | Phone number of the owner | Varchar | (61)99999-9999  | 14  | Required  |
-| zip_code | Zip code of the owner's place | Integer | -  | 8  | Unrequired  |
-| district | District of the owner's place | Varchar | -  | 20  | Required  |
-| public_place | Public place of the owner | Varchar | -  | 10  | Required  |
-| address_number | Number of the owner's address | Integer | -  | 10  | Required  |
+| **Field**     | **Description**               | **Tipe** | **Format**     | **Size** | **Restrictions** |
+|---------------|-------------------------------|----------|----------------|----------|------------------|
+| id            | Owner identify number         | Integer  | -              | -        | Primary Key      |
+| cpf           | Individual Registry in Brazil | Varchar   | 111.111.111-23 | 11       | Required         |
+| ownerName     | First name of owner           | Varchar   | -              | 50       | Required         |
+| ownerLastName | Last name of owner            | Varchar   | -              | 50       | Required         |
+| phoneNumber   | Phone number of the owner     | Varchar   | (61)99999-9999 | 14       | Required         |
+| zipCode       | Zip code of the owner's place | Varchar   | -              | 8        | Unrequired       |
+| district      | District of the owner's place | Varchar   | -              | 20       | Required         |
+| publicPlace   | Public place of the owner     | Varchar   | -              | 10       | Required         |
+| addressNumber | Number of the owner's address | Bigint    | -              | 10       | Required         |
 
 ### PATIENT
 **Table description**
 
 This table store the patient data:
 
-| **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
-| ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_patient | Patient identify number     | Integer | -   | - | Primary Key|
-| cpf | Owner identify number     | Integer | -   | - | Foreign Key|
-| name_patient | name of patient | Varchar | -  | 50  | Required  |
-| specie | Species of the animal (if the animal is canine or feline) | Integer | (0-canine, 1-feline)  | 1  | Specie can only be 0(canine) or 1(feline).  |
-| breed | Animal’s breed | Varchar | -  | 20  | Required  |
-| size | Animal's hand(G, M or P) | Char | (G-grande,M-médio, P-Pequeno) | 1  | Size can only be G (large), M (medium) or P (small).  |
-| gender | Animal's gender(M, F) | Varchar | - | 1  | Required |
-| birthday | birthday’s animal | Date | DD/MM/AAAA  | 12  | - |
-| coat | Animal skin shape | Varchar | -  | 10  | - |
+| **Field**   | **Description**                                           | **Tipe** | **Format**           | **Size** | **Restrictions** |
+|-------------|-----------------------------------------------------------|----------|----------------------|----------|------------------|
+| idPatient   | Patient identify number                                   | Integer  | -                    | -        | Primary Key      |
+| cpf         | Owner identify number                                     | Integer  | -                    | -        | Foreign Key      |
+| namePatient | name of patient                                           | Varchar  | -                    | 50       | Required         |
+| specie      | Species of the animal (if the animal is canine or feline) | Varchar  | (Canine, Feline)     | 1        | Required         |
+| breed       | Animal’s breed                                            | Varchar  | -                    | 20       | Required         |
+| size        | Animal's size                                             | Varchar  | (Big, Medium, Small) | 1        | Required         |
+| gender      | Animal's gender                                           | Varchar  | (Female, Male)       | 1        | Required         |
+| birthday    | birthday’s animal                                         | Date     | DD/MM/AAAA           | 12       | Unreqired        |
+| coat        | Animal skin shape                                         | Varchar  | -                    | 10       | Required         |
 
 ### BATH_GROOMING
 **Table description**
@@ -58,8 +59,9 @@ This table store the bath and grooming data:
 
 | **Field** | **Description**    | **Tipe** | **Format** | **Size** | **Restrictions** |
 | ----- | ----------    | ------ | ------ | ----- | ----------- |
-| id_bath_gromming| Bath and grooming identity   | Integer | -   | - | Primary Key|
-| service| Description of the service provided   | Varchar | -   | 200 | Fereing Key|
+| idBathGromming| Bath and grooming identity   | Integer | -   | - | Primary Key|
+| idPatient | Patient identify number    | Integer | -   | - | Foreign Key|
+| serviceBathGromming| Description of the service provided   | Varchar | -   | 200 | Required|
 
 
 ### CLINICAL_RECORD
