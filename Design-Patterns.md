@@ -16,5 +16,5 @@ The problem consists of the fact that current integration of the Data Access Obj
 Apply the singleton pattern in Data Access Object class. Because encourages use a global shared instance which prevents an object and resources used by this object from being deallocated.
 #### Modeling:
 #### GRASP Patterns:
-*Indirection* : 
+*Indirection* : the Data Access Object (or DAO) implemented in the TechVet application assigns the responsibility of mediation between the service classes and the database to an intermediate object (that is the data access object itself).  
 #### Implementation: 
