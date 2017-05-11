@@ -1,5 +1,3 @@
-# Non Functional Requirements (NFR)
-  
 ---
 **Version 0.3**  
 ---
