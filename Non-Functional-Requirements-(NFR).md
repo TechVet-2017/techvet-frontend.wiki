@@ -1,4 +1,4 @@
-# Requirements Management Plan
+# Non Functional Requirements (NFR)
   
 ---
 **Version 0.3**  
@@ -31,8 +31,8 @@ This document is intended to describe the non-functional requirements present in
 
 ### 2.1 Requirements Identification 
 
-| ID | Name | Description | Tipe | A good solution would be |
-| -- | --             | --      | --              | --                       |
+| ID | Name | Description | Tipe |
+| -- | --             | --      | --              |
 | NFR1 | Availability | The system must be available for 24 hours for 7 days a week. | Availability  |
 | NFR2 | Hardware | The system can be accessed through any chrome, firefox and safari browser. | Accessibility |
 | NFR3 | Login | Only registered users can access | Security  |
