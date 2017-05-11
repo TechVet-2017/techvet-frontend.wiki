@@ -24,6 +24,7 @@ This document is intended to document the non-functional requirements raised and
 This document is intended to describe the non-functional requirements present in the TechVet application
 
 ### 1.3. Definitions, Acronyms and Abbreviations
+| NFR | Non-functional Requirements   |   
 
 ## 2. Non-functional Requirements
 
