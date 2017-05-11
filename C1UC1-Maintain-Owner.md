@@ -7,7 +7,7 @@
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | João Paulo / Adailson | Document created and C1UC1 added             | 30/03 |
-| 0.2     | Antonio | Delete, update and search flow added             | 11/05 |  
+| 0.2     | Antonio Carvalho | Delete, update and search flow added             | 11/05 |  
 
 ## C1UC1 - Maintain Owner
 ### 1. Brief Description
