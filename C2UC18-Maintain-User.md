@@ -1,6 +1,4 @@
----
 **Version 0.2**  
----
   
 ## Version History  
   
