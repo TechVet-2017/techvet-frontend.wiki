@@ -31,7 +31,7 @@ The actor must be logged in the system and there must be at least one registered
 
 ### 5. Alternative Flows
 
-#### 5.1. Register Appointment
+#### 5.1. Register Appointment [A02]
 
 1. The system shows the Appointment form.
 1. The user fills the name of the veterinarian responsible for the attendance.
@@ -106,11 +106,11 @@ If after the step 29 the user presses the Plus button, the user goes to step 25.
 
 If after the step 34 the user presses the Plus button, the user goes to step 30.
 
-## 5.2. Consult Appointment
+## 5.2. Consult Appointment [A03]
 
-## 5.3. Edit Appointment
+## 5.3. Edit Appointment [A04]
 
-## 5.4. Delete Appointment
+## 5.4. Delete Appointment [A05]
 
 ### 6. Invalid Alternative Flows
 
