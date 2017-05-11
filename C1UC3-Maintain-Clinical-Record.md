@@ -78,11 +78,11 @@ If after the step 17 the user presses the Plus button, the user goes to step 12.
 
 If after the step 25 the user presses the Plus button, the user goes to step 18.
 
-## 5.3. Consult Vaccination [A03]
+#### 5.2. Consult Vaccination [A03]
 
-## 5.4. Edit Vaccination [A04]
+#### 5.3. Edit Vaccination [A04]
 
-## 5.5. Delete Vaccination [A05]
+#### 5.4. Delete Vaccination [A05]
 
 ### 6. Invalid Alternative Flows
 
