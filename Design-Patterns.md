@@ -18,7 +18,7 @@ Apply the singleton pattern in Data Access Object class. Because encourages use 
 
 #### Modeling:
 
-![Singleton](http://i.imgur.com/Dc0b3hU.png)
+![Singleton](http://i.imgur.com/KjHm1Ha.png)
 
 #### GRASP Patterns:
 
