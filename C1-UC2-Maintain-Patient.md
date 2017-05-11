@@ -23,7 +23,7 @@ This use case describes how the Clinic Worker uses the System to manage the pati
   
 ## 4. Basic Flow of Events  
   
-1. The system shows all of the owner's patients registered and the option to register a new one. 
+1. The system shows all of the patients registered and the option to register a new one. 
   
 ## 5. Alternative Flows  
 
