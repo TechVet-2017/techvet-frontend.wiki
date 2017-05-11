@@ -106,11 +106,11 @@ If after the step 29 the user presses the Plus button, the user goes to step 25.
 
 If after the step 34 the user presses the Plus button, the user goes to step 30.
 
-## 5.2. Consult Appointment [A03]
+#### 5.2. Consult Appointment [A03]
 
-## 5.3. Edit Appointment [A04]
+#### 5.3. Edit Appointment [A04]
 
-## 5.4. Delete Appointment [A05]
+#### 5.4. Delete Appointment [A05]
 
 ### 6. Invalid Alternative Flows
 
