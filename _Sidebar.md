@@ -6,6 +6,8 @@
 ### Project Management
 * [Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Management-Plan)  
 * [Requirements Management Plan](https://github.com/luizguilherme5/techvet-frontend/wiki/Requirements-Management-Plan)
+* [Non Functional Requirements](https://github.com/TechVet-2017/techvet-frontend/wiki/Non-Functional-Requirements-(NFR))
+
 * [[Risk Plan]]
 * [Chronogram](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0BwQf5THIDINFMzg2VURkMVVaaVE#)
 * [[Costs]]
