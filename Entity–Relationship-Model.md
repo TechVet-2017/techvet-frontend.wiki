@@ -36,6 +36,7 @@
   
 ## 3. Entity–relationship diagram
   ![ERM](https://uploaddeimagens.com.br/images/000/915/078/original/MER.png?1494523198)
+https://uploaddeimagens.com.br/images/000/915/078/original/MER.png?1494523198
 ### 3.1 Conceptual diagram
 
 ### 3.2 Logical diagram
