@@ -1,9 +1,10 @@
-## Version 0.2  
+## Version 0.3  
   
 | Version | Author           | Modification                     | Date  |  
 | ---     | ---              | ---                              | ---   |  
 | 0.1     | Flávio / Leonardo| Document created and C1UC2 added | 29/03 |  
 |0.2      | Antonio / Flávio / Varley | Simple and complete form and seach flow | 12/04|
+|0.3      | Antonio | Update user case | 11/05|
   
 # C1UC2 - Maintain Patient  
   
@@ -27,23 +28,8 @@ This use case describes how the Clinic Worker uses the System to manage the pati
 ## 5. Alternative Flows  
 
 ### 5.1. Worker wishes to register a patient
-#### 5.1.1 Simple form
 
-If in the step 1 of the basic flow, the worker wishes to update one of the existing registrations: 
-
-1. The worker selects the option to register a new patient.  
-1. The system shows the patient registration form.  
-1. The worker inserts the patient's name, species and breed. 
-1. The system presents an option to either Register or Cancel the registration.  
-1. The worker selects the Register option.  
-1. The system displays a confirmation message say all inform that only the bath and grooming option will be available.  
-1. The worker confirms the registration.
-1. The system lists the form filled and the bath and grooming button. 
-1. The use case ends successfully.  
-
-#### 5.1.2 Complete form
-
-If in the step 1 of the basic flow, the worker wishes to update one of the existing registrations: 
+If in the step 1 of the basic flow, the worker wishes to create a new register: 
 
 1. The worker selects the option to register a new patient.  
 1. The system shows the patient registration form.  
@@ -60,7 +46,7 @@ If in the step 1 of the basic flow, the worker wishes to update one of the exist
 If in the step 1 of the basic flow, the worker wishes to update one of the existing registrations:  
   
 1. The worker selects the Update option on the desired patient's file.  
-2. The system jumps to step 3 of the register simple form or complete form.  
+2. The system jumps to step 3 of the register form.  
   
 ### 5.3. Worker wishes to delete a patient.  
   
@@ -75,7 +61,7 @@ If in the step 1 of the basic flow, the worker wishes to delete one of the exist
 
 If in the step 1 of the basic flow, the worker wishes to search an existing register: 
 
-1. The worker selects the patient that he wants to see.
+1. The worker search the patient name that he wants to see.
 2. The system open the patient form.
 3. The user case ends.
   
