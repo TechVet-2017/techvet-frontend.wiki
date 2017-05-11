@@ -35,5 +35,5 @@
 | PACIENT **has** BATHGROOMING | A patient may have multiple services of bath and grooming, while a service of bath and grooming may be only one patient.| **N:1**| 
   
 ## 3. Entity–relationship diagram
-  ![ERM](https://uploaddeimagens.com.br/images/000/915/078/original/MER.png?1494523198)
-### [Imagem no tamanho normal](https://uploaddeimagens.com.br/images/000/915/078/original/MER.png?1494523198)
+  ![ERM](https://uploaddeimagens.com.br/images/000/915/200/original/MER.png?1494529030)
+### [Imagem no tamanho normal](https://uploaddeimagens.com.br/images/000/915/200/original/MER.png?1494529030)
