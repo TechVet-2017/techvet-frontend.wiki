@@ -89,7 +89,7 @@ The worker select the clinical record ID that he wants to see. The system open t
 If in the step 3 of the basic flow, the worker wishes to update one of the existing registrations:
 
 1. The worker selects the Update option on the desired clinical record.
-2. The system jumps to step 5 of the register vaccination.
+2. The system jumps to step 1 of the register vaccination.
 
 #### 5.4. Delete Vaccination [A05]
 
