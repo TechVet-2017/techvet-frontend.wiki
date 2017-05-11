@@ -10,7 +10,7 @@
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | Flávio  | Document created             | 29/04 |  
 | 0.2     | Marcelo Martins| Topics created            | 01/05 |  
-| 0.3     | Adailson Santos | Introduction document at wiki           | 10/05 |  
+| 0.3     | Adailson Santos | Introduce document at wiki           | 10/05 |  
 
 
 ## 1. Introduction
@@ -21,7 +21,7 @@ This document is intended to document the non-functional requirements raised and
 
 ### 1.2. Scope
 
-### [1.3. Definitions, Acronyms and Abbreviations](https://github.com/luizguilherme5/techvet-frontend/wiki#when-this-will-be-available)
+### [1.3. Definitions, Acronyms and Abbreviations](https://github.com/TechVet-2017/techvet-frontend/wiki/Project-Glossary)
 
 ### 1.4. Overview
 
@@ -38,8 +38,7 @@ This document is intended to describe the non-functional requirements present in
 | NFR3 | Login | Only registered users can access | Security  |
 | NFR5 | Upload file | The system should recognize PDF files when uploading |   |
 | NFR6 | File format | The system should generate your PDF files |   |
-| NFR7 | Data bases |The DBMS must use MySQL 5.7.18. This DBMS besides being free is very
-trustworthy |  |
+| NFR7 | Data bases |The DBMS must use MySQL 5.7.18. This DBMS besides being free is very trustworthy |  |
 | NFR8 | Programming language | TThe system uses the Java language for implementing the backend and ReactJS for the frontend |   |
 
 
