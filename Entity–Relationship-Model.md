@@ -3,9 +3,12 @@
   
 | Version | Author   | Modification                                                | Date  |  
 | ---     | ---      | ---                                                         | ---   |
-| 0.1     | Adailson | Document created; main topics written                       | 08/05 |  
-| 0.2     | Adailson | Introduction developed                       | 09/05 | 
-| 0.3     | Adailson | Relationships created                       | 09/05 | 
+| 0.1     | Adailson Santos| Document created; main topics written                       | 08/05 |  
+| 0.2     | Adailson Santos | Introduction developed                       | 09/05 | 
+| 0.3     | Adailson Santos | Relationships created                       | 09/05 | 
+| 0.4     | Adailson Santos | Insered ER diagram image
+                       | 11/05 | 
+
 
 ## 1. Introduction  
 
@@ -33,7 +36,7 @@
 | PACIENT **has** BATHGROOMING | A patient may have multiple services of bath and grooming, while a service of bath and grooming may be only one patient.| **N:1**| 
   
 ## 3. Entity–relationship diagram
-  
+  ![ERM](https://uploaddeimagens.com.br/images/000/915/078/original/MER.png?1494523198)
 ### 3.1 Conceptual diagram
 
 ### 3.2 Logical diagram
