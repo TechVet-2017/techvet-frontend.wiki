@@ -4,7 +4,7 @@
 | ---     | ---              | ---                              | ---   |  
 | 0.1     | Flávio / Leonardo| Document created and C1UC2 added | 29/03 |  
 |0.2      | Antonio / Flávio / Varley | Simple and complete form and seach flow | 12/04|
-|0.3      | Antonio | Update user case | 11/05|
+|0.3      | Antonio Carvalho | Update user case | 11/05|
   
 # C1UC2 - Maintain Patient  
   
