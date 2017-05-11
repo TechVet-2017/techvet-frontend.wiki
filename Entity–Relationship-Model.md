@@ -6,8 +6,7 @@
 | 0.1     | Adailson Santos| Document created; main topics written                       | 08/05 |  
 | 0.2     | Adailson Santos | Introduction developed                       | 09/05 | 
 | 0.3     | Adailson Santos | Relationships created                       | 09/05 | 
-| 0.4     | Adailson Santos | Insered ER diagram image
-                       | 11/05 | 
+| 0.4     | Adailson Santos | Insered ER diagram image | 11/05 | 
 
 
 ## 1. Introduction  
