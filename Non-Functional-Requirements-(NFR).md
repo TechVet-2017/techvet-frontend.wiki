@@ -21,11 +21,9 @@ This document is intended to document the non-functional requirements raised and
 
 ### 1.2. Scope
 
-### [1.3. Definitions, Acronyms and Abbreviations](https://github.com/TechVet-2017/techvet-frontend/wiki/Project-Glossary)
-
-### 1.4. Overview
-
 This document is intended to describe the non-functional requirements present in the TechVet application
+
+### 1.3. Definitions, Acronyms and Abbreviations
 
 ## 2. Non-functional Requirements
 
