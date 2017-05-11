@@ -38,8 +38,8 @@ This document is intended to describe the non-functional requirements present in
 | NFR3 | Login | Only registered users can access | Security  |
 | NFR5 | Upload file | The system should recognize PDF files when uploading |   |
 | NFR6 | File format | The system should generate your PDF files |   |
-| NFR7 | Data bases | O SGBD deve utilizar o MySQL 5.7.18. Este SGBD além de ser gratuito é muito
-confiável |   |
+| NFR7 | Data bases |The DBMS must use MySQL 5.7.18. This DBMS besides being free is very
+trustworthy |  |
 | NFR8 | Programming language | TThe system uses the Java language for implementing the backend and ReactJS for the frontend |   |
 
 
