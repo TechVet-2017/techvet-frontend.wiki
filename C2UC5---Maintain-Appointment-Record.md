@@ -106,11 +106,27 @@ If after the step 29 the user presses the Plus button, the user goes to step 25.
 
 If after the step 34 the user presses the Plus button, the user goes to step 30.
 
-#### 5.2. Consult Appointment [A03]
+#### 5.2. Consult Vaccination [A03]
 
-#### 5.3. Edit Appointment [A04]
+If in the step 1 of the basic flow, the worker wishes to search an existing register:
 
-#### 5.4. Delete Appointment [A05]
+The worker select the clinical record ID that he wants to see. The system open the clinical record form. The user case ends.
+
+#### 5.3. Edit Vaccination [A04]
+
+If in the step 3 of the basic flow, the worker wishes to update one of the existing registrations:
+
+1. The worker selects the Update option on the desired clinical record.
+2. The system jumps to step 1 of the register vaccination.
+
+#### 5.4. Delete Vaccination [A05]
+
+If in the step 3 of the basic flow, the worker wishes to delete one of the existing registrations:
+
+1. The worker selects the Delete option on the desired clinical record.
+1. The system displays a confirmation message.
+1. The worker confirms the operation.
+1. The user case ends.
 
 ### 6. Invalid Alternative Flows
 
