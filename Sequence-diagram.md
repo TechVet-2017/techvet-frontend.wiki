@@ -1,4 +1,4 @@
-* [C2UC18 Maintain User)](https://github.com/TechVet-2017/techvet-frontend/wiki/C2UC18-Maintain-User)      
+* [C2UC18 Maintain User](https://github.com/TechVet-2017/techvet-frontend/wiki/C2UC18-Maintain-User)      
 ![Maintain User](http://imgur.com/pt6Z4QX.png)
 
 * [C1UC1 Maintain Owner](https://github.com/TechVet-2017/techvet-frontend/wiki/C1UC1-Maintain-Owner)       
