@@ -37,7 +37,7 @@
 ### Boards
 * [Zenhub](https://github.com/luizguilherme5/techvet-frontend#boards?repos=85718659,84966110)
 * [Knowledge Board & Paring Board](https://drive.google.com/open?id=1AgOleckhsB8fSYFq6UP4V5n5lcyJJ6jVviOtdYqIQGA)
-* [Requirements Board](https://docs.google.com/spreadsheets/d/1pVrEt4H-Hff6P6yfzuY55twsUEHAr1WYElj2d4ngiZ0/edit#gid=0)
+* [Requirements Board](https://drive.google.com/open?id=1vrspQX4JnYWbZ24qLSUAkAqxNtL2B31jyn5gVUag8YA)
 
 ### Sprints Monitoring
 * [[Sprint 1]]
