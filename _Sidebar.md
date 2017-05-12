@@ -36,8 +36,7 @@
 
 ### Boards
 * [Zenhub](https://github.com/luizguilherme5/techvet-frontend#boards?repos=85718659,84966110)
-* [[Knowledge Board]]
-* [[Pairing Board]]  
+* [[Knowledge Board && Paring Board]]
 * [Requirements Board](https://docs.google.com/spreadsheets/d/1pVrEt4H-Hff6P6yfzuY55twsUEHAr1WYElj2d4ngiZ0/edit#gid=0)
 
 ### Sprints Monitoring
@@ -45,6 +44,7 @@
 * [[Sprint 2]]
 * [[Sprint 3]]
 * [[Sprint 4]]
+* [[Sprint 5]]
 
 ## **Development Tools**
 * [[Java]]
