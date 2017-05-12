@@ -93,11 +93,13 @@ Github Wiki to the version based documentation. This will allow all stakeholders
 ### 3.2 Requirements traceability
 
 #### 3.2.1 Traceability tree 
-
+![Traceability Tree](http://i.imgur.com/1kk5W17.png)
 #### 3.2.2 Requirement dependency matrix 
 
+More information in [Boards of Requirement](https://docs.google.com/spreadsheets/d/1vrspQX4JnYWbZ24qLSUAkAqxNtL2B31jyn5gVUag8YA/edit#gid=0)
 #### 3.2.3 Requirement traceability matrix 
 
+More information in [Boards of Requirement](https://docs.google.com/spreadsheets/d/1vrspQX4JnYWbZ24qLSUAkAqxNtL2B31jyn5gVUag8YA/edit#gid=0)
 ### 3.3 Attributes 
 
 #### 3.3.1 Functional Requirements Attributes (Use Cases)
@@ -157,6 +159,8 @@ For each of the requirement attributes defined there are some values they can as
 | C5UC16 | Evaluate Owner                   | Not Started | Low      | Low        |
 | C4UC17 | Maintain Vaccination Record      | In Progress | High     | High       |
 | C2UC18 | Maintain User                    | Completed   | High     | Low        |
+
+More information in [Boards of Requirement](https://docs.google.com/spreadsheets/d/1vrspQX4JnYWbZ24qLSUAkAqxNtL2B31jyn5gVUag8YA/edit#gid=0)
 
 ### 3.4 Requirement change management and workflow
 The elicited requirement will be documented by the team after the application of elicitation techniques. After the documentation the requirements will be visible to all teammates who will help to describe the requirements till the development level. After the features description the requirements must be validated to be implemented.
