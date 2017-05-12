@@ -36,4 +36,4 @@
   
 ## 3. Entity–relationship diagram
   ![ERM](https://uploaddeimagens.com.br/images/000/915/229/original/MER.png?1494530563)
-### [Imagem no tamanho normal](https://uploaddeimagens.com.br/images/000/915/229/original/MER.png?1494530563)
+#### [Normal Size Image](https://uploaddeimagens.com.br/images/000/915/229/original/MER.png?1494530563)
