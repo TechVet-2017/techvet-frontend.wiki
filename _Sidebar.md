@@ -32,6 +32,7 @@
 * [Data Dictionary](https://github.com/luizguilherme5/techvet-frontend/wiki/Data-Dictionary)
 * [Project Style Guide](https://github.com/luizguilherme5/techvet-frontend/wiki/Project-Style-Guide) 
 * [Design Patterns](https://github.com/TechVet-2017/techvet-frontend/wiki/Design-Patterns)
+* [[Sequence diagram]]
 
 ### Boards
 * [Zenhub](https://github.com/luizguilherme5/techvet-frontend#boards?repos=85718659,84966110)
