@@ -37,18 +37,26 @@ The TechVet system was designed for exclusive use of Bov & Dog – Veterinary Cl
 ### 4.2 Product  Perspective 			
 The system will be a web application, were it will possess control over the attended animals, and a financial control, indicating the clients that possess previous debits. It will be possible to access all the data stored in the system from any of the clinics that the owner possess.
 
-### 4.3 System 	Functionality 		
-Maintain client – The system must allow the user the registry of the animal owner in case the same wishes to initialize the clinical treatment of it’s animal.
+### 4.3 System 	Functionality
 
-Patient Registry – The system must allow the user the registry of the animal which will be subject to treatment.
-
-Clinical File Registry – The system must allow the user the registry of the patient’s clinical file that will subject to medical appointment.
-
-Bath and Clip Registry – They system must allow the user the registry of the bath and cough to the animal that will be subject to the procedure.
-
-Financial Record – The system must allow the user the registry of the costs related to the attendance of an animal.
-
-Status Profile of Payment Owner - The system must allow the user the registry of information regarding the payment of the services provided, with the objective of obtaining the evaluation of the client. 
+1. Create, edit, update and delete Owner - Manage Owners
+1. Create, edit, update and delete Patient - Manage Patients
+1. Create, edit, update and delete Clinical Record - Manage initial clinical registration.
+1. Create, edit, update and delete Bath and Grooming Record - Manage bath and gromming
+1. Create, edit, update and delete Appointment Record - Manage appointment.
+1. Login - Give access to authorized people to the system;
+1. View Hospitalization - Preview hospitalization, empty and busy beds.
+1. Generate Medical Prescription - Generate a prescription;
+1. Generate Complete Report - Generate a complete service report
+1. Generate Exam Routing - Generate examination referral revenue
+1. Load Exam File - Load text file with test result
+1. View Vaccine Card - History of vaccination and vermifugation of the patient
+1. View Vaccination Schedule - View upcoming dates of vaccination and / or vermifugation of patients;
+1. Generate Financial Report - Generate cost report by time period;
+1. Register Costs - Registration of costs with all services rendered, quantity and values;
+1. Evaluate Owner -  Financial evaluation attributed to the customer by the company;
+1. Create, edit, update and delete Vaccination Record - Manage vaccination and vermifugation;
+1. Create, edit, update and delete User - Manage Users.
 
 ## 4.4 Restrictions
 	 	 	
