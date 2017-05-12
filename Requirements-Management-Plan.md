@@ -117,10 +117,55 @@ Requirementes attributes are the properties bind to them. The properties capture
 For each of the requirement attributes defined there are some values they can assume. As the tables show:
 
 ##### Status
-####
+|Level| Description |
+|------|-----------|
+|Complete|	Indicates that the requirement was finished and implemented|
+|In Progress|	Indicates that the requirement is in process of implementation|
+|Not Started|	Indicates that the requirement was identified and waits to be started|
+
+##### Priority
+|Level| Description |
+|------|-----------|
+|High|	Indicates that the requirement is highly important, with great value to the user|
+|Medium|	Indicates that the requirement has some importance, and it can be implemented when its needed or priorized|
+|Low|	Indicates that the requirement has low importance, representing an optional feature of the system|
+
+##### Complexity
+|Level| Description |
+|------|-----------|
+|High|	Indicates that the requirement has high level of difficult, demanding great effort to be implemented|
+|Medium|	Indicates that the requirement has a certain level of difficult, demanding moderate level of effort to be implemented|
+|Low|	Indicate that the requirement has low level of difficult, demanding low effort to be implemented|
+
 
 #### 3.3.2 Requirement Attributes matrix
+| ID | Requirement                          | Status      | Priority | Complexity |
+| -- | -----------                          | ------      | -------- | ---------- |
+| C1UC1 | Maintain Owner                    | Completed   | High     | Low        |
+| C1UC2 | Maintain Patient                  | In Progress | High     | Medium     |
+| C2UC3 | Maintain Clinical Record          | In Progress | High     | High       |
+| C2UC4 | Maintain Bath and Grooming Record | Completed   | Medium   | Low        |  
+| C2UC5 | Maintain Appointment Record       | In Progress | High     | High       |
+| C2UC6 | Login                             | Not Started | Low      | High       |
+| C2UC7 | View Hospitalization              | Not Started | Medium   | Medium     |
+| C3UC8 | Generate Medical Prescription     | Not Started | Medium   | Low        |
+| C3UC10 | Generate Complete Report         | Not Started | High     | High       |
+| C3UC9 | Generate Exam Routing             | Not Started | Low      | Medium     |
+| C3UC11 | Load Exam File                   | Not Started | Medium   | Medium     |
+| C4UC12 | View Vaccine Card                | Not Started | Low      | Low        |
+| C4UC13 | View Vaccination Schedule        | Not Started | Low      | Low        |
+| C5UC14 | Generate Financial Report        | Not Started | High     | High       |
+| C5UC15 | Register Costs                   | Not Started | High     | Low        |
+| C5UC16 | Evaluate Owner                   | Not Started | Low      | Low        |
+| C4UC17 | Maintain Vaccination Record      | In Progress | High     | High       |
+| C2UC18 | Maintain User                    | Completed   | High     | Low        |
 
 ### 3.4 Requirement change management and workflow
+The elicited requirement will be documented by the team after the application of elicitation techniques. After the documentation the requirements will be visible to all teammates who will help to describe the requirements till the development level. After the features description the requirements must be validated to be implemented.
+
+When changes occurr the team is obligated to communicate to stakeholders and update the documents, this will help to all stakeholders to view what is happening in the project.
 
 ## 4. Mark
+This document must be reviewed after the sprints, this plan must be accurated with other documents on this project and the sources of information.
+
+More reviews are scheduled to be performed after every sprint from now on.
