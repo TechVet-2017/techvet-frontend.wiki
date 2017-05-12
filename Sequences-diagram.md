@@ -4,7 +4,13 @@
 | ---     | ---      | ---                                                         | ---   |
 | 0.1     | Adailson / Marcelo | Create Sequence Diagrama            | 09/05 |     
 
+## Introduction
 
+This artefact illustrate the sequence diagram for each Uses Cases, its implementation was created the Uses Cases Especifications.
+
+The following diagrams show the actions of the User with the System and the responses of System for the User. 
+
+## Sequences diagram
 
 * [C2UC18 Maintain User](https://github.com/TechVet-2017/techvet-frontend/wiki/C2UC18-Maintain-User)      
 ![Maintain User](http://imgur.com/pt6Z4QX.png)
