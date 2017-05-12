@@ -8,7 +8,7 @@
 ## Lexicons
 Lexicals can be found in our [project glossary](https://github.com/TechVet-2017/techvet-frontend/wiki/Project-Glossary).
 
-## Cenários
+## Scenario
 
 |  Scenario | C1 |
 |---|---|
