@@ -2,8 +2,9 @@
 |-------|------|------------|-----------------|
 |v.0.1|Flávio, Marcelo|Introduction, Actual profile system, Description of the concerned parties, Overview of the product| 18/03|   
 |v.0.2|Flávio, Marcelo, Antônio| Purpose, Scope, Problem, System coverage, Product perspective, System Functionalities, Restrictions | 20/03|    
-|v.1.0| Flávio | Restrictions | 23/03 |
-|v.1.1| Mateus | Translation | 27/03 |
+|v.0.3| Flávio | Restrictions | 23/03 |
+|v.0.4| Mateus | Translation | 27/03 |
+|v.0.5| Antonio | Update functionalities | 12/05 |
 
 ## 1. 	Introduction
 The vision of the system documents the general environment of the processes developed for the system, providing for all the stakeholders a apprehensible description of this and it’s features.
