@@ -1,7 +1,5 @@
-# Requirements Management Plan
-  
 ---
-**Version 0.3**  
+**Version 0.4**  
 ---
   
 ## Version History  
@@ -11,7 +9,7 @@
 | 0.1     | João Paulo | Document created             | 25/03 |  
 | 0.2     | João Paulo | Added requirements traceability             | 29/03 |  
 | 0.3     | João Paulo | Added missing Use Cases             | 31/03 |  
-
+| 0.4     | João Paulo | Added attributes, marks and workflow | 01/05 |
 
 ## 1. Introduction
 
