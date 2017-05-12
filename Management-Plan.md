@@ -42,7 +42,7 @@
   
   The construction phase of this project will be mostly based on Scrum practices. It will be devided into small sprints (about one week long), in order to increase productivity, seeing as an agile method is ideal for a small, time boxed project such as this one. The use of sprints also makes it easier for the team to follow and adapt to client needs and any possible changes.  
   
-  A few roles from Scrum will also be used. Seeing as the main focus of the team is to have each member working in devolpment at all times, it has been decided that the role of the Scrum Master should not be used, as it may bring unnecessary challanges to a self-managing team. But, in order to facilitate interaction between the team and the client, the role of Product Owner will be present.  
+  A few roles from Scrum will also be used. Seeing as the main focus of the team is to have each member working in devolpment at all times, it has been decided that the role of the Scrum Master should not be used, but after the 2 sprint we considered that this role could be important to keep the team sincronized and in order to facilitate interaction between the team and the client, the role of Product Owner will be present.  
   
 ### 3.2. XP  
   
