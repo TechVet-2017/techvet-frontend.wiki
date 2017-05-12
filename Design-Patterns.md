@@ -24,4 +24,22 @@ Apply the singleton pattern in Data Access Object class. Because encourages use 
 
 **Indirection** : the Data Access Object (or DAO) implemented in the TechVet application assigns the responsibility of mediation between the service classes and the database to an intermediate object (that is the data access object itself).  
 
-#### Implementation: 
+## Decorator
+
+#### Problem:
+#### Solution Found:
+#### Modeling:
+#### GRASP Patterns:
+#### Implementation:
+
+## State
+
+#### Problem:
+#### Solution Found:
+#### Modeling:
+#### GRASP Patterns:
+#### Implementation:
+
+## Template Method
+
+
