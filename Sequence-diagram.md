@@ -1,3 +1,11 @@
+## Version History  
+  
+| Version | Author   | Modification                                                | Date  |  
+| ---     | ---      | ---                                                         | ---   |
+| 0.1     | Adailson / Marcelo | Create Sequence Diagrama            | 09/05 |     
+
+
+
 * [C2UC18 Maintain User](https://github.com/TechVet-2017/techvet-frontend/wiki/C2UC18-Maintain-User)      
 ![Maintain User](http://imgur.com/pt6Z4QX.png)
 
@@ -10,8 +18,8 @@
 * [C2UC4 Maintain Bath and Grooming](https://github.com/TechVet-2017/techvet-frontend/wiki/C2UC4---Maintain-Bath-and-Grooming)
 ![Maintain BathGrooming](http://imgur.com/mHYu0WW.png)
 
+* [C2UC5 Maintain Appointment Record](https://github.com/TechVet-2017/techvet-frontend/wiki/C2UC5---Maintain-Appointment-Record)       
+![Maintain ClinicalRecordAppointment](http://imgur.com/PMaKa4Q.png)     
+
 * [C4UC17 Maintain Vaccination Record](https://github.com/TechVet-2017/techvet-frontend/wiki/C4UC17---Maintain-Vaccination-Record)    
 ![Maintain ClinicalRecordVaccination](http://imgur.com/dOPCkW4.png)
-
-* [C2UC5 Maintain Appointment Record](https://github.com/TechVet-2017/techvet-frontend/wiki/C2UC5---Maintain-Appointment-Record)       
-![Maintain ClinicalRecordAppointment](http://imgur.com/fwzbnBL.png)
