@@ -5,6 +5,8 @@
 #### Problem:
 #### Solution Found:
 #### Modeling:
+
+[Factory Method](http://i.imgur.com/ATNlnTh.png)
 #### GRASP Patterns:
 
 ## Singleton
