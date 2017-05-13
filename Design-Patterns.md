@@ -81,5 +81,8 @@ The solution found was to use the pattern template method, because it defines th
 ![Template-method](https://uploaddeimagens.com.br/images/000/916/420/full/TemplateMethod-final.jpg?1494634190)
 
 #### GRASP Patterns:
+
+* Polymorphism
+
 #### Implementation:
 
