@@ -61,16 +61,16 @@ Change of application url;
 
 ## 2. Boards
 ### 2.1 Knowledge board
-![Knowledge Board Sprint 1](http://imgur.com/KOOvTWy.png)
+![Knowledge Board Sprint 3](http://imgur.com/KOOvTWy.png)
 
 ### 2.2 Pairing board
-![Pairing Board Sprint 1](http://imgur.com/JCKmFH9.png)
+![Pairing Board Sprint 3](http://imgur.com/JCKmFH9.png)
 
 ### 2.3 Pairing analysis board
-![Pairing Analysis Board Sprint 1](http://imgur.com/3nfnBTo.png)
+![Pairing Analysis Board Sprint 3](http://imgur.com/3nfnBTo.png)
 
 ### 2.4 General Pairing board 
-![General Pairing Board Sprint 1](http://imgur.com/1AzEc2n.png)
+![General Pairing Board Sprint 3](http://imgur.com/1AzEc2n.png)
 
 ## 3. Result analysis
 
