@@ -77,8 +77,7 @@ The solution for this, is to use the pattern state. Because it changes the behav
 
 ## Template Method
 
-** Polymorphism **
-
+**Polymorphism** 
 
 #### Problem:
 
@@ -94,5 +93,5 @@ The solution found was to use the pattern template method, because it defines th
 
 #### GRASP Patterns:
 
-* Polymorphism
+
 
