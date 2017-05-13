@@ -6,7 +6,6 @@
 #### Solution Found:
 #### Modeling:
 #### GRASP Patterns:
-#### Implementation:
 
 ## Singleton
 
@@ -26,20 +25,51 @@ Apply the singleton pattern in Data Access Object class. Because encourages use 
 
 ## Decorator
 
-#### Problem:
+#### Problem: 
+
+The clinic needs specific views for each user level. In future, the system will need more user levels.  For now, there are two profiles:
+* Administrator (Can view the page user for creations)
+* Worker User (Can't view the page user)
+
 #### Solution Found:
+
+To resolve this problem, can be used the patterns decorator, in this way, if the clinic needs of a user level just add a class to implement the interface.
+
 #### Modeling:
+
 #### GRASP Patterns:
-#### Implementation:
 
 ## State
 
 #### Problem:
+
+There is a need of change the behavior of user according the state of the user. The administrator user can register, see the informations, delete, edit the clinic worker user.
+
 #### Solution Found:
+
+The solution for this, is to use the pattern state. Because it changes the behavior of a given object according to the state in which it is.
+
 #### Modeling:
+
+![Singleton](https://uploaddeimagens.com.br/images/000/916/413/original/State.png?1494633755)
+
 #### GRASP Patterns:
-#### Implementation:
 
 ## Template Method
 
+![Template-method](https://uploaddeimagens.com.br/images/000/916/420/full/TemplateMethod-final.jpg?1494634190)
+
+#### Problem:
+
+It is necessary to find best practices for the registry of clinical consultation. For if other forms of procedure arise, the system will be ready to receive this.
+
+#### Solution Found:
+
+The solution found was to use the pattern template method, because it defines the order in which certain steps must be performed in solving a problem.
+
+#### Modeling:
+
+
+#### GRASP Patterns:
+#### Implementation:
 
