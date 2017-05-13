@@ -2,40 +2,52 @@
 
 ## 1. Sprint Planning
 ### 1.1 Sprint Backlog
-
-The team defined that these would be the UC's for this sprint. Some points were watched on picking up theses UC's, like:
-Complexity of features;
-Knowledge of the pairs;
-Sprint Timebox;
-UCs` relevance to the system;
+|Sprint Backlog|
+|---------------------|
+|Unit tests|
+|Design Patterns|
+|Programming Techniques|
 
 ### 1.2 Roles
-Product Owner:
-Scrum Master:
-Developers:
-Git reviewers:
+| Product Owner   |
+|--------------   |
+| Antonio Carvalho|
 
-### 1.3 Technical Issues
-These issues were identified on the Sprint and we dispend time and effort to close them.
+| Scrum Master |
+|--------------|
+| No one. |
+
+| Developers |
+|------------|
+| Adailson Santos | 
+| Antonio Carvalho |
+| Flávio da Costa |
+| Gustavo Vieira |
+| João Paulo Ferreira |
+| Leonardo Sagmeister |
+| Lucas Amoêdo |
+| Luiz Guilherme |
+| Marcelo Martins |
+| Mateus Roriz |
+| Varley Silva |
+
+| Git reviewers |
+|-------------- |
+| João Paulo Ferreira |
+| Lucas Amoêdo |
+
 ## 2. Boards
 ### 2.1 Knowledge board
+![Knowledge Board Sprint 5](http://imgur.com/kcLaytt.png)
 
-![S2](http://i.imgur.com/WHR4seZ.png)
 ### 2.2 Pairing board
+![Pairing Board Sprint 5](http://imgur.com/s8EpHBb.png)
 
-![S2P](http://i.imgur.com/DPckQ2Z.png)
 ### 2.3 Pairing analysis board
+![Pairing Analysis Board Sprint 5](http://imgur.com/m2KeAbC.png)
 
-![S2PA](http://i.imgur.com/2ObLjA5.png)
+### 2.4 General Pairing board 
+![General Pairing Board Sprint 5](http://imgur.com/BdiuyD4.png)
+
 ## 3. Result analysis
-In this Sprint None of the Use Cases were completed, this showed that our planning is wrong. These are the pairing groups reports of this spring development:
-
-Group 1:
-
-Group 2:
-
-Group 3:
-
-Group 4:
-
-Group 5:
+On this sprint we split the teams beetween the ones that are coursing only Programming Techniques and the ones that are coursing Software Design. The objective of this were to implement the design patterns on the application and make unit tests, without forgetting that we had some work to do in Programming Techniques as well. Then the Software Design team implemented unit tests, design patterns and updated the documentation to the Software Design presentation. We implemented the codeclimate integration with the help of the Software Measurement group that is working with us in this project. Thanks Vitor Nere. The reason of not having a Scrum Master again is because everyone was focused to perform the work that was purposed on this sprint, then nobody was needed to evaluate and keep eye on it. 
