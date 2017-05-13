@@ -2,40 +2,57 @@
 
 ## 1. Sprint Planning
 ### 1.1 Sprint Backlog
+|Sprint Backlog|
+|---------------------|
+||
 
-The team defined that these would be the UC's for this sprint. Some points were watched on picking up theses UC's, like:
-Complexity of features;
-Knowledge of the pairs;
-Sprint Timebox;
-UCs` relevance to the system;
 
 ### 1.2 Roles
-Product Owner:
-Scrum Master:
-Developers:
-Git reviewers:
+| Product Owner   |
+|--------------   |
+| Antonio Carvalho|
 
-### 1.3 Technical Issues
-These issues were identified on the Sprint and we dispend time and effort to close them.
+| Scrum Master |
+|--------------|
+| No one. |
+
+| Developers |
+|------------|
+| Adailson Santos | 
+| Antonio Carvalho |
+| Flávio da Costa |
+| Gustavo Vieira |
+| João Paulo Ferreira |
+| Leonardo Sagmeister |
+| Lucas Amoêdo |
+| Luiz Guilherme |
+| Marcelo Martins |
+| Mateus Roriz |
+| Varley Silva |
+
+| Git reviewers |
+|-------------- |
+| João Paulo Ferreira |
+| Lucas Amoêdo |
+
 ## 2. Boards
 ### 2.1 Knowledge board
+![Knowledge Board Sprint 1](http://imgur.com/eQIZkWt.png)
 
-![S2](http://i.imgur.com/WHR4seZ.png)
+Same as Sprint 3
+
 ### 2.2 Pairing board
+![Pairing Board Sprint 1](http://imgur.com/OBNmFbc.png)
 
-![S2P](http://i.imgur.com/DPckQ2Z.png)
 ### 2.3 Pairing analysis board
+![Pairing Analysis Board Sprint 1](http://imgur.com/3nfnBTo.png)
 
-![S2PA](http://i.imgur.com/2ObLjA5.png)
+Same as Sprint 3
+
+### 2.4 General Pairing board 
+![General Pairing Board Sprint 1](http://imgur.com/1AzEc2n.png)
+
+Same as Sprint 3
+
 ## 3. Result analysis
-In this Sprint None of the Use Cases were completed, this showed that our planning is wrong. These are the pairing groups reports of this spring development:
-
-Group 1:
-
-Group 2:
-
-Group 3:
-
-Group 4:
-
-Group 5:
+This sprint was an abnormal one. We didn`t have class on Friday, we had holiday on monday and Programming techniques Test on the other Friday. With these factors, the team was not productive and we didn`t even make a sprint planning. Was a fail week from the project point of view. Everything that was not made on Sprint 3 was postponed to Sprint 5.
