@@ -3,11 +3,22 @@
 ## Factory Method
 
 #### Problem:
+
+The problem consists of the fact that the tests for the clinical record classes required a clear and well defined way of instantiating both the clinical records appointment and the clinical records vaccination classes.
+
 #### Solution Found:
+
+Apply the factory method to define a specific creation method for each class.
+
 #### Modeling:
 
 ![Factory Method](http://i.imgur.com/FMMUBfz.png)
+
 #### GRASP Patterns:
+
+**Creator** : the class responsible for the instantiation of the clinical records classes is one which was created solely for this purpose, thus being speciall chosen to do so.
+
+
 
 ## Singleton
 
