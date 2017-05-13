@@ -44,8 +44,6 @@ UCs` relevance to the system;
 | João Paulo Ferreira |
 | Lucas Amoêdo |
 
-### 1.3 Technical Issues
-These issues were identified on the Sprint and we dispend time and effort to close them.
 ## 2. Boards
 ### 2.1 Knowledge board
 ![Knowledge Board Sprint 1](http://imgur.com/GgkmHYI.png)
