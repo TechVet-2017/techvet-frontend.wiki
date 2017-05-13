@@ -56,7 +56,7 @@ To resolve this problem, can be used the patterns decorator, in this way, if the
 
 #### GRASP Patterns:
 
-** Polymorphism ** : The same method is reused in the children class.
+**Polymorphism** : The same method is reused in the children class.
 
 
 ## State
