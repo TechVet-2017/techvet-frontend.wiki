@@ -55,4 +55,4 @@ Same as Sprint 3
 Same as Sprint 3
 
 ## 3. Result analysis
-This sprint was an abnormal one. We didn`t have class on Friday, we had holiday on monday and Programming techniques Test on the other Friday. With these factors, the team was not productive and we didn`t even make a sprint planning. Was a fail week from the project point of view. Everything that was not made on Sprint 3 was postponed to Sprint 5.
+This sprint was an abnormal one. We didn't have class on Friday, we had holiday on monday and Programming techniques Test on the other Friday. With these factors, the team was not productive and we didn't even make a sprint planning. Was a fail week from the project point of view. Everything that was not made on Sprint 3 was postponed to Sprint 5.
