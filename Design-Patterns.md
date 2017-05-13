@@ -60,12 +60,13 @@ The solution for this, is to use the pattern state. Because it changes the behav
 
 #### Modeling:
 
-![Singleton](https://uploaddeimagens.com.br/images/000/916/413/original/State.png?1494633755)
+![State](https://uploaddeimagens.com.br/images/000/916/413/original/State.png?1494633755)
 
 #### GRASP Patterns:
 
 ## Template Method
 
+* Polymorphism
 
 
 #### Problem:
