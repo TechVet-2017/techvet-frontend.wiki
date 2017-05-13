@@ -56,7 +56,7 @@ To resolve this problem, can be used the patterns decorator, in this way, if the
 
 #### GRASP Patterns:
 
-* Polymorphism
+** Polymorphism ** : The same method is reused in the children class.
 
 
 ## State
@@ -77,7 +77,7 @@ The solution for this, is to use the pattern state. Because it changes the behav
 
 ## Template Method
 
-* Polymorphism
+** Polymorphism **
 
 
 #### Problem:
