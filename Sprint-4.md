@@ -37,20 +37,20 @@
 
 ## 2. Boards
 ### 2.1 Knowledge board
-![Knowledge Board Sprint 1](http://imgur.com/eQIZkWt.png)
+![Knowledge Board Sprint 4](http://imgur.com/eQIZkWt.png)
 
 Same as Sprint 3
 
 ### 2.2 Pairing board
-![Pairing Board Sprint 1](http://imgur.com/OBNmFbc.png)
+![Pairing Board Sprint 4](http://imgur.com/OBNmFbc.png)
 
 ### 2.3 Pairing analysis board
-![Pairing Analysis Board Sprint 1](http://imgur.com/3nfnBTo.png)
+![Pairing Analysis Board Sprint 4](http://imgur.com/3nfnBTo.png)
 
 Same as Sprint 3
 
 ### 2.4 General Pairing board 
-![General Pairing Board Sprint 1](http://imgur.com/1AzEc2n.png)
+![General Pairing Board Sprint 4](http://imgur.com/1AzEc2n.png)
 
 Same as Sprint 3
 
