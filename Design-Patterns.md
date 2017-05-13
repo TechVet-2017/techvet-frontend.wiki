@@ -6,7 +6,7 @@
 #### Solution Found:
 #### Modeling:
 
-![Factory Method](http://i.imgur.com/ATNlnTh.png)
+![Factory Method](http://i.imgur.com/FMMUBfz.png)
 #### GRASP Patterns:
 
 ## Singleton
