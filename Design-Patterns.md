@@ -84,5 +84,3 @@ The solution found was to use the pattern template method, because it defines th
 
 * Polymorphism
 
-#### Implementation:
-
