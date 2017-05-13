@@ -59,16 +59,16 @@ A way of migrate the database with flyway and change that to hibernate;
 
 ## 2. Boards
 ### 2.1 Knowledge board
-![Knowledge Board Sprint 1](http://imgur.com/o9Eexu3.png)
+![Knowledge Board Sprint 2](http://imgur.com/o9Eexu3.png)
 
 ### 2.2 Pairing board
-![Pairing Board Sprint 1](http://imgur.com/AKb0z5H.png)
+![Pairing Board Sprint 2](http://imgur.com/AKb0z5H.png)
 
 ### 2.3 Pairing analysis board
-![Pairing Analysis Board Sprint 1](http://imgur.com/o9Eexu3.png)
+![Pairing Analysis Board Sprint 2](http://imgur.com/o9Eexu3.png)
 
 ### 2.4 General Pairing board 
-![General Pairing Board Sprint 1](http://imgur.com/ZsjjUUP.png)
+![General Pairing Board Sprint 2](http://imgur.com/ZsjjUUP.png)
 
 ## 3. Result analysis
 
