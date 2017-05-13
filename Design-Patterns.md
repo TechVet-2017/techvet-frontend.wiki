@@ -43,6 +43,9 @@ To resolve this problem, can be used the patterns decorator, in this way, if the
 
 #### GRASP Patterns:
 
+* Polymorphism
+
+
 ## State
 
 #### Problem:
