@@ -37,6 +37,8 @@ To resolve this problem, can be used the patterns decorator, in this way, if the
 
 #### Modeling:
 
+![Decorator](https://uploaddeimagens.com.br/images/000/916/428/original/Decorator_%281%29.jpg?1494634855)
+
 #### GRASP Patterns:
 
 ## State
@@ -57,7 +59,7 @@ The solution for this, is to use the pattern state. Because it changes the behav
 
 ## Template Method
 
-![Template-method](https://uploaddeimagens.com.br/images/000/916/420/full/TemplateMethod-final.jpg?1494634190)
+
 
 #### Problem:
 
@@ -69,6 +71,7 @@ The solution found was to use the pattern template method, because it defines th
 
 #### Modeling:
 
+![Template-method](https://uploaddeimagens.com.br/images/000/916/420/full/TemplateMethod-final.jpg?1494634190)
 
 #### GRASP Patterns:
 #### Implementation:
