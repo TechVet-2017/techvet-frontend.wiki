@@ -47,10 +47,10 @@
 * [[Sprint 5]]
 
 ## **Development Tools**
-* [[Java]]
-* [[ReactJS]]
-* [[Maven]]
-* [[Apache Tomcat]]
-* [[MySQL]]
-* [[JQuery]]
+* [Java](https://www.oracle.com/br/java/index.html)
+* [ReactJS](https://github.com/reactjs)
+* [Maven](https://maven.apache.org/)
+* [Apache Tomcat](https://tomcat.apache.org/download-70.cgi)
+* [MySQL](https://www.mysql.com/)
+* [JQuery](https://jquery.com/)
 
