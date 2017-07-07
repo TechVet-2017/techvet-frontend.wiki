@@ -38,10 +38,10 @@
 ![Pairing Board Sprint 7](https://uploaddeimagens.com.br/images/000/979/978/original/Screen_Shot_2017-07-06_at_21.34.01.png?1499388012)
 
 ### 2.3 Pairing analysis board
-![Pairing Analysis Board Sprint 7](http://imgur.com/m2KeAbC.png)
+![Pairing Analysis Board Sprint 7](https://uploaddeimagens.com.br/images/000/979/998/original/Screen_Shot_2017-07-06_at_21.34.14.png?1499388413)
 
 ### 2.4 General Pairing board 
-![General Pairing Board Sprint 7](http://imgur.com/BdiuyD4.png)
+![General Pairing Board Sprint 7](https://uploaddeimagens.com.br/images/000/980/006/full/Screen_Shot_2017-07-06_at_21.34.29.png?1499388835)
 
 ## 3. Result analysis
 
