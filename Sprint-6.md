@@ -5,8 +5,8 @@
 |Sprint Backlog|
 |---------------------|
 |Integrate pacient|
-|Design Patterns|
-|Programming Techniques|
+|Integrate owner|
+|Integrate Bath and Grooming|
 
 ### 1.2 Roles
 | Product Owner   |
@@ -15,7 +15,7 @@
 
 | Scrum Master |
 |--------------|
-| No one. |
+| Lucas Amoedo |
 
 | Developers |
 |------------|
@@ -38,16 +38,16 @@
 
 ## 2. Boards
 ### 2.1 Knowledge board
-![Knowledge Board Sprint 5](http://imgur.com/kcLaytt.png)
+![Knowledge Board Sprint 6](http://i.imgur.com/6W58wiW.png)
 
 ### 2.2 Pairing board
-![Pairing Board Sprint 5](http://imgur.com/s8EpHBb.png)
+![Pairing Board Sprint 6](http://i.imgur.com/p2NOWFn.png)
 
 ### 2.3 Pairing analysis board
-![Pairing Analysis Board Sprint 5](http://imgur.com/m2KeAbC.png)
+![Pairing Analysis Board Sprint 6](http://i.imgur.com/FeBi7sr.png)
 
 ### 2.4 General Pairing board 
-![General Pairing Board Sprint 5](http://imgur.com/BdiuyD4.png)
+![General Pairing Board Sprint 6](http://i.imgur.com/QStxOjk.png)
 
 ## 3. Result analysis
 
