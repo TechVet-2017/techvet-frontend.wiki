@@ -45,6 +45,8 @@
 * [[Sprint 3]]
 * [[Sprint 4]]
 * [[Sprint 5]]
+* [[Sprint 6]]
+* [[Sprint 7]]
 
 ## **Development Tools**
 * [Java](https://www.oracle.com/br/java/index.html)
