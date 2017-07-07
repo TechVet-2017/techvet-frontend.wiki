@@ -4,9 +4,10 @@
 ### 1.1 Sprint Backlog
 |Sprint Backlog|
 |---------------------|
-|Unit tests|
-|Design Patterns|
-|Programming Techniques|
+|Integrate clinical record|
+|Login autentication|
+|Refactor code|
+|Integrate vacination|
 
 ### 1.2 Roles
 | Product Owner   |
@@ -25,16 +26,9 @@
 | Gustavo Vieira |
 | João Paulo Ferreira |
 | Leonardo Sagmeister |
-| Lucas Amoêdo |
 | Luiz Guilherme |
-| Marcelo Martins |
 | Mateus Roriz |
 | Varley Silva |
-
-| Git reviewers |
-|-------------- |
-| João Paulo Ferreira |
-| Lucas Amoêdo |
 
 ## 2. Boards
 ### 2.1 Knowledge board
